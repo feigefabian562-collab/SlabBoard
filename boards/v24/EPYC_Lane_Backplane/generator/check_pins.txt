@@ -1,0 +1,3 @@
+geprueft: 274 Aussagen in Ordnung, 0 Fehler
+Netze mit einem Pad (erlaubt): ['3V3_REF']
+Pads ohne Netz (bewusst offen: TACH der Luefter 2/3 je Gruppe): ['FA2.3', 'FA3.3', 'FB2.3', 'FB3.3']

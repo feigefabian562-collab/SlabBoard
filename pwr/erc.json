@@ -1,0 +1,818 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-28T16:18:43",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/d6e1dba2-5b16-579a-ac41-732ab1300ffd",
+            "violations": [
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol J1 [Conn_02x05]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 63.5
+                            },
+                            "uuid": "453c98d9-a3fe-567e-a41d-21c4963fa402"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol J2 [Conn_01x04]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 127.0
+                            },
+                            "uuid": "ec8a551f-1e04-5bf7-a3ac-c7688e153ddb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol H1 [MountingHole_Pad]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 187.96
+                            },
+                            "uuid": "a804a7e2-3528-51ad-8b4f-88d46ca07623"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol H2 [MountingHole_Pad]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 203.2
+                            },
+                            "uuid": "39726d21-b357-5ab3-8cc3-84d07d9a787c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol H3 [MountingHole_Pad]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 218.44
+                            },
+                            "uuid": "7d169af4-595c-51eb-8315-16f9c849e1db"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol H4 [MountingHole_Pad]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 233.68
+                            },
+                            "uuid": "12b317f6-4842-5ad8-b11c-e2ac42967e53"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol C_IN1 [C]",
+                            "pos": {
+                                "x": 127.0,
+                                "y": 30.48
+                            },
+                            "uuid": "a20a7ec5-ae2e-557f-b2fb-629f7720b12b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol C_HF1 [C]",
+                            "pos": {
+                                "x": 127.0,
+                                "y": 50.8
+                            },
+                            "uuid": "fdb76e7f-986f-5a2e-9947-b25bf2d9d14b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol R9 [R]",
+                            "pos": {
+                                "x": 127.0,
+                                "y": 71.12
+                            },
+                            "uuid": "53a33ec8-4b31-59e0-8615-3a8839fe182a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol R10 [R]",
+                            "pos": {
+                                "x": 127.0,
+                                "y": 88.9
+                            },
+                            "uuid": "c6d20ec6-d434-54fa-a748-f731060fd44a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol C_IN2 [C]",
+                            "pos": {
+                                "x": 127.0,
+                                "y": 137.16
+                            },
+                            "uuid": "b65aa6fb-76aa-5a6c-bf56-1a6a8d2bf390"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol C_HF2 [C]",
+                            "pos": {
+                                "x": 127.0,
+                                "y": 157.48
+                            },
+                            "uuid": "1a8217e3-33b4-5aa3-8c5e-515a12ffbc7f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol C_IN3 [C]",
+                            "pos": {
+                                "x": 127.0,
+                                "y": 243.84
+                            },
+                            "uuid": "82ed2afb-981e-5f53-8233-2c19824e8f59"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol C_HF3 [C]",
+                            "pos": {
+                                "x": 127.0,
+                                "y": 264.16
+                            },
+                            "uuid": "32961e21-8193-5c3a-a085-ffe1ba9af65b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol C_IN4 [C]",
+                            "pos": {
+                                "x": 127.0,
+                                "y": 350.52
+                            },
+                            "uuid": "71895baa-0006-543e-aab1-904412629b0a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol C_HF4 [C]",
+                            "pos": {
+                                "x": 127.0,
+                                "y": 370.84
+                            },
+                            "uuid": "d68748f2-e68d-5539-9d48-d0e3383c973e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol R11 [R]",
+                            "pos": {
+                                "x": 127.0,
+                                "y": 391.16
+                            },
+                            "uuid": "68949c8c-c9d3-5c97-8d2f-2ec47a399c86"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol R12 [R]",
+                            "pos": {
+                                "x": 127.0,
+                                "y": 408.94
+                            },
+                            "uuid": "037e388e-bd27-5161-a619-ca346713e5ea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [TPS54302DDCR]",
+                            "pos": {
+                                "x": 190.5,
+                                "y": 45.72
+                            },
+                            "uuid": "74299453-2325-5037-b6e8-9bb48006b284"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol U2 [TPS563201DDCR]",
+                            "pos": {
+                                "x": 190.5,
+                                "y": 152.4
+                            },
+                            "uuid": "730f6562-fc3b-58b9-a3d5-f908407a9a7d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol U3 [TPS563201DDCR]",
+                            "pos": {
+                                "x": 190.5,
+                                "y": 259.08
+                            },
+                            "uuid": "60220975-b79f-595a-832e-0163f8d426a9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol U4 [TPS54302DDCR]",
+                            "pos": {
+                                "x": 190.5,
+                                "y": 365.76
+                            },
+                            "uuid": "b2a2953a-5cdc-5073-8d4a-6bef3f5aa5d5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol C_BST1 [C]",
+                            "pos": {
+                                "x": 266.7,
+                                "y": 25.4
+                            },
+                            "uuid": "ec2d5831-c7c6-5c64-8c34-44b2526c8740"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol L1 [L]",
+                            "pos": {
+                                "x": 266.7,
+                                "y": 45.72
+                            },
+                            "uuid": "d93198e0-3306-51de-80ce-83bbff4baa6e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol C_BST2 [C]",
+                            "pos": {
+                                "x": 266.7,
+                                "y": 132.08
+                            },
+                            "uuid": "c033ed6a-dfe3-58b6-ae57-c4303e0c57d0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol L2 [L]",
+                            "pos": {
+                                "x": 266.7,
+                                "y": 152.4
+                            },
+                            "uuid": "848cb930-be53-5d91-a867-c811cbc2cd6c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol C_BST3 [C]",
+                            "pos": {
+                                "x": 266.7,
+                                "y": 238.76
+                            },
+                            "uuid": "f03b8269-4265-5714-9c20-a0b802dc079d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol L3 [L]",
+                            "pos": {
+                                "x": 266.7,
+                                "y": 259.08
+                            },
+                            "uuid": "f9bad9bd-0525-5541-a5f9-95200bdea381"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol C_BST4 [C]",
+                            "pos": {
+                                "x": 266.7,
+                                "y": 345.44
+                            },
+                            "uuid": "65ed733a-2790-5bec-95fd-9907f38653e1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol L4 [L]",
+                            "pos": {
+                                "x": 266.7,
+                                "y": 365.76
+                            },
+                            "uuid": "d553d3fd-811e-58cd-ae77-b2d03f441b3f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol C1 [C]",
+                            "pos": {
+                                "x": 342.9,
+                                "y": 45.72
+                            },
+                            "uuid": "18b4d298-ad21-5a7e-90d9-161ec765ff54"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol C7 [C]",
+                            "pos": {
+                                "x": 342.9,
+                                "y": 66.04
+                            },
+                            "uuid": "25115755-5c07-55f5-a838-faf4e9d97ca6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol C2 [C]",
+                            "pos": {
+                                "x": 342.9,
+                                "y": 152.4
+                            },
+                            "uuid": "d20a6e6f-ffb8-5228-a3c2-74d893595bf7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol C3 [C]",
+                            "pos": {
+                                "x": 342.9,
+                                "y": 259.08
+                            },
+                            "uuid": "89dc8bf8-6a21-5e70-932e-abe29c3036ee"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol C4 [C]",
+                            "pos": {
+                                "x": 342.9,
+                                "y": 365.76
+                            },
+                            "uuid": "1260ee73-1512-587f-9ee3-c167e37cd8ac"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol R1 [R]",
+                            "pos": {
+                                "x": 406.4,
+                                "y": 35.56
+                            },
+                            "uuid": "ce2598c2-9aab-59c0-a15b-19ef83420468"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol R2 [R]",
+                            "pos": {
+                                "x": 406.4,
+                                "y": 55.88
+                            },
+                            "uuid": "ad8a5c63-45e0-5cc1-b513-e3b870742fad"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol R3 [R]",
+                            "pos": {
+                                "x": 406.4,
+                                "y": 142.24
+                            },
+                            "uuid": "7819a3c1-e5d8-5fcd-a12e-083296ca2154"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol R4 [R]",
+                            "pos": {
+                                "x": 406.4,
+                                "y": 162.56
+                            },
+                            "uuid": "86da1abf-8c37-5fe6-a77a-8d3c71d4f75e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol R5 [R]",
+                            "pos": {
+                                "x": 406.4,
+                                "y": 248.92
+                            },
+                            "uuid": "93a9d7f7-0c40-5b49-8f34-a3655ebbb910"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol R6 [R]",
+                            "pos": {
+                                "x": 406.4,
+                                "y": 269.24
+                            },
+                            "uuid": "a18bd302-68ae-5d1a-8f65-5656e6ab23c5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol R7 [R]",
+                            "pos": {
+                                "x": 406.4,
+                                "y": 355.6
+                            },
+                            "uuid": "f44e19d1-2247-52a7-9c2e-28cbe5d49ce4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol R8 [R]",
+                            "pos": {
+                                "x": 406.4,
+                                "y": 375.92
+                            },
+                            "uuid": "cc005c24-a6e0-5d5c-b249-b990698ad473"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol C5 [C]",
+                            "pos": {
+                                "x": 482.6,
+                                "y": 88.9
+                            },
+                            "uuid": "4dd3c50d-35ca-562d-88d1-bfdb96f81139"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol U5 [TLV75711PDBVR]",
+                            "pos": {
+                                "x": 533.4,
+                                "y": 88.9
+                            },
+                            "uuid": "8cc06c23-a4e5-5730-a0a0-3d2b3c0657bd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol \"PWR_FLAG\" stimmt nicht mit Kopie in Bibliothek \"power\" überein",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG01 [PWR_FLAG]",
+                            "pos": {
+                                "x": 533.4,
+                                "y": 165.1
+                            },
+                            "uuid": "878784bd-1153-5d07-94e7-84654a402f73"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol \"PWR_FLAG\" stimmt nicht mit Kopie in Bibliothek \"power\" überein",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG02 [PWR_FLAG]",
+                            "pos": {
+                                "x": 533.4,
+                                "y": 180.34
+                            },
+                            "uuid": "d812e346-fc1c-5b0a-afed-07ef6c1c4779"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol \"PWR_FLAG\" stimmt nicht mit Kopie in Bibliothek \"power\" überein",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG03 [PWR_FLAG]",
+                            "pos": {
+                                "x": 533.4,
+                                "y": 195.58
+                            },
+                            "uuid": "45b7db3b-6bc9-596e-a1bb-71c015107159"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol \"PWR_FLAG\" stimmt nicht mit Kopie in Bibliothek \"power\" überein",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG04 [PWR_FLAG]",
+                            "pos": {
+                                "x": 533.4,
+                                "y": 210.82
+                            },
+                            "uuid": "ea402c21-af8e-5166-98c8-4bb535860fda"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol \"PWR_FLAG\" stimmt nicht mit Kopie in Bibliothek \"power\" überein",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG05 [PWR_FLAG]",
+                            "pos": {
+                                "x": 533.4,
+                                "y": 226.06
+                            },
+                            "uuid": "7a8a9e93-f0e4-506b-958d-5af88685ed79"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol \"PWR_FLAG\" stimmt nicht mit Kopie in Bibliothek \"power\" überein",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG06 [PWR_FLAG]",
+                            "pos": {
+                                "x": 533.4,
+                                "y": 241.3
+                            },
+                            "uuid": "50a63e8b-e4a1-55ed-9260-d65301fc3751"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Die aktuelle Konfiguration enthält nicht die Symbolbibliothek \"SlabV25\"",
+                    "items": [
+                        {
+                            "description": "Symbol C6 [C]",
+                            "pos": {
+                                "x": 596.9,
+                                "y": 88.9
+                            },
+                            "uuid": "8083da7a-58af-5ead-b1c4-9f6d6315fda9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        }
+    ],
+    "source": "SlabPWR.kicad_sch"
+}

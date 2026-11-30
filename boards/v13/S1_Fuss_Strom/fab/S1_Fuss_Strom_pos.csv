@@ -1,0 +1,4 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"J1","Kontaktflächen strom (ENIG/Hartgold, ohne Lack)","Fuss_strom",0.000000,0.000000,0.000000,bottom
+"J2","Litzen +48V","Litzen_1",-2.600000,0.000000,0.000000,top
+"J3","Litzen GND","Litzen_1",2.600000,0.000000,0.000000,top

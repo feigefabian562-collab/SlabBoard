@@ -1,0 +1,118 @@
+(footprint "Slab:Fuss_steuer"
+		(uuid "c4de453e-0c57-4177-b742-00694c9e7bac")
+		(property "Reference" "J1"
+			(at 0 -1.8 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "6e4be9f2-2fe7-4a19-bce6-4b97d263efcc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "Kontaktflächen steuer (ENIG/Hartgold, ohne Lack)"
+			(at 0 1.8 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "18dbdfaf-8ac4-469a-9206-bd8166982517")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8093ab3a-3302-4a68-9343-ca83e01b8ada")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "563bf678-2266-4c14-b4b9-524a8d48f91c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(pad "1" smd circle
+			(at 0 0)
+			(size 2 2)
+			(layers "B.Cu" "B.Mask")
+			(net "GND")
+			(uuid "4eb814e6-f5dd-4ed3-b1bf-2f95b6877a93")
+		)
+		(pad "2" smd circle
+			(at 3.6 0)
+			(size 1.6 1.6)
+			(layers "B.Cu" "B.Mask")
+			(net "SDA")
+			(uuid "59b60596-a513-4e34-8b76-58f16e64920f")
+		)
+		(pad "3" smd circle
+			(at 2.5456 -2.5456)
+			(size 1.6 1.6)
+			(layers "B.Cu" "B.Mask")
+			(net "SCL")
+			(uuid "768c2572-1767-4e6d-8b1d-8300ac83e195")
+		)
+		(pad "4" smd circle
+			(at 0 -3.6)
+			(size 1.6 1.6)
+			(layers "B.Cu" "B.Mask")
+			(net "ID")
+			(uuid "e4c16c20-1278-48e3-8e4c-c99841440e05")
+		)
+		(pad "5" smd circle
+			(at -2.5456 -2.5456)
+			(size 1.6 1.6)
+			(layers "B.Cu" "B.Mask")
+			(net "WAKE#")
+			(uuid "c40f9a06-e7b4-4d30-857c-1bb2790f90a3")
+		)
+		(pad "6" smd circle
+			(at -3.6 0)
+			(size 1.6 1.6)
+			(layers "B.Cu" "B.Mask")
+			(net "PWRBTN#")
+			(uuid "18f688eb-6695-48e3-a1d3-e872db540146")
+		)
+		(pad "7" smd circle
+			(at -2.5456 2.5456)
+			(size 1.6 1.6)
+			(layers "B.Cu" "B.Mask")
+			(net "ALERT#")
+			(uuid "8e91bc6f-5f7a-49c8-ade5-61ac50006fbc")
+		)
+		(pad "8" smd circle
+			(at 0 3.6)
+			(size 1.6 1.6)
+			(layers "B.Cu" "B.Mask")
+			(net "VBUS5")
+			(uuid "c431b47d-baa7-4a1c-a292-be5139ae85c6")
+		)
+		(pad "9" smd circle
+			(at 2.5456 2.5456)
+			(size 1.6 1.6)
+			(layers "B.Cu" "B.Mask")
+			(net "VBUS5")
+			(uuid "7b1bb3f8-f54f-4988-9e99-4a6062de3aca")
+		)
+		(embedded_fonts no)
+	)

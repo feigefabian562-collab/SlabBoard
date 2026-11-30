@@ -1,0 +1,58 @@
+{
+  "board": {
+    "design_settings": {
+      "drc_exclusions": [],
+      "rule_severities": {
+        "annular_width": "error",
+        "clearance": "error",
+        "copper_edge_clearance": "error",
+        "courtyards_overlap": "error",
+        "drill_out_of_range": "error",
+        "hole_clearance": "error",
+        "hole_to_hole": "error",
+        "invalid_outline": "error",
+        "isolated_copper": "error",
+        "missing_courtyard": "error",
+        "npth_inside_courtyard": "error",
+        "pth_inside_courtyard": "error",
+        "shorting_items": "error",
+        "silk_over_copper": "warning",
+        "solder_mask_bridge": "error",
+        "starved_thermal": "error",
+        "track_dangling": "error",
+        "track_width": "error",
+        "tracks_crossing": "error",
+        "unconnected_items": "error",
+        "via_dangling": "error",
+        "zones_intersect": "error"
+      },
+      "rules": {
+        "min_clearance": 0.15,
+        "min_copper_edge_clearance": 0.3,
+        "min_hole_clearance": 0.2,
+        "min_hole_to_hole": 0.25,
+        "min_resolved_spokes": 2,
+        "min_through_hole_diameter": 0.2,
+        "min_track_width": 0.15,
+        "min_via_annular_width": 0.12,
+        "min_via_diameter": 0.5,
+        "solder_mask_to_copper_clearance": 0.0
+      }
+    }
+  },
+  "meta": {
+    "filename": "SlabPWR.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.15,
+        "track_width": 0.25,
+        "via_diameter": 0.5,
+        "via_drill": 0.25
+      }
+    ]
+  }
+}

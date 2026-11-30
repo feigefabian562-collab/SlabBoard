@@ -1,0 +1,14 @@
+refs,value,footprint,qty,mpn,unit_price_eur,source,note
+J3 J4,OCuLink 4i SFF-8612,Slab_OCuLink_4i_Amphenol_G14A421211112HR,2,G14A421211112HR,3.60,https://www.digikey.com,"FC-V17: DigiKey 609-5208-1-ND (~3,44-4,10 EUR @1, >1.400 lagernd)"
+D1,LM74700 Ideal-Diode 48V,SOT-23-6,1,LM74700QDBVRQ1,2.35,https://www.digikey.com,"FC-V17: DigiKey/Mouser ~2,35 EUR @1"
+Q1,N-MOS 80V PowerPAK 1212-8,Vishay_PowerPAK_1212-8_Single,1,SiR882DP-T1-RE3,1.10,https://www.mouser.de,"FC-V17: Vishay 80V N-MOS PowerPAK 1212-8 (~1,10 EUR)"
+F1,Sicherungshalter 5x20 + 6.3A,Fuseholder_5x20_Littelfuse_111,1,01110505Z,0.65,https://www.mouser.de,"FC-V17: Littelfuse 5x20 Halter + 6,3A Glasrohr (~0,65 EUR)"
+J1,"Schraubklemme 2-pol 5,08 mm",TerminalBlock_Phoenix_MKDS-1.5-2-5.08,1,1729128 (MKDS 1.5/2-5.08),0.45,https://www.mouser.de,"FC-V17: Phoenix Contact MKDS 1,5/2-5,08 (~0,45 EUR)"
+D2,SMBJ58A TVS 58V,D_SMB (DO-214AA),1,SMBJ58A,0.15,https://www.lcsc.com,"FC-V17: 58V TVS DO-214AA (V17-Fix, ~0,15 EUR)"
+J5,PinHeader 1x02 PRES,PinHeader_1x02_P2.54mm_Vertical,1,1x02 PinHeader 2.54mm,0.05,https://www.lcsc.com,FC-V17: Standard-Stiftleiste 1x02
+C2,1uF 100V X7R,C_0603_1608Metric,1,GRM188R72A105KE01D,0.04,https://www.mouser.de,FC-V17: 1uF 100V X7R (V17-Fix)
+LED1,LED 0603 gruen,LED_0603_1608Metric,1,KT-0603G,0.03,https://www.lcsc.com,FC-V17: LCSC Basic C2286
+C1,100nF 100V X7R,C_0603_1608Metric,1,CL10B104KC8NNNC,0.02,https://www.lcsc.com,FC-V17: LCSC Basic
+R1 R2,10k 0603,R_0603_1608Metric,2,0603WAF1002T5E,0.01,https://www.lcsc.com,FC-V17: LCSC Basic C25804
+TP1 TP2,TestPoint 1.0mm,TestPoint_Pad_D1.0mm,2,PCB-Pad,0.00,mechanisch,FC-V17: Testpunkt auf PCB (0 EUR)
+H1 H2 H3 H4,Bohrung M3,Slab:Loch_2.2,4,gebohrt,0.00,mechanisch,FC-V17: Bohrung auf PCB (0 EUR)

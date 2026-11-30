@@ -1,0 +1,17 @@
+refs,value,footprint,qty,mpn,unit_price_eur,source,note
+J3 J13,AMASS_XT60PW-M_1x02_P7.20mm_Horizontal,AMASS_XT60PW-M_1x02_P7.20mm_Horizontal,2,XT60PW-M,0.55,https://www.lcsc.com,"FC-V16: LCSC ~0,59 USD (~0,55 EUR) @1"
+C2,10uF,C_0805_2012Metric,1,offen,,offen,"automatisch aus der Platine erzeugt (V15) [U]"
+C1,10uF/25V,C_0805_2012Metric,1,offen,,offen,"automatisch aus der Platine erzeugt (V15) [U]"
+D1 D2,LED_GRUEN,D_0805_2012Metric,2,offen,,offen,"automatisch aus der Platine erzeugt (V15) [U]"
+J4 J14,EPS-8-PIN,Molex_Mini-Fit_Jr_5566-08A2_2x04_P4.20mm_Vertical,2,0039299083 (5566-08A2),0.45,https://www.mouser.de,"FC-V16: DigiKey/Mouser ~0,30-0,60 USD (~0,30-0,55 EUR) @1"
+H1 H2 H3 H4,MountingHole_3.2mm_M3,MountingHole_3.2mm_M3,4,gebohrt,0.00,mechanisch,FC-V16: Bohrung auf PCB (0 EUR)
+J5 J15,PinHeader_1x02_P2.54mm_Vertical,PinHeader_1x02_P2.54mm_Vertical,2,offen,,offen,"automatisch aus der Platine erzeugt (V15) [U]"
+R5 R15,0R,R_0402_1005Metric,2,offen,,offen,"automatisch aus der Platine erzeugt (V15) [U]"
+R1 R2 R11 R12,10k,R_0402_1005Metric,4,offen,,offen,"automatisch aus der Platine erzeugt (V15) [U]"
+R7 R8,1k,R_0402_1005Metric,2,offen,,offen,"automatisch aus der Platine erzeugt (V15) [U]"
+R3 R4 R13 R14,2.2k,R_0402_1005Metric,4,offen,,offen,"automatisch aus der Platine erzeugt (V15) [U]"
+R6 R16,4.7k,R_0402_1005Metric,2,offen,,offen,"automatisch aus der Platine erzeugt (V15) [U]"
+U1,TLV1117-3.3,SOT-223-3_TabPin2,1,offen,,offen,"automatisch aus der Platine erzeugt (V15) [U]"
+J2 J12,OCuLink_x4_Amphenol_G14A421211112HR,Slab_OCuLink_4i_Amphenol_G14A421211112HR,2,G14A421211112HR,3.60,https://www.digikey.com,"FC-V16: DigiKey/Mouser ~3,87-4,44 USD (~3,44-4,10 EUR) @1"
+J1 J11,PCIe_x16_10146070-113Y0LF,Slab_PCIe_x16_Amphenol_10146070,2,10146070-113Y0LF,9.50,https://www.digikey.com,"FC-V16: DigiKey/Mouser ~10,29 USD (~9,50 EUR) @1"
+TP1 TP2 TP3 TP4,TestPoint_Pad_D1.0mm,TestPoint_Pad_D1.0mm,4,PCB-Pad,0.00,mechanisch,FC-V16: Testpunkt auf PCB (0 EUR)

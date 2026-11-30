@@ -1,0 +1,34 @@
+Gruppe,Referenz,Menge,Bauteil,Wert/MPN,Bezug,Preis_EUR_je_Stueck,Preisstatus/Quelle,Bemerkung
+Platine,F1-F4,4,SMD-Sicherung 2512,"10 A träge, >=63 V DC, Typ offen",Mouser/Digi-Key/Reichelt,1.0-2.0,Schätzung,"MPN vor Bestellung festlegen (Datenblatt: DC-Spannung, I2t)"
+Platine,F20,1,SMD-Sicherung 2512,"6,3 A träge, >=32 V DC",Mouser/Digi-Key,0.5-1.0,Schätzung,
+Platine,Q1-Q4,4,P-MOSFET TO-252,Vishay SUD50P10-43L (-100 V),Mouser/Digi-Key,1.5-2.5,Schätzung,"SOA bei Einschaltrampe und 2,3 W Verlust bei 350 W prüfen"
+Platine,QN1-QN4,4,N-MOSFET SOT-23,BSS123 (100 V),Mouser/Reichelt,0.1-0.3,Schätzung,
+Platine,D11-D41,4,Z-Diode SOD-123,BZT52C12 (12 V),Reichelt,0.1,Schätzung,
+Platine,"R11,R21,R31,R41,R13,R23,R33,R43",8,Widerstand 0805,100 k,Reichelt,0.02,Schätzung,
+Platine,R12-R42,4,Widerstand 0805,180 k,Reichelt,0.02,Schätzung,
+Platine,R14-R44,4,Widerstand 0805,1 k,Reichelt,0.02,Schätzung,
+Platine,"R15-R45,R90",5,Widerstand 0805,47 k,Reichelt,0.02,Schätzung,
+Platine,R91,1,Widerstand 0805,"4,7 k",Reichelt,0.02,Schätzung,
+Platine,C11-C41,4,Kondensator 0805,100 nF 100 V X7R,Reichelt,0.1,Schätzung,
+Platine,"CB1,CB2",2,"Elko SMD 10x10,5",100 µF 63 V,Reichelt/Mouser,0.8-1.5,Schätzung,
+Platine,CB20,1,"Elko SMD 10x10,5",100 µF 25 V,Reichelt/Mouser,0.5,Schätzung,
+Platine,"CS1,CS2",2,Kondensator 1210,1 µF 100 V X7R,Mouser,0.4,Schätzung,
+Platine,D90,1,TVS SMB,SMBJ54A,Reichelt,0.3,Schätzung,
+Platine,D20,1,TVS SMB,SMBJ15A,Reichelt,0.3,Schätzung,
+Platine,"LED1-4,LED90,LED91",6,LED 0805 grün,z. B. beliebige 0805-LED,Reichelt,0.1,Schätzung,
+Platine,"J1-J4,J20",5,Molex Mini-Fit Jr. Header 2x3 horizontal,5569-06A2,Mouser/Digi-Key,1.0-1.5,Schätzung,Gegenstecker 5557-06R + Crimp 5556 je Schacht extra
+Platine,J30,1,"Stiftleiste 2x5, 2,54 mm",,Reichelt,0.3,Schätzung,
+Platine,FA1-FB3,6,"Stiftleiste 1x4, 2,54 mm",,Reichelt,0.2,Schätzung,
+Platine,"FINA,FINB",2,"Stiftleiste 1x3, 2,54 mm",,Reichelt,0.15,Schätzung,
+Platine,TP1-TP3,3,"Prüfpunkt SMD 1,5 mm",,-,0,-,Pad auf der Platine
+Platine,PCB,1,"Leiterplatte 165x118 mm, 4 Lagen, 1,6 mm, ENIG",Gerber aus KiCad,JLCPCB/PCBWay,30-60 (5 Stück),Schätzung,"Preis nicht abgefragt; Kupfer 1 oz außen, 0,5 oz innen"
+Platine,"J10,J11",2,Ringkabelschuh M5 + M5-Schraube/Scheibe,10 mm² (8 AWG),Elektronik-Fachhandel,1-2,Schätzung,"Pad auf der Platine, Schraubenkopf nicht über Nachbarkupfer"
+Knoten (kaufen),-,1,ASRock Rack EPYC4000D4U,Variante A Mainboard,"galador.eu (Händlerseite, 27.11.2026)",462.90,"Quelle: galador.eu, inkl. MwSt., Lieferzeit 5-8 Werktage",
+Knoten (kaufen),-,1,"AMD EPYC 4565P (16 Kerne, 170 W)",Variante A CPU,dateks.lv (Händlerseite),558.98,"Quelle: dateks.lv, MwSt.-Status unklar; AMD-Liste 589 USD",BIOS 2.05 nötig
+Knoten (kaufen),-,1,DDR5 ECC UDIMM 2x32 GB,,offen,offen,Lücke,"Speicherkrise: 32-GB-Desktop-Kit ab 380 EUR im August (Bericht, PCGH)"
+Knoten (kaufen),-,1,"Kabel MCIO 8i -> 2x OCuLink 4i, 50 cm","ICY DOCK (SFF-TA-1016 auf 2x SFF-8611), PCIe-4.0-tauglich",scan.co.uk,78.98 GBP (inkl. MwSt. UK),Quelle: scan.co.uk,Kreuzung/Seitenband nicht in der Produktseite genannt: Hersteller fragen
+Knoten (kaufen),-,2,Kabel MCIO 4i -> OCuLink 4i,,offen,offen,Lücke,Preis nicht gefunden
+Knoten (kaufen),-,1,"48-V-Netzteil 1,5-1,8 kW",Beispielklasse: Mean Well RSP-1600-48 [T],offen,offen,Lücke,Modell und Preis nicht geprüft
+Knoten (kaufen),-,1,ATX-Netzteil 450-550 W (PCIe-6-Pin-Kabel),,offen,offen,Lücke,
+Knoten (kaufen),-,1,"Hauptsicherung 40 A, >=58 V DC, Halter (MIDI/ANL) im 48-V-Kabel",,offen,offen,Lücke,"Verpolschutz ist nur mechanisch, siehe README"
+Knoten (kaufen),-,4,"V100-Einheiten (Dock-tool, v100_dock)",,siehe ./,"siehe Bericht (16 GB ca. 140 USD, 32 GB 650-910 USD)",Quelle: Bericht Abschnitt 3,nicht Teil dieser Stückliste

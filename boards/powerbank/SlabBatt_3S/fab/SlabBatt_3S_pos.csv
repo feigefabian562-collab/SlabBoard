@@ -1,0 +1,5 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"F1","5A SF-1206F500-2","Fuse_1206_3216Metric",21.000000,12.000000,0.000000,top
+"J1","Pico-Lock 205338-0006","Molex_Pico-Lock_205338-0006_1x06-1MP_P2.00mm_Horizontal",29.000000,7.500000,90.000000,top
+"J2","JST XH B4B Balance","JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",-15.000000,18.000000,0.000000,top
+"J3","PCM 3S (B- B1 B2 B+ P- P+)","PinHeader_1x06_P2.54mm_Vertical",0.000000,-14.000000,180.000000,top

@@ -1,0 +1,3300 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-28T16:07:54",
+    "ignored_checks": [
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [
+        {
+            "description": "Das Pad-Netz (+48V_UP) stimmt nicht mit dem im Schaltplan (unconnected-(C1-Pad1)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [+48V_UP] von C1 auf F.Cu",
+                    "pos": {
+                        "x": 45.4,
+                        "y": 23.75
+                    },
+                    "uuid": "bc205ed4-e3d8-4266-8d82-ff86fb59a06a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(C1-Pad2)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von C1 auf F.Cu",
+                    "pos": {
+                        "x": 45.4,
+                        "y": 21.85
+                    },
+                    "uuid": "f4b98370-3589-4674-8fdf-851297d752c0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+5V_AUX) stimmt nicht mit dem im Schaltplan (unconnected-(C2-Pad1)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V_AUX] von C2 auf F.Cu",
+                    "pos": {
+                        "x": 22.625,
+                        "y": 6.8
+                    },
+                    "uuid": "2076bdef-5523-4d22-8f73-6ddb464cc02a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(C2-Pad2)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von C2 auf F.Cu",
+                    "pos": {
+                        "x": 24.175,
+                        "y": 6.8
+                    },
+                    "uuid": "2592f255-2c25-4f67-adad-fa888191d4c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+48V_UP) stimmt nicht mit dem im Schaltplan (unconnected-(D1-K-Pad1)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [+48V_UP] von D1 auf F.Cu",
+                    "pos": {
+                        "x": 45.4,
+                        "y": 2.85
+                    },
+                    "uuid": "9e5692f8-3872-4d04-89dd-9be8a58535e9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(D1-A-Pad2)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von D1 auf F.Cu",
+                    "pos": {
+                        "x": 45.4,
+                        "y": 7.15
+                    },
+                    "uuid": "0bca8c68-f9c1-4ebc-8c2e-d4ab5475e5be"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-A1_GND-PadA1)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A1 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 9.435,
+                        "y": 12.095
+                    },
+                    "uuid": "23f1e74e-228a-47f4-9721-0988b66dc2e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_TX1P) stimmt nicht mit dem im Schaltplan (unconnected-(J1-A2_U4A_TX1P-PadA2)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A2 [U4A_TX1P] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 10.705,
+                        "y": 12.095
+                    },
+                    "uuid": "60cf81c5-cf55-4df1-bde1-340eac4c79e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_TX1N) stimmt nicht mit dem im Schaltplan (unconnected-(J1-A3_U4A_TX1N-PadA3)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A3 [U4A_TX1N] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 11.975,
+                        "y": 12.095
+                    },
+                    "uuid": "b893cf75-5400-458a-82aa-f51dc66c95bf"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-A4_GND-PadA4)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A4 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 13.245,
+                        "y": 12.095
+                    },
+                    "uuid": "8f3ed9fb-99d4-45c4-8919-f4a55ba91d2a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_TX2P) stimmt nicht mit dem im Schaltplan (unconnected-(J1-A5_U4A_TX2P-PadA5)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A5 [U4A_TX2P] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 14.515,
+                        "y": 12.095
+                    },
+                    "uuid": "8c4104d2-e80c-48f7-ab0d-c2412d478a52"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_TX2N) stimmt nicht mit dem im Schaltplan (unconnected-(J1-A6_U4A_TX2N-PadA6)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A6 [U4A_TX2N] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 15.785,
+                        "y": 12.095
+                    },
+                    "uuid": "18d97aac-013b-47ed-a0cc-6d90e338782e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-A7_GND-PadA7)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A7 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 17.055,
+                        "y": 12.095
+                    },
+                    "uuid": "f63b6da1-ea20-4d01-b187-45cc178d8a96"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_DP) stimmt nicht mit dem im Schaltplan (unconnected-(J1-A8_U4A_DP-PadA8)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A8 [U4A_DP] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 18.325,
+                        "y": 12.095
+                    },
+                    "uuid": "09fba3e2-0528-4e37-b29e-ccc3c282fcdc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_CC1) stimmt nicht mit dem im Schaltplan (unconnected-(J1-A9_U4A_CC1-PadA9)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A9 [U4A_CC1] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 19.595,
+                        "y": 12.095
+                    },
+                    "uuid": "605c859c-7b3c-46c4-9bb8-3432c692a91f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SMBUS_SCL) stimmt nicht mit dem im Schaltplan (unconnected-(J1-A10_SMBUS_SCL-PadA10)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A10 [SMBUS_SCL] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 20.865,
+                        "y": 12.095
+                    },
+                    "uuid": "ac043f82-9a04-46b9-89bd-f757bffe12be"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SLAB_ID0) stimmt nicht mit dem im Schaltplan (unconnected-(J1-A11_SLAB_ID0-PadA11)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A11 [SLAB_ID0] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 22.135,
+                        "y": 12.095
+                    },
+                    "uuid": "503bb7a1-c0ff-4e70-8d39-60c41817add9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+5V_AUX) stimmt nicht mit dem im Schaltplan (unconnected-(J1-A12_+5V_AUX-PadA12)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A12 [+5V_AUX] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 23.405,
+                        "y": 12.095
+                    },
+                    "uuid": "19d73fa5-1047-4069-8c59-6e0c9e0263c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-A13_GND-PadA13)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A13 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 24.675,
+                        "y": 12.095
+                    },
+                    "uuid": "8feb6d61-f4ba-4b9b-a77b-20a530acc9d1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_TX1P) stimmt nicht mit dem im Schaltplan (unconnected-(J1-A14_U4B_TX1P-PadA14)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A14 [U4B_TX1P] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 25.945,
+                        "y": 12.095
+                    },
+                    "uuid": "33e53918-3e40-4bfc-a79c-331d9c807b8e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_TX1N) stimmt nicht mit dem im Schaltplan (unconnected-(J1-A15_U4B_TX1N-PadA15)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A15 [U4B_TX1N] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 27.215,
+                        "y": 12.095
+                    },
+                    "uuid": "3245152b-7ac4-4e94-846f-7e93026ac8da"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-A16_GND-PadA16)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A16 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 28.485,
+                        "y": 12.095
+                    },
+                    "uuid": "e86d7ccd-f1f1-498b-904b-ea06be124f60"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_TX2P) stimmt nicht mit dem im Schaltplan (unconnected-(J1-A17_U4B_TX2P-PadA17)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A17 [U4B_TX2P] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 29.755,
+                        "y": 12.095
+                    },
+                    "uuid": "fbe08f0f-c8a8-41a2-a806-e075d95a4cdd"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_TX2N) stimmt nicht mit dem im Schaltplan (unconnected-(J1-A18_U4B_TX2N-PadA18)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A18 [U4B_TX2N] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 31.025,
+                        "y": 12.095
+                    },
+                    "uuid": "7fe7f606-f850-440a-a62a-5bebbe09c8fd"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_DP) stimmt nicht mit dem im Schaltplan (unconnected-(J1-A19_U4B_DP-PadA19)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A19 [U4B_DP] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 32.295,
+                        "y": 12.095
+                    },
+                    "uuid": "0c6ce8e4-63f6-4345-bed7-0bf7a8ba4e41"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_CC1) stimmt nicht mit dem im Schaltplan (unconnected-(J1-A20_U4B_CC1-PadA20)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A20 [U4B_CC1] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 33.565,
+                        "y": 12.095
+                    },
+                    "uuid": "34a724d5-6f0f-4be9-94e7-14f433a93f17"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-B1_GND-PadB1)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B1 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 9.435,
+                        "y": 13.365
+                    },
+                    "uuid": "ad126da5-fc9f-4c62-96ae-e0b34a4a9eb4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-B2_GND-PadB2)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B2 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 10.705,
+                        "y": 13.365
+                    },
+                    "uuid": "a6de4f46-2235-4dd1-8524-2e97212cfaca"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-B3_GND-PadB3)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B3 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 11.975,
+                        "y": 13.365
+                    },
+                    "uuid": "220490d4-e02b-4568-adf5-d305efa1c2b2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-B4_GND-PadB4)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B4 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 13.245,
+                        "y": 13.365
+                    },
+                    "uuid": "191bd747-5c48-4a9b-b52c-c31a9579bd8a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-B5_GND-PadB5)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B5 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 14.515,
+                        "y": 13.365
+                    },
+                    "uuid": "7e56d2d0-0323-4a67-a82a-bde7e592596c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-B6_GND-PadB6)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B6 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 15.785,
+                        "y": 13.365
+                    },
+                    "uuid": "8c998879-3cdd-4cba-92d2-bd09e4273a65"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-B7_GND-PadB7)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B7 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 17.055,
+                        "y": 13.365
+                    },
+                    "uuid": "e4ae2ae9-819a-4f5d-920d-883454c45f49"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_DN) stimmt nicht mit dem im Schaltplan (unconnected-(J1-B8_U4A_DN-PadB8)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B8 [U4A_DN] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 18.325,
+                        "y": 13.365
+                    },
+                    "uuid": "90d15958-efc2-4c73-b4d4-a3d776b8e07e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_CC2) stimmt nicht mit dem im Schaltplan (unconnected-(J1-B9_U4A_CC2-PadB9)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B9 [U4A_CC2] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 19.595,
+                        "y": 13.365
+                    },
+                    "uuid": "d4a81fdb-5b99-441f-aa50-d77161248e4b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SMBUS_SDA) stimmt nicht mit dem im Schaltplan (unconnected-(J1-B10_SMBUS_SDA-PadB10)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B10 [SMBUS_SDA] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 20.865,
+                        "y": 13.365
+                    },
+                    "uuid": "771fb5f6-71af-46e6-bc75-f2eee840a275"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SLAB_ID1) stimmt nicht mit dem im Schaltplan (unconnected-(J1-B11_SLAB_ID1-PadB11)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B11 [SLAB_ID1] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 22.135,
+                        "y": 13.365
+                    },
+                    "uuid": "52a71c75-3143-4ff4-b4b2-bce2f43ebb6f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+5V_AUX) stimmt nicht mit dem im Schaltplan (unconnected-(J1-B12_+5V_AUX-PadB12)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B12 [+5V_AUX] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 23.405,
+                        "y": 13.365
+                    },
+                    "uuid": "0027c990-ec57-485e-999d-251fdca04562"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-B13_GND-PadB13)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B13 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 24.675,
+                        "y": 13.365
+                    },
+                    "uuid": "a59b4821-dc80-4417-845b-67a05b1a5ec9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-B14_GND-PadB14)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B14 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 25.945,
+                        "y": 13.365
+                    },
+                    "uuid": "242599c4-5207-43f3-b950-bb82e76afcab"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-B15_GND-PadB15)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B15 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 27.215,
+                        "y": 13.365
+                    },
+                    "uuid": "07730929-973e-4052-91e4-89f7aed1db96"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-B16_GND-PadB16)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B16 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 28.485,
+                        "y": 13.365
+                    },
+                    "uuid": "8aeee737-5bf2-463f-ab8b-8baf09c4827f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-B17_GND-PadB17)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B17 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 29.755,
+                        "y": 13.365
+                    },
+                    "uuid": "89b01b4a-d446-4b98-835c-a0e9e3f4e4ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-B18_GND-PadB18)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B18 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 31.025,
+                        "y": 13.365
+                    },
+                    "uuid": "1dd412da-b380-4245-ae2c-dd1f1ffeb244"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_DN) stimmt nicht mit dem im Schaltplan (unconnected-(J1-B19_U4B_DN-PadB19)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B19 [U4B_DN] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 32.295,
+                        "y": 13.365
+                    },
+                    "uuid": "1e22963f-bad5-4ae9-b1ec-ce3ee2b54fee"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_CC2) stimmt nicht mit dem im Schaltplan (unconnected-(J1-B20_U4B_CC2-PadB20)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B20 [U4B_CC2] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 33.565,
+                        "y": 13.365
+                    },
+                    "uuid": "7d24c6fa-9e8b-47b1-b9d6-54fd0939b352"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-C1_GND-PadC1)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C1 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 9.435,
+                        "y": 14.635
+                    },
+                    "uuid": "a4676a5d-a057-43de-98a4-b50b656e7aab"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_RX1P) stimmt nicht mit dem im Schaltplan (unconnected-(J1-C2_U4A_RX1P-PadC2)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C2 [U4A_RX1P] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 10.705,
+                        "y": 14.635
+                    },
+                    "uuid": "bf5dc6b3-2820-47fa-81db-f9ed382d7503"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_RX1N) stimmt nicht mit dem im Schaltplan (unconnected-(J1-C3_U4A_RX1N-PadC3)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C3 [U4A_RX1N] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 11.975,
+                        "y": 14.635
+                    },
+                    "uuid": "ff44d013-d537-4aed-8d56-4a9ab6a442dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-C4_GND-PadC4)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C4 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 13.245,
+                        "y": 14.635
+                    },
+                    "uuid": "b65ad35e-9af6-4e30-829b-a0462349d0cc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_RX2P) stimmt nicht mit dem im Schaltplan (unconnected-(J1-C5_U4A_RX2P-PadC5)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C5 [U4A_RX2P] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 14.515,
+                        "y": 14.635
+                    },
+                    "uuid": "d1bf1753-f9d7-4fcf-aa16-9f617a529f56"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_RX2N) stimmt nicht mit dem im Schaltplan (unconnected-(J1-C6_U4A_RX2N-PadC6)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C6 [U4A_RX2N] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 15.785,
+                        "y": 14.635
+                    },
+                    "uuid": "b2c5ad5a-a0e1-4380-87e6-71d23ca6b28d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-C7_GND-PadC7)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C7 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 17.055,
+                        "y": 14.635
+                    },
+                    "uuid": "f33f5861-4870-4a7b-9569-804e3092d5f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_SBU1) stimmt nicht mit dem im Schaltplan (unconnected-(J1-C8_U4A_SBU1-PadC8)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C8 [U4A_SBU1] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 18.325,
+                        "y": 14.635
+                    },
+                    "uuid": "498b0f6f-5b2c-46e2-963d-4f40c8255149"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (DOCK_DET_L) stimmt nicht mit dem im Schaltplan (unconnected-(J1-C9_DOCK_DET_L-PadC9)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C9 [DOCK_DET_L] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 19.595,
+                        "y": 14.635
+                    },
+                    "uuid": "fc4bbc0d-2573-4a47-8796-9b70e8f56dda"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (PWR_BTN_SYNC_L) stimmt nicht mit dem im Schaltplan (unconnected-(J1-C10_PWR_BTN_SYNC_L-PadC10)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C10 [PWR_BTN_SYNC_L] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 20.865,
+                        "y": 14.635
+                    },
+                    "uuid": "e7ef44a7-8c7f-482b-b297-73f8100d032a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (PERST_DOCK_L) stimmt nicht mit dem im Schaltplan (unconnected-(J1-C11_PERST_DOCK_L-PadC11)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C11 [PERST_DOCK_L] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 22.135,
+                        "y": 14.635
+                    },
+                    "uuid": "f19b2833-c604-4021-a544-8846d5d7cfb5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-C12_GND-PadC12)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C12 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 23.405,
+                        "y": 14.635
+                    },
+                    "uuid": "8380b79f-e578-40ef-a437-6f13fbf342e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-C13_GND-PadC13)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C13 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 24.675,
+                        "y": 14.635
+                    },
+                    "uuid": "92a9eb12-3733-4bb7-adf4-af2330f297cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_RX1P) stimmt nicht mit dem im Schaltplan (unconnected-(J1-C14_U4B_RX1P-PadC14)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C14 [U4B_RX1P] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 25.945,
+                        "y": 14.635
+                    },
+                    "uuid": "e7dfa315-2c9f-4607-8b43-d2cca18437ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_RX1N) stimmt nicht mit dem im Schaltplan (unconnected-(J1-C15_U4B_RX1N-PadC15)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C15 [U4B_RX1N] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 27.215,
+                        "y": 14.635
+                    },
+                    "uuid": "363a5b31-7825-4cf9-996d-b4a270780827"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-C16_GND-PadC16)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C16 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 28.485,
+                        "y": 14.635
+                    },
+                    "uuid": "e8f4c9b9-37fb-4ef6-ac9a-602f0b5f9367"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_RX2P) stimmt nicht mit dem im Schaltplan (unconnected-(J1-C17_U4B_RX2P-PadC17)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C17 [U4B_RX2P] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 29.755,
+                        "y": 14.635
+                    },
+                    "uuid": "f0c45878-89db-42af-a020-a51f4abe8fce"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_RX2N) stimmt nicht mit dem im Schaltplan (unconnected-(J1-C18_U4B_RX2N-PadC18)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C18 [U4B_RX2N] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 31.025,
+                        "y": 14.635
+                    },
+                    "uuid": "14ef5afc-3297-4ae9-8434-a2de816fa74a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_SBU1) stimmt nicht mit dem im Schaltplan (unconnected-(J1-C19_U4B_SBU1-PadC19)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C19 [U4B_SBU1] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 32.295,
+                        "y": 14.635
+                    },
+                    "uuid": "61821ff7-1abf-4eaf-b94a-3c5eb0c0c7ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-C20_GND-PadC20)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C20 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 33.565,
+                        "y": 14.635
+                    },
+                    "uuid": "759443a7-d9ca-44e1-8f25-71ab3936a36c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-D1_GND-PadD1)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D1 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 9.435,
+                        "y": 15.905
+                    },
+                    "uuid": "458d121c-fbc0-4293-91de-0bc1f0651398"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-D2_GND-PadD2)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D2 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 10.705,
+                        "y": 15.905
+                    },
+                    "uuid": "973e3cfd-6039-4f18-a83a-b4ab71fa42c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-D3_GND-PadD3)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D3 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 11.975,
+                        "y": 15.905
+                    },
+                    "uuid": "40d8f4c7-9bc0-4923-ac42-a032eaa6e29e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-D4_GND-PadD4)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D4 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 13.245,
+                        "y": 15.905
+                    },
+                    "uuid": "be1c0e3e-273c-4fc7-9370-d116df02e245"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-D5_GND-PadD5)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D5 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 14.515,
+                        "y": 15.905
+                    },
+                    "uuid": "471bf16f-a852-49bf-a1b4-4bf5585de5e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-D6_GND-PadD6)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D6 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 15.785,
+                        "y": 15.905
+                    },
+                    "uuid": "e6ed97b0-2eb4-451f-bff4-73eb164742ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-D7_GND-PadD7)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D7 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 17.055,
+                        "y": 15.905
+                    },
+                    "uuid": "8110e5a4-7b00-4810-b28b-8e599ace5c5d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_SBU2) stimmt nicht mit dem im Schaltplan (unconnected-(J1-D8_U4A_SBU2-PadD8)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D8 [U4A_SBU2] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 18.325,
+                        "y": 15.905
+                    },
+                    "uuid": "d4743be7-0d2f-468f-9383-2eb355ebcd02"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SLAB_STACK_DET_L) stimmt nicht mit dem im Schaltplan (unconnected-(J1-D9_SLAB_STACK_DET_L-PadD9)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D9 [SLAB_STACK_DET_L] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 19.595,
+                        "y": 15.905
+                    },
+                    "uuid": "c6eb6988-8179-421f-9f93-b3a0839bdf5b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (WAKE_L) stimmt nicht mit dem im Schaltplan (unconnected-(J1-D10_WAKE_L-PadD10)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D10 [WAKE_L] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 20.865,
+                        "y": 15.905
+                    },
+                    "uuid": "465be53a-931e-459f-a3a1-8e18e5e19848"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (CLKREQ_DOCK_L) stimmt nicht mit dem im Schaltplan (unconnected-(J1-D11_CLKREQ_DOCK_L-PadD11)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D11 [CLKREQ_DOCK_L] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 22.135,
+                        "y": 15.905
+                    },
+                    "uuid": "bbd2f088-4597-42be-a284-ceb690d33d5f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-D12_GND-PadD12)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D12 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 23.405,
+                        "y": 15.905
+                    },
+                    "uuid": "a1bba6d3-4c3d-4dd5-a5bf-48966343fb72"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-D13_GND-PadD13)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D13 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 24.675,
+                        "y": 15.905
+                    },
+                    "uuid": "4a5f551d-581e-4f64-91d5-35e19b7fa4b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-D14_GND-PadD14)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D14 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 25.945,
+                        "y": 15.905
+                    },
+                    "uuid": "3b56f350-c42f-43cd-be75-68271fe02580"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-D15_GND-PadD15)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D15 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 27.215,
+                        "y": 15.905
+                    },
+                    "uuid": "b2875345-58d6-4373-973d-9d777e79d795"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-D16_GND-PadD16)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D16 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 28.485,
+                        "y": 15.905
+                    },
+                    "uuid": "1d025209-6c7f-46f9-930c-93d1a6b58435"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-D17_GND-PadD17)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D17 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 29.755,
+                        "y": 15.905
+                    },
+                    "uuid": "38cd5908-aefe-4c2f-9829-dd68f61f0854"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-D18_GND-PadD18)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D18 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 31.025,
+                        "y": 15.905
+                    },
+                    "uuid": "f661d3c7-4ef8-43dc-b3eb-040d0a594efd"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_SBU2) stimmt nicht mit dem im Schaltplan (unconnected-(J1-D19_U4B_SBU2-PadD19)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D19 [U4B_SBU2] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 32.295,
+                        "y": 15.905
+                    },
+                    "uuid": "926594d3-8c08-472e-b820-bacf125180b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J1-D20_GND-PadD20)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D20 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 33.565,
+                        "y": 15.905
+                    },
+                    "uuid": "f15b692b-eff4-47f2-9a9f-eb6ccdc82a78"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-A1_GND-PadA1)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A1 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 9.435,
+                        "y": 12.095
+                    },
+                    "uuid": "9f503c9a-109a-493e-aeae-9ff7336c54b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_TX1P) stimmt nicht mit dem im Schaltplan (unconnected-(J2-A2_U4A_TX1P-PadA2)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A2 [U4A_TX1P] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 10.705,
+                        "y": 12.095
+                    },
+                    "uuid": "af80498b-ba0f-44a9-8dc7-fced46e309ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_TX1N) stimmt nicht mit dem im Schaltplan (unconnected-(J2-A3_U4A_TX1N-PadA3)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A3 [U4A_TX1N] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 11.975,
+                        "y": 12.095
+                    },
+                    "uuid": "96bb1977-eae1-4694-8805-e98b6459f06c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-A4_GND-PadA4)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A4 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 13.245,
+                        "y": 12.095
+                    },
+                    "uuid": "5f1bae48-70d4-416c-b01c-475ef3acae6a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_TX2P) stimmt nicht mit dem im Schaltplan (unconnected-(J2-A5_U4A_TX2P-PadA5)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A5 [U4A_TX2P] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 14.515,
+                        "y": 12.095
+                    },
+                    "uuid": "0bf5d1d6-2cdf-4832-a4b7-d0d4f210fbaf"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_TX2N) stimmt nicht mit dem im Schaltplan (unconnected-(J2-A6_U4A_TX2N-PadA6)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A6 [U4A_TX2N] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 15.785,
+                        "y": 12.095
+                    },
+                    "uuid": "1d2e42a4-39c0-40c1-9323-31aa11397c71"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-A7_GND-PadA7)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A7 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 17.055,
+                        "y": 12.095
+                    },
+                    "uuid": "eab7e61d-47a9-4a3e-a631-80a7324445c3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_DP) stimmt nicht mit dem im Schaltplan (unconnected-(J2-A8_U4A_DP-PadA8)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A8 [U4A_DP] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 18.325,
+                        "y": 12.095
+                    },
+                    "uuid": "dc9e86a7-a27e-4f7e-9bb3-3906c3204246"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_CC1) stimmt nicht mit dem im Schaltplan (unconnected-(J2-A9_U4A_CC1-PadA9)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A9 [U4A_CC1] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 19.595,
+                        "y": 12.095
+                    },
+                    "uuid": "518f414f-84f8-47c7-8144-afe796326690"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SMBUS_SCL) stimmt nicht mit dem im Schaltplan (unconnected-(J2-A10_SMBUS_SCL-PadA10)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A10 [SMBUS_SCL] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 20.865,
+                        "y": 12.095
+                    },
+                    "uuid": "123b95dd-046b-4212-9c06-d8a7bb393dde"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SLAB_ID0) stimmt nicht mit dem im Schaltplan (unconnected-(J2-A11_SLAB_ID0-PadA11)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A11 [SLAB_ID0] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 22.135,
+                        "y": 12.095
+                    },
+                    "uuid": "1617acf3-4418-4242-a105-20d988c1ee50"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+5V_AUX) stimmt nicht mit dem im Schaltplan (unconnected-(J2-A12_+5V_AUX-PadA12)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A12 [+5V_AUX] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 23.405,
+                        "y": 12.095
+                    },
+                    "uuid": "bfbca2cd-3063-4866-865b-37591f2a1898"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-A13_GND-PadA13)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A13 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 24.675,
+                        "y": 12.095
+                    },
+                    "uuid": "202033f1-fb1d-444e-884f-ddfafc010d00"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_TX1P) stimmt nicht mit dem im Schaltplan (unconnected-(J2-A14_U4B_TX1P-PadA14)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A14 [U4B_TX1P] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 25.945,
+                        "y": 12.095
+                    },
+                    "uuid": "78eeed3e-c6b6-4247-8d76-a50570f9b6e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_TX1N) stimmt nicht mit dem im Schaltplan (unconnected-(J2-A15_U4B_TX1N-PadA15)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A15 [U4B_TX1N] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 27.215,
+                        "y": 12.095
+                    },
+                    "uuid": "ed8fc827-27e4-4388-a234-fd04c6f11e8d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-A16_GND-PadA16)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A16 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 28.485,
+                        "y": 12.095
+                    },
+                    "uuid": "4bf1b54f-0f69-4e2d-bc53-b60008c32296"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_TX2P) stimmt nicht mit dem im Schaltplan (unconnected-(J2-A17_U4B_TX2P-PadA17)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A17 [U4B_TX2P] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 29.755,
+                        "y": 12.095
+                    },
+                    "uuid": "75549a5f-a254-48a2-883d-d0d9ff8560c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_TX2N) stimmt nicht mit dem im Schaltplan (unconnected-(J2-A18_U4B_TX2N-PadA18)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A18 [U4B_TX2N] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 31.025,
+                        "y": 12.095
+                    },
+                    "uuid": "e866653d-fed0-4899-9d70-042caa8337e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_DP) stimmt nicht mit dem im Schaltplan (unconnected-(J2-A19_U4B_DP-PadA19)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A19 [U4B_DP] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 32.295,
+                        "y": 12.095
+                    },
+                    "uuid": "2b083642-5407-47c9-8cb8-a395643d9076"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_CC1) stimmt nicht mit dem im Schaltplan (unconnected-(J2-A20_U4B_CC1-PadA20)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad A20 [U4B_CC1] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 33.565,
+                        "y": 12.095
+                    },
+                    "uuid": "5c40781f-ea0c-49e1-992b-a75f8990d8b6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-B1_GND-PadB1)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B1 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 9.435,
+                        "y": 13.365
+                    },
+                    "uuid": "a5a9e6b2-8c73-47f9-9a4e-b314cb2998d3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-B2_GND-PadB2)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B2 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 10.705,
+                        "y": 13.365
+                    },
+                    "uuid": "2c681437-a6a4-4e9d-9baf-333d9ae266d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-B3_GND-PadB3)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B3 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 11.975,
+                        "y": 13.365
+                    },
+                    "uuid": "4ce20184-6173-4e1d-8be1-480dc2ca6148"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-B4_GND-PadB4)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B4 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 13.245,
+                        "y": 13.365
+                    },
+                    "uuid": "a51d1da4-0ccd-4ea8-8bc3-b14a79db3889"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-B5_GND-PadB5)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B5 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 14.515,
+                        "y": 13.365
+                    },
+                    "uuid": "c8a710ee-183a-47d1-bc9f-0c319ade0de9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-B6_GND-PadB6)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B6 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 15.785,
+                        "y": 13.365
+                    },
+                    "uuid": "810ba979-e145-4c04-a6f9-113de365b19b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-B7_GND-PadB7)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B7 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 17.055,
+                        "y": 13.365
+                    },
+                    "uuid": "ca6a9805-0600-44c4-b817-be9236984805"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_DN) stimmt nicht mit dem im Schaltplan (unconnected-(J2-B8_U4A_DN-PadB8)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B8 [U4A_DN] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 18.325,
+                        "y": 13.365
+                    },
+                    "uuid": "59c759a8-7117-4c79-b7ed-dc35347464e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_CC2) stimmt nicht mit dem im Schaltplan (unconnected-(J2-B9_U4A_CC2-PadB9)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B9 [U4A_CC2] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 19.595,
+                        "y": 13.365
+                    },
+                    "uuid": "5b5e5696-3e1c-4fcd-89cf-f99584cb5c86"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SMBUS_SDA) stimmt nicht mit dem im Schaltplan (unconnected-(J2-B10_SMBUS_SDA-PadB10)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B10 [SMBUS_SDA] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 20.865,
+                        "y": 13.365
+                    },
+                    "uuid": "98a22efc-0448-4333-99d3-1585975c1030"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SLAB_ID1) stimmt nicht mit dem im Schaltplan (unconnected-(J2-B11_SLAB_ID1-PadB11)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B11 [SLAB_ID1] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 22.135,
+                        "y": 13.365
+                    },
+                    "uuid": "03392150-7db8-40c7-806a-1a938da6a16f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+5V_AUX) stimmt nicht mit dem im Schaltplan (unconnected-(J2-B12_+5V_AUX-PadB12)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B12 [+5V_AUX] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 23.405,
+                        "y": 13.365
+                    },
+                    "uuid": "9e93d1c5-aee4-474f-b67f-48a092efccab"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-B13_GND-PadB13)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B13 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 24.675,
+                        "y": 13.365
+                    },
+                    "uuid": "1be6bacc-a032-432d-9975-d61b5dd704c8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-B14_GND-PadB14)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B14 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 25.945,
+                        "y": 13.365
+                    },
+                    "uuid": "32179b99-c7af-4361-965f-76f87ce16065"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-B15_GND-PadB15)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B15 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 27.215,
+                        "y": 13.365
+                    },
+                    "uuid": "2413cb7a-c4d5-40f2-af35-02a9d4579847"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-B16_GND-PadB16)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B16 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 28.485,
+                        "y": 13.365
+                    },
+                    "uuid": "83047029-47c6-4f9b-a0bf-95bdfab8fcd6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-B17_GND-PadB17)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B17 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 29.755,
+                        "y": 13.365
+                    },
+                    "uuid": "e31773d6-0758-41ec-bf4e-084ac900aea5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-B18_GND-PadB18)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B18 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 31.025,
+                        "y": 13.365
+                    },
+                    "uuid": "3a892783-989f-4f8d-8cca-881181a80367"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_DN) stimmt nicht mit dem im Schaltplan (unconnected-(J2-B19_U4B_DN-PadB19)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B19 [U4B_DN] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 32.295,
+                        "y": 13.365
+                    },
+                    "uuid": "0cd6f2b2-a5f2-4474-95bc-abe550b29daa"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_CC2) stimmt nicht mit dem im Schaltplan (unconnected-(J2-B20_U4B_CC2-PadB20)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad B20 [U4B_CC2] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 33.565,
+                        "y": 13.365
+                    },
+                    "uuid": "5bcd32dd-6329-4dd9-b7fc-1b1c3f800d34"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-C1_GND-PadC1)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C1 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 9.435,
+                        "y": 14.635
+                    },
+                    "uuid": "d324f28d-a579-44e6-bec3-51e28a2d5211"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_RX1P) stimmt nicht mit dem im Schaltplan (unconnected-(J2-C2_U4A_RX1P-PadC2)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C2 [U4A_RX1P] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 10.705,
+                        "y": 14.635
+                    },
+                    "uuid": "1c3ab8f6-64e8-432f-a465-52489bf14ea7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_RX1N) stimmt nicht mit dem im Schaltplan (unconnected-(J2-C3_U4A_RX1N-PadC3)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C3 [U4A_RX1N] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 11.975,
+                        "y": 14.635
+                    },
+                    "uuid": "4658b2b1-84f8-4428-8355-e2001d873ea4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-C4_GND-PadC4)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C4 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 13.245,
+                        "y": 14.635
+                    },
+                    "uuid": "549de605-f769-4c3f-9fb7-a96aa1184a45"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_RX2P) stimmt nicht mit dem im Schaltplan (unconnected-(J2-C5_U4A_RX2P-PadC5)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C5 [U4A_RX2P] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 14.515,
+                        "y": 14.635
+                    },
+                    "uuid": "66f7f652-d457-49bf-b0f5-b25bb9130ade"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_RX2N) stimmt nicht mit dem im Schaltplan (unconnected-(J2-C6_U4A_RX2N-PadC6)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C6 [U4A_RX2N] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 15.785,
+                        "y": 14.635
+                    },
+                    "uuid": "ee56faab-613a-452d-82cb-a29b28983d66"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-C7_GND-PadC7)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C7 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 17.055,
+                        "y": 14.635
+                    },
+                    "uuid": "60b0be3c-1601-4d3a-979d-bcdb30801d1f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_SBU1) stimmt nicht mit dem im Schaltplan (unconnected-(J2-C8_U4A_SBU1-PadC8)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C8 [U4A_SBU1] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 18.325,
+                        "y": 14.635
+                    },
+                    "uuid": "57d4bc3a-83da-419d-9bc4-cbde07f1fc6c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (DOCK_DET_L) stimmt nicht mit dem im Schaltplan (unconnected-(J2-C9_DOCK_DET_L-PadC9)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C9 [DOCK_DET_L] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 19.595,
+                        "y": 14.635
+                    },
+                    "uuid": "8b1a2c22-8dc6-4912-bbee-748084d734ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (PWR_BTN_SYNC_L) stimmt nicht mit dem im Schaltplan (unconnected-(J2-C10_PWR_BTN_SYNC_L-PadC10)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C10 [PWR_BTN_SYNC_L] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 20.865,
+                        "y": 14.635
+                    },
+                    "uuid": "dcb1e525-6a78-442c-be79-a3e42f16cf7b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (PERST_DOCK_L) stimmt nicht mit dem im Schaltplan (unconnected-(J2-C11_PERST_DOCK_L-PadC11)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C11 [PERST_DOCK_L] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 22.135,
+                        "y": 14.635
+                    },
+                    "uuid": "fe371f95-366f-49a3-8dd7-4e54d5ae5fa4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-C12_GND-PadC12)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C12 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 23.405,
+                        "y": 14.635
+                    },
+                    "uuid": "1f8a3515-30fd-45f5-a79d-05c0a2c9cc86"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-C13_GND-PadC13)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C13 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 24.675,
+                        "y": 14.635
+                    },
+                    "uuid": "8702deba-b7eb-45e0-bac1-77311b7c62eb"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_RX1P) stimmt nicht mit dem im Schaltplan (unconnected-(J2-C14_U4B_RX1P-PadC14)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C14 [U4B_RX1P] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 25.945,
+                        "y": 14.635
+                    },
+                    "uuid": "d58430ca-40ea-4e9c-9c7b-3eaea0b5d5bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_RX1N) stimmt nicht mit dem im Schaltplan (unconnected-(J2-C15_U4B_RX1N-PadC15)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C15 [U4B_RX1N] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 27.215,
+                        "y": 14.635
+                    },
+                    "uuid": "86326388-e056-4e90-929a-76eb818b2d9e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-C16_GND-PadC16)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C16 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 28.485,
+                        "y": 14.635
+                    },
+                    "uuid": "954de88c-a6e8-4e00-b2f0-0d5a1ceb62b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_RX2P) stimmt nicht mit dem im Schaltplan (unconnected-(J2-C17_U4B_RX2P-PadC17)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C17 [U4B_RX2P] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 29.755,
+                        "y": 14.635
+                    },
+                    "uuid": "73adc2e6-4163-4d82-be50-aaa6042d22bf"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_RX2N) stimmt nicht mit dem im Schaltplan (unconnected-(J2-C18_U4B_RX2N-PadC18)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C18 [U4B_RX2N] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 31.025,
+                        "y": 14.635
+                    },
+                    "uuid": "e32f4dfb-5520-47df-b156-a6aba364f703"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_SBU1) stimmt nicht mit dem im Schaltplan (unconnected-(J2-C19_U4B_SBU1-PadC19)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C19 [U4B_SBU1] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 32.295,
+                        "y": 14.635
+                    },
+                    "uuid": "1e0d46e2-24da-4f5a-a93d-1e2f325e016e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-C20_GND-PadC20)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad C20 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 33.565,
+                        "y": 14.635
+                    },
+                    "uuid": "0348bf30-5c4b-4e7a-a46b-cf54108f76b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-D1_GND-PadD1)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D1 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 9.435,
+                        "y": 15.905
+                    },
+                    "uuid": "f2e17018-7423-496d-aeca-46eda92f6eeb"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-D2_GND-PadD2)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D2 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 10.705,
+                        "y": 15.905
+                    },
+                    "uuid": "2fa21d5a-e45f-4964-917b-7b298f052fa3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-D3_GND-PadD3)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D3 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 11.975,
+                        "y": 15.905
+                    },
+                    "uuid": "d6086c91-e27a-4778-9e85-24d9067cc36c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-D4_GND-PadD4)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D4 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 13.245,
+                        "y": 15.905
+                    },
+                    "uuid": "89f2e700-d47e-4262-af4c-50911c1b7641"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-D5_GND-PadD5)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D5 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 14.515,
+                        "y": 15.905
+                    },
+                    "uuid": "41080f8f-50a3-4ed3-8567-c69dbb0bd566"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-D6_GND-PadD6)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D6 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 15.785,
+                        "y": 15.905
+                    },
+                    "uuid": "4d4e593d-2f0d-40ab-be79-da1ccebfce79"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-D7_GND-PadD7)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D7 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 17.055,
+                        "y": 15.905
+                    },
+                    "uuid": "66ed606f-b934-4f5a-8d55-1cfccb01a4ff"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4A_SBU2) stimmt nicht mit dem im Schaltplan (unconnected-(J2-D8_U4A_SBU2-PadD8)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D8 [U4A_SBU2] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 18.325,
+                        "y": 15.905
+                    },
+                    "uuid": "146cd7b6-7fcd-4a32-8e56-bb3edd116bde"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SLAB_STACK_DET_L) stimmt nicht mit dem im Schaltplan (unconnected-(J2-D9_SLAB_STACK_DET_L-PadD9)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D9 [SLAB_STACK_DET_L] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 19.595,
+                        "y": 15.905
+                    },
+                    "uuid": "8f0b4a59-9d04-4b3a-93d4-f428d0f37389"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (WAKE_L) stimmt nicht mit dem im Schaltplan (unconnected-(J2-D10_WAKE_L-PadD10)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D10 [WAKE_L] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 20.865,
+                        "y": 15.905
+                    },
+                    "uuid": "b6751c93-be36-4a22-97a8-f8a8749dbd4c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (CLKREQ_DOCK_L) stimmt nicht mit dem im Schaltplan (unconnected-(J2-D11_CLKREQ_DOCK_L-PadD11)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D11 [CLKREQ_DOCK_L] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 22.135,
+                        "y": 15.905
+                    },
+                    "uuid": "f38c9399-a25c-461c-ba1d-cc344c9c11af"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-D12_GND-PadD12)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D12 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 23.405,
+                        "y": 15.905
+                    },
+                    "uuid": "f1e38c13-ad1d-4aa5-b3e4-0b3c16d04a35"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-D13_GND-PadD13)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D13 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 24.675,
+                        "y": 15.905
+                    },
+                    "uuid": "ecd2875d-076e-4654-b963-6ab073f929d8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-D14_GND-PadD14)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D14 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 25.945,
+                        "y": 15.905
+                    },
+                    "uuid": "4d474492-072a-4146-bd44-eebc163cc370"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-D15_GND-PadD15)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D15 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 27.215,
+                        "y": 15.905
+                    },
+                    "uuid": "aae165e3-7030-406c-b2e7-756383265c45"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-D16_GND-PadD16)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D16 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 28.485,
+                        "y": 15.905
+                    },
+                    "uuid": "2ece6b8a-b319-4d43-82da-4db4777fb969"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-D17_GND-PadD17)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D17 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 29.755,
+                        "y": 15.905
+                    },
+                    "uuid": "a5760f6c-87d8-4ff2-be01-5cc3f7039dcd"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-D18_GND-PadD18)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D18 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 31.025,
+                        "y": 15.905
+                    },
+                    "uuid": "e2b5d6a4-2d14-4d5b-91b0-c3b8610fa7a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (U4B_SBU2) stimmt nicht mit dem im Schaltplan (unconnected-(J2-D19_U4B_SBU2-PadD19)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D19 [U4B_SBU2] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 32.295,
+                        "y": 15.905
+                    },
+                    "uuid": "5abf5593-25d9-4da2-8bc7-bbe8336ab76c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J2-D20_GND-PadD20)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad D20 [GND] von J2 auf B.Cu",
+                    "pos": {
+                        "x": 33.565,
+                        "y": 15.905
+                    },
+                    "uuid": "69d6e2d0-95c9-4d5a-a7ab-00eb1cbb25ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+48V_UP) stimmt nicht mit dem im Schaltplan (unconnected-(J3-BLADE_1-Pad1)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [+48V_UP] von J3 auf F.Cu",
+                    "pos": {
+                        "x": 51.5,
+                        "y": 11.0
+                    },
+                    "uuid": "71aa9cb9-8dca-468c-9217-43b1f7805d61"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+48V_UP) stimmt nicht mit dem im Schaltplan (unconnected-(J3-BLADE_2-Pad2)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [+48V_UP] von J3 auf F.Cu",
+                    "pos": {
+                        "x": 51.5,
+                        "y": 13.0
+                    },
+                    "uuid": "030ac9f8-3c58-4faa-ae95-c429f3b3a835"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J3-BLADE_3-Pad3)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 3 [GND] von J3 auf F.Cu",
+                    "pos": {
+                        "x": 51.5,
+                        "y": 15.0
+                    },
+                    "uuid": "53023e15-0a28-4705-8f50-d97ba305cf6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J3-BLADE_4-Pad4)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 4 [GND] von J3 auf F.Cu",
+                    "pos": {
+                        "x": 51.5,
+                        "y": 17.0
+                    },
+                    "uuid": "eb35d55e-ce9c-4cce-90bb-4d4ad22c720d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad fehlt Netz gemäß Schaltplan (unconnected-(J3-WELD_TAB-PadMP))",
+            "items": [
+                {
+                    "description": "Durchsteckpad MP [<no net>] von J3",
+                    "pos": {
+                        "x": 53.0,
+                        "y": 9.0
+                    },
+                    "uuid": "44b32b35-398d-4348-a5fa-b405182372d8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad fehlt Netz gemäß Schaltplan (unconnected-(J3-WELD_TAB-PadMP))",
+            "items": [
+                {
+                    "description": "Durchsteckpad MP [<no net>] von J3",
+                    "pos": {
+                        "x": 51.0,
+                        "y": 9.0
+                    },
+                    "uuid": "d0a8b7ba-175e-48ff-a5d2-053ee1a317df"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad fehlt Netz gemäß Schaltplan (unconnected-(J3-WELD_TAB-PadMP))",
+            "items": [
+                {
+                    "description": "Durchsteckpad MP [<no net>] von J3",
+                    "pos": {
+                        "x": 52.5,
+                        "y": 19.0
+                    },
+                    "uuid": "7ae2d6b8-8c2f-44e8-89df-86e8f4eb8ff3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad fehlt Netz gemäß Schaltplan (unconnected-(J3-WELD_TAB-PadMP))",
+            "items": [
+                {
+                    "description": "Durchsteckpad MP [<no net>] von J3",
+                    "pos": {
+                        "x": 50.5,
+                        "y": 19.0
+                    },
+                    "uuid": "c9fd81c8-159f-463b-86fd-b614bd72c5c5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad fehlt Netz gemäß Schaltplan (unconnected-(J4-BLADE_1-Pad1))",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] von J4 auf B.Cu",
+                    "pos": {
+                        "x": 51.5,
+                        "y": 11.0
+                    },
+                    "uuid": "d2620127-2d48-4a7d-96e7-2b391568ac23"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad fehlt Netz gemäß Schaltplan (unconnected-(J4-BLADE_2-Pad2))",
+            "items": [
+                {
+                    "description": "Pad 2 [<no net>] von J4 auf B.Cu",
+                    "pos": {
+                        "x": 51.5,
+                        "y": 13.0
+                    },
+                    "uuid": "dcdaff8e-ab03-48f6-a334-59db749417af"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad fehlt Netz gemäß Schaltplan (unconnected-(J4-BLADE_3-Pad3))",
+            "items": [
+                {
+                    "description": "Pad 3 [<no net>] von J4 auf B.Cu",
+                    "pos": {
+                        "x": 51.5,
+                        "y": 15.0
+                    },
+                    "uuid": "600d5f1a-2fd7-48e1-8dd1-71c2db520548"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad fehlt Netz gemäß Schaltplan (unconnected-(J4-BLADE_4-Pad4))",
+            "items": [
+                {
+                    "description": "Pad 4 [<no net>] von J4 auf B.Cu",
+                    "pos": {
+                        "x": 51.5,
+                        "y": 17.0
+                    },
+                    "uuid": "21a763c4-e5d6-41d1-bd19-6874ae3ce6eb"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad fehlt Netz gemäß Schaltplan (unconnected-(J4-WELD_TAB-PadMP))",
+            "items": [
+                {
+                    "description": "Durchsteckpad MP [<no net>] von J4",
+                    "pos": {
+                        "x": 52.3,
+                        "y": 7.15
+                    },
+                    "uuid": "e9db31a6-cb59-4819-b4c0-53eea78ad413"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad fehlt Netz gemäß Schaltplan (unconnected-(J4-WELD_TAB-PadMP))",
+            "items": [
+                {
+                    "description": "Durchsteckpad MP [<no net>] von J4",
+                    "pos": {
+                        "x": 50.3,
+                        "y": 7.15
+                    },
+                    "uuid": "62c591e6-34d4-4362-a029-765bf01a7e8e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad fehlt Netz gemäß Schaltplan (unconnected-(J4-WELD_TAB-PadMP))",
+            "items": [
+                {
+                    "description": "Durchsteckpad MP [<no net>] von J4",
+                    "pos": {
+                        "x": 51.8,
+                        "y": 20.85
+                    },
+                    "uuid": "41abb7d8-ad71-4caf-9820-e276bb80b2ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad fehlt Netz gemäß Schaltplan (unconnected-(J4-WELD_TAB-PadMP))",
+            "items": [
+                {
+                    "description": "Durchsteckpad MP [<no net>] von J4",
+                    "pos": {
+                        "x": 49.8,
+                        "y": 20.85
+                    },
+                    "uuid": "05799df7-5af3-477a-b6a1-ec8b8e093845"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (unconnected-(J5-NEG-Pad1)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Durchsteckpad 1 [GND] von J5",
+                    "pos": {
+                        "x": 58.0,
+                        "y": 16.5
+                    },
+                    "uuid": "38de66c6-d9fd-468b-b48f-d0d78c2d462d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+48V_UP) stimmt nicht mit dem im Schaltplan (unconnected-(J5-POS-Pad2)) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Durchsteckpad 2 [+48V_UP] von J5",
+                    "pos": {
+                        "x": 58.0,
+                        "y": 11.5
+                    },
+                    "uuid": "ad93d270-1474-4221-b440-fd3a51a14982"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        }
+    ],
+    "source": "SlabPowerInjector_V19.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [+48V_UP] auf F.Cu, Länge 3,4500 mm",
+                    "pos": {
+                        "x": 45.4,
+                        "y": 23.75
+                    },
+                    "uuid": "2df2910d-30f0-4313-9071-346d001663a8"
+                },
+                {
+                    "description": "Leiterbahn [GND] auf F.Cu, Länge 3,2000 mm",
+                    "pos": {
+                        "x": 45.4,
+                        "y": 21.85
+                    },
+                    "uuid": "7fb816c6-7e65-45a8-855a-eab71fd098e5"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [+48V_UP] auf F.Cu, Länge 7,6500 mm",
+                    "pos": {
+                        "x": 45.2,
+                        "y": 2.85
+                    },
+                    "uuid": "2e6d2ae0-4ff0-42b1-bf64-12303007aaec"
+                },
+                {
+                    "description": "Leiterbahn [GND] auf F.Cu, Länge 3,2000 mm",
+                    "pos": {
+                        "x": 45.4,
+                        "y": 7.15
+                    },
+                    "uuid": "d9d0f342-a4ec-462a-b269-96f35e52951e"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze +48V_UP und GND)",
+            "items": [
+                {
+                    "description": "Via [+48V_UP] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 45.2,
+                        "y": 13.4
+                    },
+                    "uuid": "0f2e674d-acc5-4b65-9a8f-42ae2854e479"
+                },
+                {
+                    "description": "Leiterbahn [GND] auf In1.Cu, Länge 8,0313 mm",
+                    "pos": {
+                        "x": 45.2,
+                        "y": 14.6
+                    },
+                    "uuid": "8009cf6c-f4ee-4d37-a997-34256bb0e206"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze PWR_BTN_SYNC_L und GND)",
+            "items": [
+                {
+                    "description": "Via [PWR_BTN_SYNC_L] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 21.5,
+                        "y": 15.27
+                    },
+                    "uuid": "54c5f38d-4397-4a36-8b5b-a724cf9834b4"
+                },
+                {
+                    "description": "Leiterbahn [GND] auf In1.Cu, Länge 6,3500 mm",
+                    "pos": {
+                        "x": 17.69,
+                        "y": 15.27
+                    },
+                    "uuid": "8128a3bb-0005-49f4-b301-9558e93860e9"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze DOCK_DET_L und GND)",
+            "items": [
+                {
+                    "description": "Via [DOCK_DET_L] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 20.23,
+                        "y": 15.27
+                    },
+                    "uuid": "74c6a6df-f08c-4637-91d7-55e382220443"
+                },
+                {
+                    "description": "Leiterbahn [GND] auf In1.Cu, Länge 6,3500 mm",
+                    "pos": {
+                        "x": 17.69,
+                        "y": 15.27
+                    },
+                    "uuid": "8128a3bb-0005-49f4-b301-9558e93860e9"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze GND und U4A_SBU1)",
+            "items": [
+                {
+                    "description": "Leiterbahn [GND] auf In1.Cu, Länge 6,3500 mm",
+                    "pos": {
+                        "x": 17.69,
+                        "y": 15.27
+                    },
+                    "uuid": "8128a3bb-0005-49f4-b301-9558e93860e9"
+                },
+                {
+                    "description": "Via [U4A_SBU1] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 18.96,
+                        "y": 15.27
+                    },
+                    "uuid": "ba8d5617-2ed2-403e-beab-a9f5a1c0562a"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze GND und U4B_SBU2)",
+            "items": [
+                {
+                    "description": "Leiterbahn [GND] auf In1.Cu, Länge 2,5400 mm",
+                    "pos": {
+                        "x": 31.66,
+                        "y": 16.54
+                    },
+                    "uuid": "0c637999-7cfe-4545-aafb-bb1466d837c6"
+                },
+                {
+                    "description": "Via [U4B_SBU2] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 32.93,
+                        "y": 16.54
+                    },
+                    "uuid": "94554dd5-6bbd-4c8a-a1db-18d8d3d46cc2"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "items": [
+                {
+                    "description": "NPTH-Pad von J1",
+                    "pos": {
+                        "x": 7.53,
+                        "y": 14.0
+                    },
+                    "uuid": "907ba117-b72f-4874-a13c-1e8d032b41c8"
+                },
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 21.5,
+                        "y": 14.0
+                    },
+                    "uuid": "a14d27d4-f3e1-4ea5-8fcd-0cce7df167fa"
+                }
+            ],
+            "severity": "error",
+            "type": "npth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "items": [
+                {
+                    "description": "NPTH-Pad von J1",
+                    "pos": {
+                        "x": 35.47,
+                        "y": 14.0
+                    },
+                    "uuid": "54d5177c-7b24-4832-ad06-81c1e5019f97"
+                },
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 21.5,
+                        "y": 14.0
+                    },
+                    "uuid": "a14d27d4-f3e1-4ea5-8fcd-0cce7df167fa"
+                }
+            ],
+            "severity": "error",
+            "type": "npth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "Durchsteckpad MP [<no net>] von J4",
+                    "pos": {
+                        "x": 52.3,
+                        "y": 7.15
+                    },
+                    "uuid": "e9db31a6-cb59-4819-b4c0-53eea78ad413"
+                },
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 51.5,
+                        "y": 14.0
+                    },
+                    "uuid": "ca56fa81-1189-4b61-b60e-4e0f7bd2f761"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "Durchsteckpad MP [<no net>] von J4",
+                    "pos": {
+                        "x": 50.3,
+                        "y": 7.15
+                    },
+                    "uuid": "62c591e6-34d4-4362-a029-765bf01a7e8e"
+                },
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 51.5,
+                        "y": 14.0
+                    },
+                    "uuid": "ca56fa81-1189-4b61-b60e-4e0f7bd2f761"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "Durchsteckpad MP [<no net>] von J4",
+                    "pos": {
+                        "x": 51.8,
+                        "y": 20.85
+                    },
+                    "uuid": "41abb7d8-ad71-4caf-9820-e276bb80b2ac"
+                },
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 51.5,
+                        "y": 14.0
+                    },
+                    "uuid": "ca56fa81-1189-4b61-b60e-4e0f7bd2f761"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "Durchsteckpad MP [<no net>] von J4",
+                    "pos": {
+                        "x": 49.8,
+                        "y": 20.85
+                    },
+                    "uuid": "05799df7-5af3-477a-b6a1-ec8b8e093845"
+                },
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 51.5,
+                        "y": 14.0
+                    },
+                    "uuid": "ca56fa81-1189-4b61-b60e-4e0f7bd2f761"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "Durchsteckpad MP [<no net>] von J3",
+                    "pos": {
+                        "x": 53.0,
+                        "y": 9.0
+                    },
+                    "uuid": "44b32b35-398d-4348-a5fa-b405182372d8"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 51.5,
+                        "y": 14.0
+                    },
+                    "uuid": "d45b1bcd-66f7-4842-92fc-7a1269049396"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "Durchsteckpad MP [<no net>] von J3",
+                    "pos": {
+                        "x": 51.0,
+                        "y": 9.0
+                    },
+                    "uuid": "d0a8b7ba-175e-48ff-a5d2-053ee1a317df"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 51.5,
+                        "y": 14.0
+                    },
+                    "uuid": "d45b1bcd-66f7-4842-92fc-7a1269049396"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "Durchsteckpad MP [<no net>] von J3",
+                    "pos": {
+                        "x": 52.5,
+                        "y": 19.0
+                    },
+                    "uuid": "7ae2d6b8-8c2f-44e8-89df-86e8f4eb8ff3"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 51.5,
+                        "y": 14.0
+                    },
+                    "uuid": "d45b1bcd-66f7-4842-92fc-7a1269049396"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "Durchsteckpad MP [<no net>] von J3",
+                    "pos": {
+                        "x": 50.5,
+                        "y": 19.0
+                    },
+                    "uuid": "c9fd81c8-159f-463b-86fd-b614bd72c5c5"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 51.5,
+                        "y": 14.0
+                    },
+                    "uuid": "d45b1bcd-66f7-4842-92fc-7a1269049396"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen",
+            "items": [
+                {
+                    "description": "Leiterbahn [+48V_UP] auf F.Cu, Länge 7,6500 mm",
+                    "pos": {
+                        "x": 45.2,
+                        "y": 2.85
+                    },
+                    "uuid": "2e6d2ae0-4ff0-42b1-bf64-12303007aaec"
+                },
+                {
+                    "description": "Pad 2 [GND] von D1 auf F.Cu",
+                    "pos": {
+                        "x": 45.4,
+                        "y": 7.15
+                    },
+                    "uuid": "0bca8c68-f9c1-4ebc-8c2e-d4ab5475e5be"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen",
+            "items": [
+                {
+                    "description": "Leiterbahn [+48V_UP] auf F.Cu, Länge 3,4500 mm",
+                    "pos": {
+                        "x": 45.4,
+                        "y": 23.75
+                    },
+                    "uuid": "2df2910d-30f0-4313-9071-346d001663a8"
+                },
+                {
+                    "description": "Pad 2 [GND] von C1 auf F.Cu",
+                    "pos": {
+                        "x": 45.4,
+                        "y": 21.85
+                    },
+                    "uuid": "f4b98370-3589-4674-8fdf-851297d752c0"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Die aktuelle Konfiguration enthält die Footprint-Bibliothek \"Slab_Samtec\" nicht",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 21.5,
+                        "y": 14.0
+                    },
+                    "uuid": "3ec0010a-dc53-40f2-a838-9b70d753d77a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint \"AMASS_XT30PW-M_1x02_P2.50mm_Horizontal\" stimmt nicht mit Kopie in Bibliothek \"Connector_AMASS\" überein.",
+            "items": [
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 58.0,
+                        "y": 16.5
+                    },
+                    "uuid": "40ee1326-0064-491a-b373-87a0335aa2a2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Die aktuelle Konfiguration enthält die Footprint-Bibliothek \"Slab_Samtec\" nicht",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 21.5,
+                        "y": 14.0
+                    },
+                    "uuid": "a14d27d4-f3e1-4ea5-8fcd-0cce7df167fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Platinen-Text \"J4 DNP (+48V OPEN)\" auf B.Silkscreen",
+                    "pos": {
+                        "x": 51.0,
+                        "y": 26.2
+                    },
+                    "uuid": "227bf41d-34b9-48cd-a73f-d6949472848e"
+                },
+                {
+                    "description": "NPTH-Pad von H4",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 24.5
+                    },
+                    "uuid": "e03d4b96-f35c-49f4-9477-cfd241b3555d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Apollo (Sunshine-Fork mit integriertem SudoVDA Virtual Display) Vorlage fuer SlabBoard Headless Gaming/Workstation (Stand Nov 2026). Werte in apollo.conf / Web-UI uebernehmen.",
+  "sunshine_name": "SlabBoard-Host",
+  "origin_web_ui_allowed": "lan",
+  "upnp": "disabled",
+  "channels": 2,
+  "min_threads": 2,
+  "encoder": "nvenc",
+  "nvenc_preset": 4,
+  "nvenc_twopass": "quarter_res",
+  "nvenc_spatial_aq": "enabled",
+  "nvenc_vbv_increase": 0,
+  "hevc_mode": 2,
+  "av1_mode": 2,
+  "virtual_display": {
+    "driver": "SudoVDA",
+    "always_use_virtual_display": true,
+    "auto_match_client_resolution": true,
+    "auto_match_client_refresh_rate": true,
+    "hdr_10bit_enabled": true,
+    "destroy_on_disconnect": true
+  },
+  "apps": [
+    {
+      "name": "Desktop (Virtual Display HDR)",
+      "image-path": "desktop.png",
+      "virtual-display": true
+    },
+    {
+      "name": "Steam Big Picture",
+      "detached": [
+        "steam://open/bigpicture"
+      ],
+      "virtual-display": true
+    },
+    {
+      "name": "Blender + Flamenco UI",
+      "detached": [
+        "C:\\Program Files\\Blender Foundation\\Blender 4.4\\blender.exe"
+      ],
+      "virtual-display": true
+    }
+  ],
+  "_notes": [
+    "Fuer RTX 40/50 im Dock: av1_mode=2 (beste Qualitaet/Bitrate). Fuer RTX 30 oder AMD 780M: HEVC (hevc_mode=2) nutzen.",
+    "Fuer Tesla V100: kein AV1, HEVC ohne B-Frames -> H.264/HEVC kompatibel, aber Gaming-eGPU klar empfohlen.",
+    "Client: Moonlight (PC/TV) oder Artemis (Android) im LAN -> 5-15 ms Latenz bei 4K/120 HDR."
+  ]
+}

@@ -1,0 +1,9 @@
+* Slab V14 Fail-Safe (optimiert, 25 W = Hibernate/Lastspitze): 2 x 25 F EDLC als 2S1P = 12,5 F, ESR 25 mOhm je Zelle (50 mOhm gesamt), 2,6 V je Zelle (5,2 V Stapel),
+* Zellen: EDLCON BCT2R7M256YS1625A2NP01 (LCSC C39832982, 16 x 25 mm) bzw. guenstiger JIERONG JRCD2R7256N120027E (LCSC C7471021),
+* Rueckspeisung ueber Boost (LTC3350) mit 90 %, konstante Last 25 W, Ende bei 3,0 V Boost-Eingang (wie failsafe_v12_*.cir)
+C1 cap 0 12.5 ic=5.2
+R1 cap n1 0.05
+B1 n1 0 I = 25/0.9/max(V(n1),2.5)
+.tran 10m 40 uic
+.meas tran t_halte WHEN V(n1)=3.05 FALL=1
+.end

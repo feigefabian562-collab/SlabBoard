@@ -1,0 +1,4 @@
+refs,value,footprint,qty,mpn,unit_price_eur,source,note
+J2,"Amphenol F32Q-1A7x1-11014 (FPC 14-pol., 0,5 mm)",Slab:Amphenol_F32Q_14,1,F32Q-1A7H1-11014,1.10,https://www.digikey.com,"FC-V16: DigiKey/Mouser ~0,98-1,30 USD (~0,95-1,20 EUR) @1-50"
+H1 H2,Loch 2.2 mm,Slab:Loch_2.2,2,gebohrt,0.00,mechanisch,FC-V16: Bohrung auf PCB (0 EUR)
+P1 P2 P3 P4 P5 P6 P7 P8 P9 P10 P11 P12 P13 P23 P24 P25 P26 P27 P28 P29 P30 P31 P32 P33 P34 P35,Mill-Max 0906 Federstift,Slab:MillMax_0906_SMT,26,Mill-Max 0906-x-15-20-75-14-11-0,0.75,https://www.digikey.com,"FC-V16: DigiKey/Mouser ~0,72-0,86 USD (~0,70-0,80 EUR) @1"

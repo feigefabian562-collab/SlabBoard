@@ -1,0 +1,126 @@
+{
+ "Annahmen": {
+  "Lüfter": "Noctua-Datenblatt, Kennlinie linear, 15 % Einbauabschlag; Push-Pull = Drücke addiert",
+  "Slab-Kette K/W": "Die->IHS 0.5, PTM7950 0.05, Vapor Chamber 0.03, Heatpipes 0.05, Lamellenlötung 0.04, VC spart 0,03 gegenüber Kupferplatte",
+  "Grenzen": "Ryzen 7 PRO 8700GE Tjmax 95 °C (Ziel 90 °C); V100 Ziel 83 °C (Slowdown ca. 87 °C)",
+  "Bypass": "V11 10–15 %, V12 3 % (Schaumdichtung um Lüfter und Lamellen)"
+ },
+ "Slab 22 mm V11 (Vergleich)": {
+  "Tj bei 35 W, 25 °C Raum": 83.4,
+  "Pmax bis 95 °C, 25 °C Raum (W)": 43.0,
+  "Pmax bis 90 °C, 25 °C Raum (W)": 39.0,
+  "Tj bei 35 W, 30 °C Raum": 88.4,
+  "Pmax bis 95 °C, 30 °C Raum (W)": 39.0,
+  "Pmax bis 90 °C, 30 °C Raum (W)": 36.0,
+  "Lüfterdrehzahl für 35 W unter 85 °C (25 °C Raum)": "100 %",
+  "Lärm dabei dB(A)": 24.4,
+  "Luft l/s": 1.32,
+  "Druck Pa": 12.8
+ },
+ "Slab 22 mm V12": {
+  "Tj bei 35 W, 25 °C Raum": 76.5,
+  "Pmax bis 95 °C, 25 °C Raum (W)": 48.0,
+  "Pmax bis 90 °C, 25 °C Raum (W)": 45.0,
+  "Tj bei 35 W, 30 °C Raum": 81.5,
+  "Pmax bis 95 °C, 30 °C Raum (W)": 45.0,
+  "Pmax bis 90 °C, 30 °C Raum (W)": 41.0,
+  "Lüfterdrehzahl für 35 W unter 85 °C (25 °C Raum)": "85 %",
+  "Lärm dabei dB(A)": 20.8,
+  "Luft l/s": 1.32,
+  "Druck Pa": 12.8
+ },
+ "Slab Slim 18 mm V12": {
+  "Tj bei 35 W, 25 °C Raum": 89.7,
+  "Pmax bis 95 °C, 25 °C Raum (W)": 38.0,
+  "Pmax bis 90 °C, 25 °C Raum (W)": 35.0,
+  "Tj bei 35 W, 30 °C Raum": 94.7,
+  "Pmax bis 95 °C, 30 °C Raum (W)": 35.0,
+  "Pmax bis 90 °C, 30 °C Raum (W)": 32.0,
+  "Lüfterdrehzahl für 35 W unter 85 °C (25 °C Raum)": "nicht erreichbar",
+  "Lärm dabei dB(A)": null,
+  "Luft l/s": 0.92,
+  "Druck Pa": 13.9
+ },
+ "Slab Slim 18 mm V12, CPU geköpft": {
+  "Tj bei 35 W, 25 °C Raum": 82.7,
+  "Pmax bis 95 °C, 25 °C Raum (W)": 43.0,
+  "Pmax bis 90 °C, 25 °C Raum (W)": 40.0,
+  "Tj bei 35 W, 30 °C Raum": 87.7,
+  "Pmax bis 95 °C, 30 °C Raum (W)": 40.0,
+  "Pmax bis 90 °C, 30 °C Raum (W)": 37.0,
+  "Lüfterdrehzahl für 35 W unter 85 °C (25 °C Raum)": "100 %",
+  "Lärm dabei dB(A)": 24.4,
+  "Luft l/s": 0.92,
+  "Druck Pa": 13.9
+ },
+ "GPU-Dock 78 mm V11 (Vergleich)": {
+  "Tj bei 300 W, 25 °C Raum": 68.7,
+  "Pmax bis 83 °C, 25 °C Raum (W)": 398.0,
+  "Tj bei 300 W, 30 °C Raum": 73.7,
+  "Pmax bis 83 °C, 30 °C Raum (W)": 364.0,
+  "Lüfterdrehzahl für 300 W (30 °C Raum)": "75 %",
+  "Lärm dabei dB(A)": 22.1,
+  "Luft l/s": 12.8,
+  "Druck Pa": 10.6
+ },
+ "GPU-Dock 78 mm V12": {
+  "Tj bei 300 W, 25 °C Raum": 63.5,
+  "Pmax bis 83 °C, 25 °C Raum (W)": 452.0,
+  "Tj bei 300 W, 30 °C Raum": 68.5,
+  "Pmax bis 83 °C, 30 °C Raum (W)": 413.0,
+  "Lüfterdrehzahl für 300 W (30 °C Raum)": "65 %",
+  "Lärm dabei dB(A)": 19.0,
+  "Luft l/s": 12.8,
+  "Druck Pa": 10.6
+ },
+ "GPU-Dock Slim 58 mm V12": {
+  "Tj bei 300 W, 25 °C Raum": 74.0,
+  "Pmax bis 83 °C, 25 °C Raum (W)": 355.0,
+  "Tj bei 300 W, 30 °C Raum": 79.0,
+  "Pmax bis 83 °C, 30 °C Raum (W)": 325.0,
+  "Lüfterdrehzahl für 300 W (30 °C Raum)": "95 %",
+  "Lärm dabei dB(A)": 24.6,
+  "Luft l/s": 7.28,
+  "Druck Pa": 17.1
+ },
+ "Slab Max 90 mm V11 (Vergleich)": {
+  "Tj bei 300 W, 25 °C Raum": 81.5,
+  "Pmax bis 83 °C, 25 °C Raum (W)": 308.0,
+  "Tj bei 300 W, 30 °C Raum": 86.5,
+  "Pmax bis 83 °C, 30 °C Raum (W)": 280.0,
+  "Lüfterdrehzahl für 300 W (30 °C Raum)": "nicht erreichbar",
+  "Lärm dabei dB(A)": 24.9,
+  "Luft l/s": 8.14,
+  "Druck Pa": 10.0
+ },
+ "Slab Max 90 mm V12": {
+  "Tj bei 300 W, 25 °C Raum": 75.1,
+  "Pmax bis 83 °C, 25 °C Raum (W)": 350.0,
+  "Tj bei 300 W, 30 °C Raum": 80.1,
+  "Pmax bis 83 °C, 30 °C Raum (W)": 319.0,
+  "Lüfterdrehzahl für 300 W (30 °C Raum)": "95 %",
+  "Lärm dabei dB(A)": 23.8,
+  "Luft l/s": 8.14,
+  "Druck Pa": 10.0
+ },
+ "Slab Max Slim 70 mm V11 (Vergleich)": {
+  "Tj bei 300 W, 25 °C Raum": 88.1,
+  "Pmax bis 83 °C, 25 °C Raum (W)": 274.0,
+  "Tj bei 300 W, 30 °C Raum": 93.1,
+  "Pmax bis 83 °C, 30 °C Raum (W)": 249.0,
+  "Lüfterdrehzahl für 300 W (30 °C Raum)": "nicht erreichbar",
+  "Lärm dabei dB(A)": 24.9,
+  "Luft l/s": 7.11,
+  "Druck Pa": 13.5
+ },
+ "Slab Max Slim 76 mm V12": {
+  "Tj bei 300 W, 25 °C Raum": 77.9,
+  "Pmax bis 83 °C, 25 °C Raum (W)": 331.0,
+  "Tj bei 300 W, 30 °C Raum": 82.9,
+  "Pmax bis 83 °C, 30 °C Raum (W)": 300.0,
+  "Lüfterdrehzahl für 300 W (30 °C Raum)": "100 %",
+  "Lärm dabei dB(A)": 24.9,
+  "Luft l/s": 7.59,
+  "Druck Pa": 11.9
+ }
+}

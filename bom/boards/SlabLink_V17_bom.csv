@@ -1,0 +1,8 @@
+refs,value,footprint,qty,mpn,unit_price_eur,source,note
+J1,SEAF-20-05.0-S-04-2-A-K-TR,Samtec_SEAF-20-04_80P_1.27mm,1,SEAF-20-05.0-S-04-2-A-K-TR,13.20,https://www.digikey.com,"FC-V17: DigiKey ~14,23 USD (~13,20 EUR) @1, >3.300 Stk. lagernd"
+J2,SEAM-20-02.0-S-04-2-A-K-TR,Samtec_SEAM-20-04_80P_1.27mm,1,SEAM-20-02.0-S-04-2-A-K-TR,12.50,https://www.digikey.com,"FC-V17: DigiKey ~10,75-14,23 USD (~12,50 EUR) @1, >400 Stk. lagernd"
+J3,UMPS-02-05.5-G-V-S-W-TR,Samtec_UMPS-02_2.0mm_18A,1,UMPS-02-05.5-G-V-S-W-TR,3.10,https://www.mouser.com,"FC-V17: Mouser ~3,29 USD (~3,10 EUR) @1 (>560 Stk.), DigiKey 4,22 USD"
+J4,UMPT-02-01.5-G-V-S-W-TR,Samtec_UMPT-02_2.0mm_18A,1,UMPT-02-01.5-G-V-S-W-TR,2.70,https://www.mouser.com,"FC-V17: Mouser ~2,87 USD (~2,70 EUR) @1 (>5.500 Stk.), DigiKey 4,33 USD"
+D1,SMBJ58A TVS 58V,D_SMB (DO-214AA),1,SMBJ58A,0.15,https://www.lcsc.com,"FC-V17: LCSC / Mouser 58V TVS DO-214AA (~0,15 EUR)"
+C1,100nF 100V X7R,C_0603_1608Metric,1,CL10B104KC8NNNC,0.02,https://www.lcsc.com,FC-V17: LCSC Basic 0603 100V
+C2,100nF 16V X7R,C_0603_1608Metric,1,CL10B104KO8NNNC,0.01,https://www.lcsc.com,FC-V17: LCSC Basic 0603 16V

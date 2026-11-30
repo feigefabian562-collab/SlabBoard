@@ -1,0 +1,2448 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-28T16:18:46",
+    "ignored_checks": [
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [
+        {
+            "description": "Das Pad-Netz (+5V) stimmt nicht mit dem im Schaltplan (/+5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] von C1 auf F.Cu",
+                    "pos": {
+                        "x": 144.05,
+                        "y": 105.1
+                    },
+                    "uuid": "b47d0260-60ff-48f8-b241-568abaa3c25c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von C1 auf F.Cu",
+                    "pos": {
+                        "x": 145.95,
+                        "y": 105.1
+                    },
+                    "uuid": "725111e5-a83b-4217-9e29-1b33655e3896"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+3V3) stimmt nicht mit dem im Schaltplan (/+3V3) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [+3V3] von C2 auf F.Cu",
+                    "pos": {
+                        "x": 144.05,
+                        "y": 113.8
+                    },
+                    "uuid": "b3d742b4-fd37-4fe5-aa9f-529426c1efc8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von C2 auf F.Cu",
+                    "pos": {
+                        "x": 145.95,
+                        "y": 113.8
+                    },
+                    "uuid": "192040c2-91c1-453e-94b8-3ea1286b96e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+1V8) stimmt nicht mit dem im Schaltplan (/+1V8) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [+1V8] von C3 auf F.Cu",
+                    "pos": {
+                        "x": 144.05,
+                        "y": 122.0
+                    },
+                    "uuid": "0b8fb0b5-ba4a-404d-a1df-fffa3cce615b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von C3 auf F.Cu",
+                    "pos": {
+                        "x": 145.95,
+                        "y": 122.0
+                    },
+                    "uuid": "43e0cfdb-4d41-40c3-9457-7374dd6559e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+1V8_S5) stimmt nicht mit dem im Schaltplan (/+1V8_S5) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [+1V8_S5] von C4 auf F.Cu",
+                    "pos": {
+                        "x": 144.05,
+                        "y": 130.2
+                    },
+                    "uuid": "0bd3eb81-aaa1-4b1b-8934-bccd6bd14e5c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von C4 auf F.Cu",
+                    "pos": {
+                        "x": 145.95,
+                        "y": 130.2
+                    },
+                    "uuid": "497e051c-71e5-4a55-a733-a148e8b5f0b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+3V3) stimmt nicht mit dem im Schaltplan (/+3V3) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [+3V3] von C5 auf F.Cu",
+                    "pos": {
+                        "x": 153.825,
+                        "y": 113.8
+                    },
+                    "uuid": "31e54729-ddfb-4db3-98a5-f6f6dba9da63"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von C5 auf F.Cu",
+                    "pos": {
+                        "x": 155.375,
+                        "y": 113.8
+                    },
+                    "uuid": "cc1b6c56-a4fc-4baa-9908-563ca5259750"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+1V1) stimmt nicht mit dem im Schaltplan (/+1V1) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [+1V1] von C6 auf F.Cu",
+                    "pos": {
+                        "x": 156.125,
+                        "y": 121.4
+                    },
+                    "uuid": "aed6819a-8424-4eab-a5f3-7c74240259a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von C6 auf F.Cu",
+                    "pos": {
+                        "x": 157.675,
+                        "y": 121.4
+                    },
+                    "uuid": "dba03a52-4133-4669-a28d-9ab91f50ba3e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+5V) stimmt nicht mit dem im Schaltplan (/+5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] von C7 auf F.Cu",
+                    "pos": {
+                        "x": 144.05,
+                        "y": 107.6
+                    },
+                    "uuid": "58ec8e01-a753-48d5-a2ee-58b364ecba86"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von C7 auf F.Cu",
+                    "pos": {
+                        "x": 145.95,
+                        "y": 107.6
+                    },
+                    "uuid": "1ea78ffb-d2c3-4a98-ad99-204de861e9ad"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (BST_5V) stimmt nicht mit dem im Schaltplan (/BST_5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [BST_5V] von C_BST1 auf F.Cu",
+                    "pos": {
+                        "x": 124.725,
+                        "y": 107.9
+                    },
+                    "uuid": "90b6f92e-40ac-4120-ab91-ef11135d8854"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SW_5V) stimmt nicht mit dem im Schaltplan (/SW_5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [SW_5V] von C_BST1 auf F.Cu",
+                    "pos": {
+                        "x": 126.275,
+                        "y": 107.9
+                    },
+                    "uuid": "16004484-df9a-427a-bd98-8077b52e0520"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (BST_3V3) stimmt nicht mit dem im Schaltplan (/BST_3V3) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [BST_3V3] von C_BST2 auf F.Cu",
+                    "pos": {
+                        "x": 124.725,
+                        "y": 116.3
+                    },
+                    "uuid": "e7535584-072f-4e04-928b-e4149c038cbc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SW_3V3) stimmt nicht mit dem im Schaltplan (/SW_3V3) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [SW_3V3] von C_BST2 auf F.Cu",
+                    "pos": {
+                        "x": 126.275,
+                        "y": 116.3
+                    },
+                    "uuid": "71b9d99b-0bf8-4fb5-9cf0-b382be70f6f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (BST_1V8) stimmt nicht mit dem im Schaltplan (/BST_1V8) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [BST_1V8] von C_BST3 auf F.Cu",
+                    "pos": {
+                        "x": 124.725,
+                        "y": 124.5
+                    },
+                    "uuid": "52585998-0d63-4f83-b1d7-db93155d682f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SW_1V8) stimmt nicht mit dem im Schaltplan (/SW_1V8) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [SW_1V8] von C_BST3 auf F.Cu",
+                    "pos": {
+                        "x": 126.275,
+                        "y": 124.5
+                    },
+                    "uuid": "3e16dd72-ed6c-4636-a7bb-271881b7c5ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (BST_1V8S5) stimmt nicht mit dem im Schaltplan (/BST_1V8S5) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [BST_1V8S5] von C_BST4 auf F.Cu",
+                    "pos": {
+                        "x": 124.725,
+                        "y": 132.7
+                    },
+                    "uuid": "86e61cb7-7c30-4ac0-bc4b-bf6e35cd40fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SW_1V8S5) stimmt nicht mit dem im Schaltplan (/SW_1V8S5) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [SW_1V8S5] von C_BST4 auf F.Cu",
+                    "pos": {
+                        "x": 126.275,
+                        "y": 132.7
+                    },
+                    "uuid": "5c946d79-cb3f-408b-8090-8475e8428426"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (VSYS) stimmt nicht mit dem im Schaltplan (/VSYS) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [VSYS] von C_HF1 auf F.Cu",
+                    "pos": {
+                        "x": 126.125,
+                        "y": 103.0
+                    },
+                    "uuid": "2098cefb-1f35-4474-86ab-4f79e099c50b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von C_HF1 auf F.Cu",
+                    "pos": {
+                        "x": 127.675,
+                        "y": 103.0
+                    },
+                    "uuid": "82ba78aa-5502-4d4f-a68f-4fd7c3f62e62"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+5V) stimmt nicht mit dem im Schaltplan (/+5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] von C_HF2 auf F.Cu",
+                    "pos": {
+                        "x": 126.125,
+                        "y": 111.4
+                    },
+                    "uuid": "23045770-fd5d-45fe-a84b-a93d55f1ce79"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von C_HF2 auf F.Cu",
+                    "pos": {
+                        "x": 127.675,
+                        "y": 111.4
+                    },
+                    "uuid": "a74c867d-2604-43d7-a101-ba97248d7dac"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+5V) stimmt nicht mit dem im Schaltplan (/+5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] von C_HF3 auf F.Cu",
+                    "pos": {
+                        "x": 126.125,
+                        "y": 119.6
+                    },
+                    "uuid": "cb69dd36-5a6a-4a25-8186-8094a6fbb514"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von C_HF3 auf F.Cu",
+                    "pos": {
+                        "x": 127.675,
+                        "y": 119.6
+                    },
+                    "uuid": "a531ed0b-49b5-457f-ade5-0a1bd2e6badc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (VSYS) stimmt nicht mit dem im Schaltplan (/VSYS) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [VSYS] von C_HF4 auf F.Cu",
+                    "pos": {
+                        "x": 126.125,
+                        "y": 127.8
+                    },
+                    "uuid": "b9724542-e23f-4bf3-8b51-7da1957998ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von C_HF4 auf F.Cu",
+                    "pos": {
+                        "x": 127.675,
+                        "y": 127.8
+                    },
+                    "uuid": "d5efa47f-c1bb-4277-af59-f6e1db8df6c1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (VSYS) stimmt nicht mit dem im Schaltplan (/VSYS) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [VSYS] von C_IN1 auf F.Cu",
+                    "pos": {
+                        "x": 122.475,
+                        "y": 103.0
+                    },
+                    "uuid": "1b798793-feae-493f-816c-af1a13c2140c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von C_IN1 auf F.Cu",
+                    "pos": {
+                        "x": 119.525,
+                        "y": 103.0
+                    },
+                    "uuid": "4f36033b-16bf-4284-ba5d-6ca63aa9c5df"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+5V) stimmt nicht mit dem im Schaltplan (/+5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] von C_IN2 auf F.Cu",
+                    "pos": {
+                        "x": 122.475,
+                        "y": 111.4
+                    },
+                    "uuid": "8128bc2f-3391-459e-8de1-c168107c3ba9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von C_IN2 auf F.Cu",
+                    "pos": {
+                        "x": 119.525,
+                        "y": 111.4
+                    },
+                    "uuid": "3f99f15b-91bc-4f76-bbd7-04c7a197e723"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+5V) stimmt nicht mit dem im Schaltplan (/+5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] von C_IN3 auf F.Cu",
+                    "pos": {
+                        "x": 122.475,
+                        "y": 119.6
+                    },
+                    "uuid": "d327c579-1860-4427-9d6f-abfa675abe10"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von C_IN3 auf F.Cu",
+                    "pos": {
+                        "x": 119.525,
+                        "y": 119.6
+                    },
+                    "uuid": "a20c4a55-2581-4390-8cf9-d37f476521b7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (VSYS) stimmt nicht mit dem im Schaltplan (/VSYS) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [VSYS] von C_IN4 auf F.Cu",
+                    "pos": {
+                        "x": 122.475,
+                        "y": 127.8
+                    },
+                    "uuid": "6a5a926e-838f-4bcc-ad7f-6e1728a007b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von C_IN4 auf F.Cu",
+                    "pos": {
+                        "x": 119.525,
+                        "y": 127.8
+                    },
+                    "uuid": "dd0a867e-44a9-4423-9ec5-75484900c6dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Footprintattribute stimmen nicht mit denen des Symbols überein: \"Von Stückliste ausschließen\" Einstellungen weichen ab.",
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 102.6,
+                        "y": 102.6
+                    },
+                    "uuid": "5a39c225-0ff8-468d-8d28-b155d20fe688"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Durchsteckpad 1 [GND] von H1",
+                    "pos": {
+                        "x": 102.6,
+                        "y": 102.6
+                    },
+                    "uuid": "44233217-c870-474d-b93d-4bde8894e0a2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Footprintattribute stimmen nicht mit denen des Symbols überein: \"Von Stückliste ausschließen\" Einstellungen weichen ab.",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 157.4,
+                        "y": 102.6
+                    },
+                    "uuid": "659a7d8c-d556-4416-a8db-0e37ee2d3a76"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Durchsteckpad 1 [GND] von H2",
+                    "pos": {
+                        "x": 157.4,
+                        "y": 102.6
+                    },
+                    "uuid": "31f9032d-bf20-4db2-89ad-c2544407b0b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Footprintattribute stimmen nicht mit denen des Symbols überein: \"Von Stückliste ausschließen\" Einstellungen weichen ab.",
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 102.6,
+                        "y": 132.4
+                    },
+                    "uuid": "11fa8095-0e30-4710-8474-4dd6eec06d07"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Durchsteckpad 1 [GND] von H3",
+                    "pos": {
+                        "x": 102.6,
+                        "y": 132.4
+                    },
+                    "uuid": "2e1b7a10-504e-41b9-80ee-77077fb8795d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Footprintattribute stimmen nicht mit denen des Symbols überein: \"Von Stückliste ausschließen\" Einstellungen weichen ab.",
+            "items": [
+                {
+                    "description": "Footprint H4",
+                    "pos": {
+                        "x": 157.4,
+                        "y": 132.4
+                    },
+                    "uuid": "fada1173-7c23-4e6b-89f5-891431d0e814"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Durchsteckpad 1 [GND] von H4",
+                    "pos": {
+                        "x": 157.4,
+                        "y": 132.4
+                    },
+                    "uuid": "ef8e7527-c134-4501-abc1-37b3b73ff5d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (VSYS) stimmt nicht mit dem im Schaltplan (/VSYS) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Durchsteckpad 1 [VSYS] von J1",
+                    "pos": {
+                        "x": 105.23,
+                        "y": 108.5
+                    },
+                    "uuid": "9456a9c2-35be-47b9-8ecf-c81a9b6665dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (VSYS) stimmt nicht mit dem im Schaltplan (/VSYS) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Durchsteckpad 2 [VSYS] von J1",
+                    "pos": {
+                        "x": 107.77,
+                        "y": 108.5
+                    },
+                    "uuid": "9c7b8f6f-9920-4c70-a86a-7878b52eac7d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Durchsteckpad 3 [GND] von J1",
+                    "pos": {
+                        "x": 105.23,
+                        "y": 111.04
+                    },
+                    "uuid": "1db6de4d-98d7-4a81-a4ac-fd6074f21c79"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Durchsteckpad 4 [GND] von J1",
+                    "pos": {
+                        "x": 107.77,
+                        "y": 111.04
+                    },
+                    "uuid": "3f0ef5b5-4222-4704-8fa4-0f656c057262"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+5V) stimmt nicht mit dem im Schaltplan (/+5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Durchsteckpad 5 [+5V] von J1",
+                    "pos": {
+                        "x": 105.23,
+                        "y": 113.58
+                    },
+                    "uuid": "cf5349de-133e-4146-bfcd-e5f45505f06a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+5V) stimmt nicht mit dem im Schaltplan (/+5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Durchsteckpad 6 [+5V] von J1",
+                    "pos": {
+                        "x": 107.77,
+                        "y": 113.58
+                    },
+                    "uuid": "a99d5996-6f03-43d0-8198-e4807a5f2690"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+3V3) stimmt nicht mit dem im Schaltplan (/+3V3) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Durchsteckpad 7 [+3V3] von J1",
+                    "pos": {
+                        "x": 105.23,
+                        "y": 116.12
+                    },
+                    "uuid": "83fd6d4c-b837-45b3-b701-dfc05950d4fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+3V3) stimmt nicht mit dem im Schaltplan (/+3V3) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Durchsteckpad 8 [+3V3] von J1",
+                    "pos": {
+                        "x": 107.77,
+                        "y": 116.12
+                    },
+                    "uuid": "70971037-d542-4221-888b-5f4d0b796a54"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Durchsteckpad 9 [GND] von J1",
+                    "pos": {
+                        "x": 105.23,
+                        "y": 118.66
+                    },
+                    "uuid": "088a5732-54cc-4cb5-bb95-a7474e412758"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Durchsteckpad 10 [GND] von J1",
+                    "pos": {
+                        "x": 107.77,
+                        "y": 118.66
+                    },
+                    "uuid": "5d3c8960-987b-474c-87f7-93a81d7d74c4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+1V8) stimmt nicht mit dem im Schaltplan (/+1V8) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Durchsteckpad 1 [+1V8] von J2",
+                    "pos": {
+                        "x": 105.23,
+                        "y": 128.0
+                    },
+                    "uuid": "77a0f1d2-86d3-4974-bccb-04d34746ede0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+1V1) stimmt nicht mit dem im Schaltplan (/+1V1) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Durchsteckpad 2 [+1V1] von J2",
+                    "pos": {
+                        "x": 107.77,
+                        "y": 128.0
+                    },
+                    "uuid": "c0f37d58-bd49-4a1c-b4c7-d227889ad78f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+1V8_S5) stimmt nicht mit dem im Schaltplan (/+1V8_S5) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Durchsteckpad 3 [+1V8_S5] von J2",
+                    "pos": {
+                        "x": 110.31,
+                        "y": 128.0
+                    },
+                    "uuid": "0e230a7b-fe38-4637-93d8-ae3d86ee2d88"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Durchsteckpad 4 [GND] von J2",
+                    "pos": {
+                        "x": 112.85,
+                        "y": 128.0
+                    },
+                    "uuid": "24b4d8a2-3191-47b1-bda5-3e6a733673e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SW_5V) stimmt nicht mit dem im Schaltplan (/SW_5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [SW_5V] von L1 auf F.Cu",
+                    "pos": {
+                        "x": 132.075,
+                        "y": 105.4
+                    },
+                    "uuid": "1ccce71b-137d-459d-854e-7c70628afdbf"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+5V) stimmt nicht mit dem im Schaltplan (/+5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [+5V] von L1 auf F.Cu",
+                    "pos": {
+                        "x": 137.525,
+                        "y": 105.4
+                    },
+                    "uuid": "278a8f85-d521-4a49-99a9-3d04e177a502"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SW_3V3) stimmt nicht mit dem im Schaltplan (/SW_3V3) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [SW_3V3] von L2 auf F.Cu",
+                    "pos": {
+                        "x": 132.675,
+                        "y": 113.8
+                    },
+                    "uuid": "f29dfc0f-1623-4129-ad0c-7e051a8253da"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+3V3) stimmt nicht mit dem im Schaltplan (/+3V3) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [+3V3] von L2 auf F.Cu",
+                    "pos": {
+                        "x": 135.725,
+                        "y": 113.8
+                    },
+                    "uuid": "214521d3-8837-49d0-9f9a-ee271e624fc2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SW_1V8) stimmt nicht mit dem im Schaltplan (/SW_1V8) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [SW_1V8] von L3 auf F.Cu",
+                    "pos": {
+                        "x": 132.675,
+                        "y": 122.0
+                    },
+                    "uuid": "4df1397d-f17a-4382-b488-c35d4625ddb9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+1V8) stimmt nicht mit dem im Schaltplan (/+1V8) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [+1V8] von L3 auf F.Cu",
+                    "pos": {
+                        "x": 135.725,
+                        "y": 122.0
+                    },
+                    "uuid": "7a918a76-a7c6-4b5c-8df1-78ab15caaa41"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SW_1V8S5) stimmt nicht mit dem im Schaltplan (/SW_1V8S5) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [SW_1V8S5] von L4 auf F.Cu",
+                    "pos": {
+                        "x": 132.675,
+                        "y": 130.2
+                    },
+                    "uuid": "7f63c500-48fd-4448-b251-b5338795b991"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+1V8_S5) stimmt nicht mit dem im Schaltplan (/+1V8_S5) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [+1V8_S5] von L4 auf F.Cu",
+                    "pos": {
+                        "x": 135.725,
+                        "y": 130.2
+                    },
+                    "uuid": "da0a480e-469f-4025-b1c0-d076b1c1f573"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+5V) stimmt nicht mit dem im Schaltplan (/+5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] von R1 auf F.Cu",
+                    "pos": {
+                        "x": 144.175,
+                        "y": 102.5
+                    },
+                    "uuid": "f4df5411-32cf-4e47-b921-114dc6e0f5da"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (FB_5V) stimmt nicht mit dem im Schaltplan (/FB_5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [FB_5V] von R1 auf F.Cu",
+                    "pos": {
+                        "x": 145.825,
+                        "y": 102.5
+                    },
+                    "uuid": "48b84019-25ec-43b0-b60c-ac2b61437bd9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (FB_5V) stimmt nicht mit dem im Schaltplan (/FB_5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [FB_5V] von R2 auf F.Cu",
+                    "pos": {
+                        "x": 148.375,
+                        "y": 102.5
+                    },
+                    "uuid": "3e0f5e66-03d7-4ab4-8b7b-add6cf009f5b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von R2 auf F.Cu",
+                    "pos": {
+                        "x": 150.025,
+                        "y": 102.5
+                    },
+                    "uuid": "9babbb78-27e4-4b0b-be41-5a05971fd7b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+3V3) stimmt nicht mit dem im Schaltplan (/+3V3) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [+3V3] von R3 auf F.Cu",
+                    "pos": {
+                        "x": 144.175,
+                        "y": 111.4
+                    },
+                    "uuid": "8b466da6-bd3c-4575-9b7c-884b1ac2bf97"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (FB_3V3) stimmt nicht mit dem im Schaltplan (/FB_3V3) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [FB_3V3] von R3 auf F.Cu",
+                    "pos": {
+                        "x": 145.825,
+                        "y": 111.4
+                    },
+                    "uuid": "9dbdc821-4e1d-4dcf-ac9a-16b421b5c35b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (FB_3V3) stimmt nicht mit dem im Schaltplan (/FB_3V3) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [FB_3V3] von R4 auf F.Cu",
+                    "pos": {
+                        "x": 148.375,
+                        "y": 111.4
+                    },
+                    "uuid": "8645a213-e417-42a7-bc56-63d4fe48c244"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von R4 auf F.Cu",
+                    "pos": {
+                        "x": 150.025,
+                        "y": 111.4
+                    },
+                    "uuid": "64c9cc13-20c0-4f15-bd23-de747498630d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+1V8) stimmt nicht mit dem im Schaltplan (/+1V8) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [+1V8] von R5 auf F.Cu",
+                    "pos": {
+                        "x": 144.175,
+                        "y": 119.6
+                    },
+                    "uuid": "a37f9eba-de4d-4c15-a469-fc39d1d8e75c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (FB_1V8) stimmt nicht mit dem im Schaltplan (/FB_1V8) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [FB_1V8] von R5 auf F.Cu",
+                    "pos": {
+                        "x": 145.825,
+                        "y": 119.6
+                    },
+                    "uuid": "5074de5f-28fe-45d4-9ec5-7c4963b74ff2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (FB_1V8) stimmt nicht mit dem im Schaltplan (/FB_1V8) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [FB_1V8] von R6 auf F.Cu",
+                    "pos": {
+                        "x": 148.375,
+                        "y": 119.6
+                    },
+                    "uuid": "0b03c151-c6b2-44b4-a0b6-a332fa0878c3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von R6 auf F.Cu",
+                    "pos": {
+                        "x": 150.025,
+                        "y": 119.6
+                    },
+                    "uuid": "6f6f55c1-c12a-4eb5-9462-db6e182d1416"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+1V8_S5) stimmt nicht mit dem im Schaltplan (/+1V8_S5) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [+1V8_S5] von R7 auf F.Cu",
+                    "pos": {
+                        "x": 144.175,
+                        "y": 127.8
+                    },
+                    "uuid": "23e4710b-96b1-47c4-8481-6a53792f7ef0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (FB_1V8S5) stimmt nicht mit dem im Schaltplan (/FB_1V8S5) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [FB_1V8S5] von R7 auf F.Cu",
+                    "pos": {
+                        "x": 145.825,
+                        "y": 127.8
+                    },
+                    "uuid": "a623d44e-4040-4b45-99cd-712029c1ee3c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (FB_1V8S5) stimmt nicht mit dem im Schaltplan (/FB_1V8S5) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [FB_1V8S5] von R8 auf F.Cu",
+                    "pos": {
+                        "x": 148.375,
+                        "y": 127.8
+                    },
+                    "uuid": "ca27d7a0-3eb6-448b-aa25-92c1fee021e9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von R8 auf F.Cu",
+                    "pos": {
+                        "x": 150.025,
+                        "y": 127.8
+                    },
+                    "uuid": "ea8b04e5-e142-422a-afea-d4948a767c69"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (VSYS) stimmt nicht mit dem im Schaltplan (/VSYS) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [VSYS] von R9 auf F.Cu",
+                    "pos": {
+                        "x": 118.675,
+                        "y": 105.4
+                    },
+                    "uuid": "d53f634b-76f2-432b-977d-0616b0ce01d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (EN_5V) stimmt nicht mit dem im Schaltplan (/EN_5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [EN_5V] von R9 auf F.Cu",
+                    "pos": {
+                        "x": 120.325,
+                        "y": 105.4
+                    },
+                    "uuid": "90030f12-59ce-4da8-8352-a98ba920e8aa"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (EN_5V) stimmt nicht mit dem im Schaltplan (/EN_5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [EN_5V] von R10 auf F.Cu",
+                    "pos": {
+                        "x": 120.325,
+                        "y": 107.6
+                    },
+                    "uuid": "b0b57fed-14d0-4c80-b853-d9c28ced665e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von R10 auf F.Cu",
+                    "pos": {
+                        "x": 118.675,
+                        "y": 107.6
+                    },
+                    "uuid": "f27579d6-9437-46fe-b815-ab17a199c13d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (VSYS) stimmt nicht mit dem im Schaltplan (/VSYS) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [VSYS] von R11 auf F.Cu",
+                    "pos": {
+                        "x": 118.675,
+                        "y": 130.2
+                    },
+                    "uuid": "3dd0881c-345a-4f5f-87e1-9e46228573d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (EN_1V8S5) stimmt nicht mit dem im Schaltplan (/EN_1V8S5) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [EN_1V8S5] von R11 auf F.Cu",
+                    "pos": {
+                        "x": 120.325,
+                        "y": 130.2
+                    },
+                    "uuid": "0ce0b476-1b88-4941-ba01-24f47aa1fc4f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (EN_1V8S5) stimmt nicht mit dem im Schaltplan (/EN_1V8S5) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [EN_1V8S5] von R12 auf F.Cu",
+                    "pos": {
+                        "x": 120.325,
+                        "y": 132.4
+                    },
+                    "uuid": "27c11ae6-c983-41fe-9b2a-0f05ffdd8c81"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von R12 auf F.Cu",
+                    "pos": {
+                        "x": 118.675,
+                        "y": 132.4
+                    },
+                    "uuid": "1603beea-862b-4871-b659-38659bd4e5f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 126.1375,
+                        "y": 106.35
+                    },
+                    "uuid": "f72894c5-f44a-4364-986e-27a5f3a2c751"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SW_5V) stimmt nicht mit dem im Schaltplan (/SW_5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [SW_5V] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 126.1375,
+                        "y": 105.4
+                    },
+                    "uuid": "63f28ad6-5197-42d3-9210-2dafff2ebf1f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (VSYS) stimmt nicht mit dem im Schaltplan (/VSYS) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 3 [VSYS] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 126.1375,
+                        "y": 104.45
+                    },
+                    "uuid": "75537888-b185-4b6d-8724-4ff2eed3ff39"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (FB_5V) stimmt nicht mit dem im Schaltplan (/FB_5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 4 [FB_5V] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 123.8625,
+                        "y": 104.45
+                    },
+                    "uuid": "04a909d2-75f1-4d16-929b-8e95f0387e9c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (EN_5V) stimmt nicht mit dem im Schaltplan (/EN_5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 5 [EN_5V] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 123.8625,
+                        "y": 105.4
+                    },
+                    "uuid": "dd0ab9a1-f2fe-4b7a-85a5-25b3510a5174"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (BST_5V) stimmt nicht mit dem im Schaltplan (/BST_5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 6 [BST_5V] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 123.8625,
+                        "y": 106.35
+                    },
+                    "uuid": "cf8aa976-d09c-4768-a3f0-17b6b412e5e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] von U2 auf F.Cu",
+                    "pos": {
+                        "x": 126.1375,
+                        "y": 114.75
+                    },
+                    "uuid": "48b83af3-5d39-4016-a046-55e44da32059"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SW_3V3) stimmt nicht mit dem im Schaltplan (/SW_3V3) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [SW_3V3] von U2 auf F.Cu",
+                    "pos": {
+                        "x": 126.1375,
+                        "y": 113.8
+                    },
+                    "uuid": "5f9abfef-5858-41f3-b348-2cdb079a9b7c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+5V) stimmt nicht mit dem im Schaltplan (/+5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 3 [+5V] von U2 auf F.Cu",
+                    "pos": {
+                        "x": 126.1375,
+                        "y": 112.85
+                    },
+                    "uuid": "813d1ec2-19eb-4404-a33e-47de0c6b4f0e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (FB_3V3) stimmt nicht mit dem im Schaltplan (/FB_3V3) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 4 [FB_3V3] von U2 auf F.Cu",
+                    "pos": {
+                        "x": 123.8625,
+                        "y": 112.85
+                    },
+                    "uuid": "2f051d02-493b-4874-ac77-9a259a877ba0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+5V) stimmt nicht mit dem im Schaltplan (/+5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 5 [+5V] von U2 auf F.Cu",
+                    "pos": {
+                        "x": 123.8625,
+                        "y": 113.8
+                    },
+                    "uuid": "2aca763b-85c5-46d5-829b-e42019f1b290"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (BST_3V3) stimmt nicht mit dem im Schaltplan (/BST_3V3) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 6 [BST_3V3] von U2 auf F.Cu",
+                    "pos": {
+                        "x": 123.8625,
+                        "y": 114.75
+                    },
+                    "uuid": "cec32609-435e-47db-ac6a-4cd62ad2a44b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] von U3 auf F.Cu",
+                    "pos": {
+                        "x": 126.1375,
+                        "y": 122.95
+                    },
+                    "uuid": "26b0247d-610a-47c0-9f51-31077d09ae70"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SW_1V8) stimmt nicht mit dem im Schaltplan (/SW_1V8) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [SW_1V8] von U3 auf F.Cu",
+                    "pos": {
+                        "x": 126.1375,
+                        "y": 122.0
+                    },
+                    "uuid": "20427247-5386-4cd0-b83e-ddd94de75468"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+5V) stimmt nicht mit dem im Schaltplan (/+5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 3 [+5V] von U3 auf F.Cu",
+                    "pos": {
+                        "x": 126.1375,
+                        "y": 121.05
+                    },
+                    "uuid": "2b986475-0fb3-4902-943c-fe120437d387"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (FB_1V8) stimmt nicht mit dem im Schaltplan (/FB_1V8) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 4 [FB_1V8] von U3 auf F.Cu",
+                    "pos": {
+                        "x": 123.8625,
+                        "y": 121.05
+                    },
+                    "uuid": "39318112-46b6-4cfc-9c4e-ea3a28d0aaf2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+5V) stimmt nicht mit dem im Schaltplan (/+5V) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 5 [+5V] von U3 auf F.Cu",
+                    "pos": {
+                        "x": 123.8625,
+                        "y": 122.0
+                    },
+                    "uuid": "9865be8b-329b-41b0-9c84-c377c50801b3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (BST_1V8) stimmt nicht mit dem im Schaltplan (/BST_1V8) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 6 [BST_1V8] von U3 auf F.Cu",
+                    "pos": {
+                        "x": 123.8625,
+                        "y": 122.95
+                    },
+                    "uuid": "b39deee2-19db-4a09-80ea-29b9e24c9fd6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] von U4 auf F.Cu",
+                    "pos": {
+                        "x": 126.1375,
+                        "y": 131.15
+                    },
+                    "uuid": "78f74333-9648-47df-a97e-c92b91a403c8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (SW_1V8S5) stimmt nicht mit dem im Schaltplan (/SW_1V8S5) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [SW_1V8S5] von U4 auf F.Cu",
+                    "pos": {
+                        "x": 126.1375,
+                        "y": 130.2
+                    },
+                    "uuid": "016eb4c9-05b2-4c00-a63e-a88f6dfe7b06"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (VSYS) stimmt nicht mit dem im Schaltplan (/VSYS) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 3 [VSYS] von U4 auf F.Cu",
+                    "pos": {
+                        "x": 126.1375,
+                        "y": 129.25
+                    },
+                    "uuid": "b478ba04-e9d0-4212-9baf-6514aaea497f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (FB_1V8S5) stimmt nicht mit dem im Schaltplan (/FB_1V8S5) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 4 [FB_1V8S5] von U4 auf F.Cu",
+                    "pos": {
+                        "x": 123.8625,
+                        "y": 129.25
+                    },
+                    "uuid": "51f19f44-f6f9-4857-8a32-165bf8e478aa"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (EN_1V8S5) stimmt nicht mit dem im Schaltplan (/EN_1V8S5) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 5 [EN_1V8S5] von U4 auf F.Cu",
+                    "pos": {
+                        "x": 123.8625,
+                        "y": 130.2
+                    },
+                    "uuid": "a6833189-d772-4286-8340-1560565c163e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (BST_1V8S5) stimmt nicht mit dem im Schaltplan (/BST_1V8S5) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 6 [BST_1V8S5] von U4 auf F.Cu",
+                    "pos": {
+                        "x": 123.8625,
+                        "y": 131.15
+                    },
+                    "uuid": "7033b435-aa4c-4941-a570-ef5bdad4e40b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+3V3) stimmt nicht mit dem im Schaltplan (/+3V3) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 1 [+3V3] von U5 auf F.Cu",
+                    "pos": {
+                        "x": 153.8625,
+                        "y": 116.85
+                    },
+                    "uuid": "a49ac523-89e8-467f-b8fc-39e546e0cd42"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (GND) stimmt nicht mit dem im Schaltplan (/GND) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von U5 auf F.Cu",
+                    "pos": {
+                        "x": 153.8625,
+                        "y": 117.8
+                    },
+                    "uuid": "449ec204-0480-40e3-aa28-60665d0a0f32"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+3V3) stimmt nicht mit dem im Schaltplan (/+3V3) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 3 [+3V3] von U5 auf F.Cu",
+                    "pos": {
+                        "x": 153.8625,
+                        "y": 118.75
+                    },
+                    "uuid": "3d82e4b4-7350-4318-a0da-be2c88033f06"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad fehlt Netz gemäß Schaltplan (unconnected-(U5-NC-Pad4))",
+            "items": [
+                {
+                    "description": "Pad 4 [<no net>] von U5 auf F.Cu",
+                    "pos": {
+                        "x": 156.1375,
+                        "y": 118.75
+                    },
+                    "uuid": "21a1b9e3-7644-49e2-9822-0c4e902c406d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Das Pad-Netz (+1V1) stimmt nicht mit dem im Schaltplan (/+1V1) angegebenen Netz überein.",
+            "items": [
+                {
+                    "description": "Pad 5 [+1V1] von U5 auf F.Cu",
+                    "pos": {
+                        "x": 156.1375,
+                        "y": 116.85
+                    },
+                    "uuid": "7594582e-cea3-427b-a65c-8756783f3a42"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        }
+    ],
+    "source": "SlabPWR.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Freiraum-Verstoß ( Freiraum 0,1500 mm; tatsächlich 0,1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 151.3,
+                        "y": 119.6
+                    },
+                    "uuid": "114621b1-ba91-4d02-af1b-f73fca9463b6"
+                },
+                {
+                    "description": "Leiterbahn [+3V3] auf In2.Cu, Länge 1,9000 mm",
+                    "pos": {
+                        "x": 150.4,
+                        "y": 118.95
+                    },
+                    "uuid": "a2266b4a-b8df-4e80-8a13-4f600ba91cf7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Freiraum-Verstoß ( Freiraum 0,1500 mm; tatsächlich 0,1250 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 147.6,
+                        "y": 113.8
+                    },
+                    "uuid": "56b70244-f80c-4a0d-a0be-02c79a342343"
+                },
+                {
+                    "description": "Leiterbahn [+3V3] auf In2.Cu, Länge 8,8000 mm",
+                    "pos": {
+                        "x": 141.6,
+                        "y": 114.55
+                    },
+                    "uuid": "6793f5c0-ccc5-4466-baa0-351675c71668"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C_IN2",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 111.4
+                    },
+                    "uuid": "1000e7d4-27dd-4f26-a2cf-393bf727cd42"
+                },
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 125.0,
+                        "y": 113.8
+                    },
+                    "uuid": "b1445978-4398-4787-b6a4-6f2bcc6891d3"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 125.0,
+                        "y": 105.4
+                    },
+                    "uuid": "4f2d3a67-7881-48e7-a93e-a54864d60578"
+                },
+                {
+                    "description": "Footprint C_HF1",
+                    "pos": {
+                        "x": 126.9,
+                        "y": 103.0
+                    },
+                    "uuid": "6a444088-1ac0-4a3c-8edf-7e02ab31908a"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 125.0,
+                        "y": 105.4
+                    },
+                    "uuid": "4f2d3a67-7881-48e7-a93e-a54864d60578"
+                },
+                {
+                    "description": "Footprint C_IN1",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 103.0
+                    },
+                    "uuid": "fa6e56c9-f289-437c-ba02-6e3e9590f9be"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C_IN3",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 119.6
+                    },
+                    "uuid": "5cb78377-8fc7-45e1-b2c7-72d0c0673b48"
+                },
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 125.0,
+                        "y": 122.0
+                    },
+                    "uuid": "feb00db3-ec8f-4e63-9628-aeebcf7cbff8"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C_IN4",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 127.8
+                    },
+                    "uuid": "8136fcd4-b0d2-4a3c-9510-6d48e753f62b"
+                },
+                {
+                    "description": "Footprint U4",
+                    "pos": {
+                        "x": 125.0,
+                        "y": 130.2
+                    },
+                    "uuid": "a7a9de5a-c03f-4a01-9701-53a6b6d90a09"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C_HF4",
+                    "pos": {
+                        "x": 126.9,
+                        "y": 127.8
+                    },
+                    "uuid": "8a425101-40c7-43e2-8a56-4925ecb289c0"
+                },
+                {
+                    "description": "Footprint U4",
+                    "pos": {
+                        "x": 125.0,
+                        "y": 130.2
+                    },
+                    "uuid": "a7a9de5a-c03f-4a01-9701-53a6b6d90a09"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C_HF2",
+                    "pos": {
+                        "x": 126.9,
+                        "y": 111.4
+                    },
+                    "uuid": "94e43b7f-3bc3-454d-9c24-f425347da45f"
+                },
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 125.0,
+                        "y": 113.8
+                    },
+                    "uuid": "b1445978-4398-4787-b6a4-6f2bcc6891d3"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C_HF3",
+                    "pos": {
+                        "x": 126.9,
+                        "y": 119.6
+                    },
+                    "uuid": "cafd0842-545a-4f35-b736-317fe11c8d0b"
+                },
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 125.0,
+                        "y": 122.0
+                    },
+                    "uuid": "feb00db3-ec8f-4e63-9628-aeebcf7cbff8"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Platinen-Text \"SlabPWR V25 (TI 5-Rail)\" auf F.Silkscreen",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 101.8
+                    },
+                    "uuid": "117e392c-7573-46b8-9c65-98e4ae650f29"
+                },
+                {
+                    "description": "Referenzfeld von C_IN1",
+                    "pos": {
+                        "x": 118.2,
+                        "y": 101.7
+                    },
+                    "uuid": "9d530868-43ee-44d6-bad2-dbd3420a5927"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Abschnitt von C_IN4 auf F.Silkscreen",
+                    "pos": {
+                        "x": 121.711252,
+                        "y": 128.71
+                    },
+                    "uuid": "81e340d2-4f46-4c73-9d59-c2a1eb90413e"
+                },
+                {
+                    "description": "Referenzfeld von R11",
+                    "pos": {
+                        "x": 119.5,
+                        "y": 129.15
+                    },
+                    "uuid": "eac1a44e-84aa-4f58-b490-3cf15314fe13"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Referenzfeld von J2",
+                    "pos": {
+                        "x": 109.0,
+                        "y": 129.8
+                    },
+                    "uuid": "9161e004-d1f8-48cb-9f1c-73aa1b806950"
+                },
+                {
+                    "description": "Abschnitt von J2 auf F.Silkscreen",
+                    "pos": {
+                        "x": 106.5,
+                        "y": 129.38
+                    },
+                    "uuid": "bd27fb19-97e5-44a5-8262-bb75171611b3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Abschnitt von R1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 144.762742,
+                        "y": 103.0225
+                    },
+                    "uuid": "71a0d1f7-9258-40aa-9116-90b0173cdd43"
+                },
+                {
+                    "description": "Referenzfeld von C1",
+                    "pos": {
+                        "x": 145.0,
+                        "y": 103.55
+                    },
+                    "uuid": "7db6602f-2205-4edd-98ce-42327d32ed10"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Platinen-Text \"SlabPWR V25 (TI 5-Rail)\" auf F.Silkscreen",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 101.8
+                    },
+                    "uuid": "117e392c-7573-46b8-9c65-98e4ae650f29"
+                },
+                {
+                    "description": "Durchsteckpad 1 [GND] von H1",
+                    "pos": {
+                        "x": 102.6,
+                        "y": 102.6
+                    },
+                    "uuid": "44233217-c870-474d-b93d-4bde8894e0a2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Platinen-Text \"SlabPWR V25 (TI 5-Rail)\" auf F.Silkscreen",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 101.8
+                    },
+                    "uuid": "117e392c-7573-46b8-9c65-98e4ae650f29"
+                },
+                {
+                    "description": "Pad 2 [GND] von C_IN1 auf F.Cu",
+                    "pos": {
+                        "x": 119.525,
+                        "y": 103.0
+                    },
+                    "uuid": "4f36033b-16bf-4284-ba5d-6ca63aa9c5df"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Referenzfeld von C_IN1",
+                    "pos": {
+                        "x": 118.2,
+                        "y": 101.7
+                    },
+                    "uuid": "9d530868-43ee-44d6-bad2-dbd3420a5927"
+                },
+                {
+                    "description": "Pad 2 [GND] von C_IN1 auf F.Cu",
+                    "pos": {
+                        "x": 119.525,
+                        "y": 103.0
+                    },
+                    "uuid": "4f36033b-16bf-4284-ba5d-6ca63aa9c5df"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Referenzfeld von U1",
+                    "pos": {
+                        "x": 122.4,
+                        "y": 103.3
+                    },
+                    "uuid": "422d1d65-c032-4bd6-871b-3c14a1f660b6"
+                },
+                {
+                    "description": "Pad 1 [VSYS] von C_IN1 auf F.Cu",
+                    "pos": {
+                        "x": 122.475,
+                        "y": 103.0
+                    },
+                    "uuid": "1b798793-feae-493f-816c-af1a13c2140c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Referenzfeld von R9",
+                    "pos": {
+                        "x": 119.5,
+                        "y": 104.35
+                    },
+                    "uuid": "3af2312c-f9ad-485c-a4c1-55696c505b92"
+                },
+                {
+                    "description": "Pad 2 [GND] von C_IN1 auf F.Cu",
+                    "pos": {
+                        "x": 119.525,
+                        "y": 103.0
+                    },
+                    "uuid": "4f36033b-16bf-4284-ba5d-6ca63aa9c5df"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Referenzfeld von U2",
+                    "pos": {
+                        "x": 122.4,
+                        "y": 111.7
+                    },
+                    "uuid": "265318b7-3df2-4688-807f-48aed668bd7c"
+                },
+                {
+                    "description": "Pad 1 [+5V] von C_IN2 auf F.Cu",
+                    "pos": {
+                        "x": 122.475,
+                        "y": 111.4
+                    },
+                    "uuid": "8128bc2f-3391-459e-8de1-c168107c3ba9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Referenzfeld von C_IN2",
+                    "pos": {
+                        "x": 118.2,
+                        "y": 110.1
+                    },
+                    "uuid": "cf4cf43e-07ca-480a-9d3a-e6f38d66c85d"
+                },
+                {
+                    "description": "Pad 2 [GND] von C_IN2 auf F.Cu",
+                    "pos": {
+                        "x": 119.525,
+                        "y": 111.4
+                    },
+                    "uuid": "3f99f15b-91bc-4f76-bbd7-04c7a197e723"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Referenzfeld von U3",
+                    "pos": {
+                        "x": 122.4,
+                        "y": 119.9
+                    },
+                    "uuid": "b89d9843-07cb-4584-98fe-320d36d2d14a"
+                },
+                {
+                    "description": "Pad 1 [+5V] von C_IN3 auf F.Cu",
+                    "pos": {
+                        "x": 122.475,
+                        "y": 119.6
+                    },
+                    "uuid": "d327c579-1860-4427-9d6f-abfa675abe10"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Referenzfeld von C_IN3",
+                    "pos": {
+                        "x": 118.2,
+                        "y": 118.3
+                    },
+                    "uuid": "bd972a49-4504-44b7-a900-ba543de3be83"
+                },
+                {
+                    "description": "Pad 2 [GND] von C_IN3 auf F.Cu",
+                    "pos": {
+                        "x": 119.525,
+                        "y": 119.6
+                    },
+                    "uuid": "a20c4a55-2581-4390-8cf9-d37f476521b7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Referenzfeld von R11",
+                    "pos": {
+                        "x": 119.5,
+                        "y": 129.15
+                    },
+                    "uuid": "eac1a44e-84aa-4f58-b490-3cf15314fe13"
+                },
+                {
+                    "description": "Pad 2 [GND] von C_IN4 auf F.Cu",
+                    "pos": {
+                        "x": 119.525,
+                        "y": 127.8
+                    },
+                    "uuid": "dd0a867e-44a9-4423-9ec5-75484900c6dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Referenzfeld von C_IN4",
+                    "pos": {
+                        "x": 118.2,
+                        "y": 126.5
+                    },
+                    "uuid": "0f04ad1c-0089-4f29-9231-4b69c6f12358"
+                },
+                {
+                    "description": "Pad 2 [GND] von C_IN4 auf F.Cu",
+                    "pos": {
+                        "x": 119.525,
+                        "y": 127.8
+                    },
+                    "uuid": "dd0a867e-44a9-4423-9ec5-75484900c6dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Referenzfeld von U4",
+                    "pos": {
+                        "x": 122.4,
+                        "y": 128.1
+                    },
+                    "uuid": "f28e2cbb-61fb-429a-83c3-f1661f10af77"
+                },
+                {
+                    "description": "Pad 1 [VSYS] von C_IN4 auf F.Cu",
+                    "pos": {
+                        "x": 122.475,
+                        "y": 127.8
+                    },
+                    "uuid": "6a5a926e-838f-4bcc-ad7f-6e1728a007b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

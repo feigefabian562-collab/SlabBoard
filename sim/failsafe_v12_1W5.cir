@@ -1,0 +1,8 @@
+* Slab V12 Fail-Safe: 4 x 10 F (Eaton HVH1025, 10 x 25 mm) als 4S1P = 2,5 F, ESR 75 mOhm je Zelle (300 mOhm gesamt), 2,6 V je Zelle,
+* Rueckspeisung ueber Boost (LTC3350) mit 90 %, konstante Last 1.5 W, Ende bei 3,0 V Boost-Eingang
+C1 cap 0 2.5 ic=10.4
+R1 cap n1 0.3
+B1 n1 0 I = 1.5/0.9/max(V(n1),2.5)
+.tran 10m 150 uic
+.meas tran t_halte WHEN V(n1)=3.05 FALL=1
+.end

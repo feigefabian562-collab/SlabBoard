@@ -1,0 +1,14 @@
+stdout Reset re-loads circuit * v10 zum vergleich: 4 x 3 f in reihe (0,75 f), esr 120 mohm je zelle, 2,5 v je zelle, 10 w
+stdout Circuit: * v10 zum vergleich: 4 x 3 f in reihe (0,75 f), esr 120 mohm je zelle, 2,5 v je zelle, 10 w
+stdout Note: No compatibility mode selected!
+stdout Circuit: * slab vom dock abheben: dock-schiene (12,6 v nach dem 48-v-wandler) faellt in 20 us weg,
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout Operating point simulation skipped by 'uic',
+stdout now using transient initial conditions.
+ Reference value :  2.00000e-09
+stdout No. of Data Rows : 20019
+stdout Measurements for Transient Analysis
+stdout vsys_min            =  1.071938e+01 at=  4.000000e-03
+stdout vsys_ende           =  1.071938e+01
+stdout rueckstrom_dock     =  1.199287e-06 at=  1.050100e-03

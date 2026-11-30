@@ -1,0 +1,4 @@
+refs,value,footprint,qty,mpn,unit_price_eur,source,note
+J1,"Kontaktflächen strom (ENIG/Hartgold, ohne Lack)",Slab:Fuss_strom,1,PCB-Pad,0.00,mechanisch,FC-V16: Kontaktflaeche auf PCB (0 EUR)
+J2,Litzen +48V,Slab:Litzen_1,1,PCB-Pad,0.00,mechanisch,FC-V16: Loetpad auf PCB (0 EUR)
+J3,Litzen GND,Slab:Litzen_1,1,PCB-Pad,0.00,mechanisch,FC-V16: Loetpad auf PCB (0 EUR)

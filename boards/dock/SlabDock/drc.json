@@ -1,0 +1,2224 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-28T16:11:13",
+    "ignored_checks": [
+        {
+            "description": "Track angle",
+            "key": "track_angle"
+        },
+        {
+            "description": "Solder mask aperture bridges items with different nets",
+            "key": "solder_mask_bridge"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "key": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "key": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "key": "silk_edge_clearance"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "SlabDock.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [U4A_CC2] auf B.Cu, Länge 19,7000 mm",
+                    "pos": {
+                        "x": 18.5,
+                        "y": 24.5
+                    },
+                    "uuid": "2749e7f6-b146-41bf-b212-4fd40b9dd35f"
+                },
+                {
+                    "description": "Leiterbahn [U4A_SBU2] auf B.Cu, Länge 14,8500 mm",
+                    "pos": {
+                        "x": 7.15,
+                        "y": 23.0
+                    },
+                    "uuid": "ce091b6d-d2cb-4921-bcc9-f2e5391c710e"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze +48V_STACK und GND)",
+            "items": [
+                {
+                    "description": "Leiterbahn [+48V_STACK] auf F.Cu, Länge 15,5000 mm",
+                    "pos": {
+                        "x": 137.5,
+                        "y": 27.0
+                    },
+                    "uuid": "06a5a40e-6eec-40f0-b9b2-514b36b6192a"
+                },
+                {
+                    "description": "Leiterbahn [GND] auf F.Cu, Länge 1,2000 mm",
+                    "pos": {
+                        "x": 138.975,
+                        "y": 25.45
+                    },
+                    "uuid": "42689ccf-3641-4ca5-b1e0-26617f918101"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Freiraum-Verstoß ( Freiraum 0,2000 mm; tatsächlich 0,1000 mm)",
+            "items": [
+                {
+                    "description": "Leiterbahn [+48V_STACK] auf F.Cu, Länge 6,1000 mm",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 12.5
+                    },
+                    "uuid": "26c1010a-8970-4d4b-b3b6-3cbcd52bfb08"
+                },
+                {
+                    "description": "Leiterbahn [GND] auf F.Cu, Länge 2,0000 mm",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 14.5
+                    },
+                    "uuid": "3753e716-5683-474a-9cb3-b2b449253e9f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze GND und +48V_FUSED)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von D1 auf F.Cu",
+                    "pos": {
+                        "x": 164.0,
+                        "y": 26.65
+                    },
+                    "uuid": "0c3301d4-2b33-4a7d-81f2-d3a332fa308f"
+                },
+                {
+                    "description": "Leiterbahn [+48V_FUSED] auf F.Cu, Länge 6,8500 mm",
+                    "pos": {
+                        "x": 164.0,
+                        "y": 29.2
+                    },
+                    "uuid": "0e000e77-bf40-4054-a8c4-8f42dc7b85af"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_RX0N] auf F.Cu, Länge 11,7600 mm",
+                    "pos": {
+                        "x": 17.56,
+                        "y": 59.25
+                    },
+                    "uuid": "1e0b3c85-d78f-46dc-812b-2626215efb18"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX1P] auf F.Cu, Länge 13,6100 mm",
+                    "pos": {
+                        "x": 18.35,
+                        "y": 69.5
+                    },
+                    "uuid": "954d502b-e222-4900-beee-e24539fd29d5"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_RX3N] auf F.Cu, Länge 13,6100 mm",
+                    "pos": {
+                        "x": 21.01,
+                        "y": 67.56
+                    },
+                    "uuid": "0204d723-65dc-4711-95b3-577af098f0a5"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX1P] auf F.Cu, Länge 11,2500 mm",
+                    "pos": {
+                        "x": 18.35,
+                        "y": 58.25
+                    },
+                    "uuid": "5b1442be-a3f5-44ee-8c49-16e82c727225"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_TX0P] auf B.Cu, Länge 11,0700 mm",
+                    "pos": {
+                        "x": 6.9,
+                        "y": 60.33
+                    },
+                    "uuid": "70aea614-ecf3-4d7e-bb52-6ef00493851f"
+                },
+                {
+                    "description": "Leiterbahn [OCU_TX1P] auf B.Cu, Länge 13,2600 mm",
+                    "pos": {
+                        "x": 5.75,
+                        "y": 70.25
+                    },
+                    "uuid": "9fe1a0b8-ed04-4516-95e5-2ce5a7a0db2d"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_WAKE_L] auf B.Cu, Länge 8,2000 mm",
+                    "pos": {
+                        "x": 21.5,
+                        "y": 92.25
+                    },
+                    "uuid": "66883a14-6627-4d62-a72a-be4f29ee6b72"
+                },
+                {
+                    "description": "Leiterbahn [OCU_TX0P] auf B.Cu, Länge 24,4300 mm",
+                    "pos": {
+                        "x": 20.16,
+                        "y": 71.4
+                    },
+                    "uuid": "93f280d6-da1f-4788-b189-266d3059f48c"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_TX3N] auf B.Cu, Länge 13,2600 mm",
+                    "pos": {
+                        "x": 1.94,
+                        "y": 67.16
+                    },
+                    "uuid": "00b81703-94bb-4489-9968-39db0fd41f57"
+                },
+                {
+                    "description": "Leiterbahn [OCU_TX0P] auf B.Cu, Länge 11,0700 mm",
+                    "pos": {
+                        "x": 6.9,
+                        "y": 60.33
+                    },
+                    "uuid": "70aea614-ecf3-4d7e-bb52-6ef00493851f"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_TX3P] auf B.Cu, Länge 21,5300 mm",
+                    "pos": {
+                        "x": 15.56,
+                        "y": 66.8
+                    },
+                    "uuid": "e524face-8004-4e6c-b30c-e9af2ee5ece1"
+                },
+                {
+                    "description": "Leiterbahn [OCU_TX2N] auf B.Cu, Länge 13,2600 mm",
+                    "pos": {
+                        "x": 3.09,
+                        "y": 68.31
+                    },
+                    "uuid": "e7fbf8db-6ce6-49f8-877d-97b1a06f19c1"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_TX2N] auf B.Cu, Länge 14,6400 mm",
+                    "pos": {
+                        "x": 3.09,
+                        "y": 53.67
+                    },
+                    "uuid": "9243f017-0d2d-422a-a651-c301cfeed0a7"
+                },
+                {
+                    "description": "Leiterbahn [OCU_TX3P] auf B.Cu, Länge 13,2600 mm",
+                    "pos": {
+                        "x": 2.3,
+                        "y": 66.8
+                    },
+                    "uuid": "9b8887ed-6c64-4ce2-8fbd-6b2d5951c593"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_TX2N] auf B.Cu, Länge 20,8600 mm",
+                    "pos": {
+                        "x": 16.35,
+                        "y": 68.31
+                    },
+                    "uuid": "7980ea69-2fb6-4fcd-a4f0-7ad13df96003"
+                },
+                {
+                    "description": "Leiterbahn [OCU_TX0N] auf B.Cu, Länge 13,2600 mm",
+                    "pos": {
+                        "x": 6.54,
+                        "y": 71.76
+                    },
+                    "uuid": "de5d2814-6b21-4f7f-beb0-2d8239f39904"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Freiraum-Verstoß ( Freiraum 0,1500 mm; tatsächlich 0,0450 mm)",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_TX3N] auf B.Cu, Länge 20,5100 mm",
+                    "pos": {
+                        "x": 15.2,
+                        "y": 67.16
+                    },
+                    "uuid": "6e1ded70-6c43-498d-9c9a-d17d59414d87"
+                },
+                {
+                    "description": "Via [GND] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 14.805,
+                        "y": 83.74
+                    },
+                    "uuid": "8cbb3bec-f2cb-4857-9583-0518a99c4fc3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_TX2P] auf B.Cu, Länge 13,2600 mm",
+                    "pos": {
+                        "x": 3.45,
+                        "y": 67.95
+                    },
+                    "uuid": "bc0a3555-3605-4efc-9014-84819e8068ff"
+                },
+                {
+                    "description": "Leiterbahn [OCU_TX3P] auf B.Cu, Länge 21,5300 mm",
+                    "pos": {
+                        "x": 15.56,
+                        "y": 66.8
+                    },
+                    "uuid": "e524face-8004-4e6c-b30c-e9af2ee5ece1"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_TX2P] auf B.Cu, Länge 13,6200 mm",
+                    "pos": {
+                        "x": 3.45,
+                        "y": 54.33
+                    },
+                    "uuid": "8061ea53-9fce-4d05-bedf-d76cbb0d62ff"
+                },
+                {
+                    "description": "Leiterbahn [OCU_TX3P] auf B.Cu, Länge 13,2600 mm",
+                    "pos": {
+                        "x": 2.3,
+                        "y": 66.8
+                    },
+                    "uuid": "9b8887ed-6c64-4ce2-8fbd-6b2d5951c593"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_TX2P] auf B.Cu, Länge 21,8800 mm",
+                    "pos": {
+                        "x": 16.71,
+                        "y": 67.95
+                    },
+                    "uuid": "4a215072-953a-40b8-90fe-9643f1c80602"
+                },
+                {
+                    "description": "Leiterbahn [OCU_TX0P] auf B.Cu, Länge 13,2600 mm",
+                    "pos": {
+                        "x": 6.9,
+                        "y": 71.4
+                    },
+                    "uuid": "51295934-7833-409a-831c-1f19f09ed741"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_REFCLKN] auf B.Cu, Länge 14,2900 mm",
+                    "pos": {
+                        "x": 4.24,
+                        "y": 55.17
+                    },
+                    "uuid": "941ae7cf-dae0-4aa3-b484-adc3f082ff72"
+                },
+                {
+                    "description": "Leiterbahn [OCU_TX2P] auf B.Cu, Länge 13,2600 mm",
+                    "pos": {
+                        "x": 3.45,
+                        "y": 67.95
+                    },
+                    "uuid": "bc0a3555-3605-4efc-9014-84819e8068ff"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_REFCLKN] auf B.Cu, Länge 13,2600 mm",
+                    "pos": {
+                        "x": 4.24,
+                        "y": 69.46
+                    },
+                    "uuid": "71a796ac-355f-4ad4-a35a-0330e48f4466"
+                },
+                {
+                    "description": "Leiterbahn [OCU_TX1P] auf B.Cu, Länge 11,4200 mm",
+                    "pos": {
+                        "x": 5.75,
+                        "y": 58.83
+                    },
+                    "uuid": "8b837324-c529-4f00-8c2a-79769f7346dd"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_REFCLKP] auf B.Cu, Länge 22,2300 mm",
+                    "pos": {
+                        "x": 17.86,
+                        "y": 69.1
+                    },
+                    "uuid": "c5942e8d-0331-4828-9cff-14776e86f7af"
+                },
+                {
+                    "description": "Leiterbahn [OCU_TX0N] auf B.Cu, Länge 13,2600 mm",
+                    "pos": {
+                        "x": 6.54,
+                        "y": 71.76
+                    },
+                    "uuid": "de5d2814-6b21-4f7f-beb0-2d8239f39904"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_REFCLKP] auf B.Cu, Länge 13,2600 mm",
+                    "pos": {
+                        "x": 4.6,
+                        "y": 69.1
+                    },
+                    "uuid": "bc0686dd-3912-4755-85f4-fd2d41ed4dcb"
+                },
+                {
+                    "description": "Leiterbahn [OCU_TX3P] auf B.Cu, Länge 21,5300 mm",
+                    "pos": {
+                        "x": 15.56,
+                        "y": 66.8
+                    },
+                    "uuid": "e524face-8004-4e6c-b30c-e9af2ee5ece1"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_REFCLKP] auf B.Cu, Länge 13,2700 mm",
+                    "pos": {
+                        "x": 4.6,
+                        "y": 55.83
+                    },
+                    "uuid": "037b556f-2255-44c4-bca5-6736b781a5b8"
+                },
+                {
+                    "description": "Leiterbahn [OCU_WAKE_L] auf B.Cu, Länge 6,9500 mm",
+                    "pos": {
+                        "x": 8.3,
+                        "y": 56.75
+                    },
+                    "uuid": "624168ed-729e-4a84-8d2a-6b1003538947"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_WAKE_L] auf B.Cu, Länge 20,1500 mm",
+                    "pos": {
+                        "x": 1.35,
+                        "y": 73.5
+                    },
+                    "uuid": "71f3f47a-a284-451a-bc86-d62c40742663"
+                },
+                {
+                    "description": "Leiterbahn [OCU_TX0P] auf B.Cu, Länge 24,4300 mm",
+                    "pos": {
+                        "x": 20.16,
+                        "y": 71.4
+                    },
+                    "uuid": "93f280d6-da1f-4788-b189-266d3059f48c"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_WAKE_L] auf B.Cu, Länge 6,9500 mm",
+                    "pos": {
+                        "x": 8.3,
+                        "y": 56.75
+                    },
+                    "uuid": "624168ed-729e-4a84-8d2a-6b1003538947"
+                },
+                {
+                    "description": "Leiterbahn [OCU_REFCLKN] auf B.Cu, Länge 14,2900 mm",
+                    "pos": {
+                        "x": 4.24,
+                        "y": 55.17
+                    },
+                    "uuid": "941ae7cf-dae0-4aa3-b484-adc3f082ff72"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_TX1N] auf B.Cu, Länge 13,2600 mm",
+                    "pos": {
+                        "x": 5.39,
+                        "y": 70.61
+                    },
+                    "uuid": "c63ead5c-5717-492d-8236-c5ed23b80e51"
+                },
+                {
+                    "description": "Leiterbahn [OCU_REFCLKN] auf B.Cu, Länge 21,2100 mm",
+                    "pos": {
+                        "x": 17.5,
+                        "y": 69.46
+                    },
+                    "uuid": "f9f9bdaa-6c79-4feb-a0eb-804ff112f6f0"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_TX1N] auf B.Cu, Länge 23,0600 mm",
+                    "pos": {
+                        "x": 18.65,
+                        "y": 70.61
+                    },
+                    "uuid": "ac388f41-ed98-4386-8a56-d3580fda42a4"
+                },
+                {
+                    "description": "Leiterbahn [OCU_TX0N] auf B.Cu, Länge 13,2600 mm",
+                    "pos": {
+                        "x": 6.54,
+                        "y": 71.76
+                    },
+                    "uuid": "de5d2814-6b21-4f7f-beb0-2d8239f39904"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_TX1N] auf B.Cu, Länge 12,4400 mm",
+                    "pos": {
+                        "x": 5.39,
+                        "y": 58.17
+                    },
+                    "uuid": "48298b51-36cc-45cb-a143-95d600d08e7e"
+                },
+                {
+                    "description": "Leiterbahn [OCU_REFCLKP] auf B.Cu, Länge 13,2600 mm",
+                    "pos": {
+                        "x": 4.6,
+                        "y": 69.1
+                    },
+                    "uuid": "bc0686dd-3912-4755-85f4-fd2d41ed4dcb"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_TX1P] auf B.Cu, Länge 13,2600 mm",
+                    "pos": {
+                        "x": 5.75,
+                        "y": 70.25
+                    },
+                    "uuid": "9fe1a0b8-ed04-4516-95e5-2ce5a7a0db2d"
+                },
+                {
+                    "description": "Leiterbahn [OCU_REFCLKP] auf B.Cu, Länge 22,2300 mm",
+                    "pos": {
+                        "x": 17.86,
+                        "y": 69.1
+                    },
+                    "uuid": "c5942e8d-0331-4828-9cff-14776e86f7af"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_TX1P] auf B.Cu, Länge 11,4200 mm",
+                    "pos": {
+                        "x": 5.75,
+                        "y": 58.83
+                    },
+                    "uuid": "8b837324-c529-4f00-8c2a-79769f7346dd"
+                },
+                {
+                    "description": "Leiterbahn [OCU_REFCLKP] auf B.Cu, Länge 13,2600 mm",
+                    "pos": {
+                        "x": 4.6,
+                        "y": 69.1
+                    },
+                    "uuid": "bc0686dd-3912-4755-85f4-fd2d41ed4dcb"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_TX0N] auf B.Cu, Länge 13,2600 mm",
+                    "pos": {
+                        "x": 6.54,
+                        "y": 71.76
+                    },
+                    "uuid": "de5d2814-6b21-4f7f-beb0-2d8239f39904"
+                },
+                {
+                    "description": "Leiterbahn [OCU_REFCLKN] auf B.Cu, Länge 21,2100 mm",
+                    "pos": {
+                        "x": 17.5,
+                        "y": 69.46
+                    },
+                    "uuid": "f9f9bdaa-6c79-4feb-a0eb-804ff112f6f0"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_TX0N] auf B.Cu, Länge 12,0900 mm",
+                    "pos": {
+                        "x": 6.54,
+                        "y": 59.67
+                    },
+                    "uuid": "235f9736-209b-4369-97b6-a9f96ec31fdf"
+                },
+                {
+                    "description": "Leiterbahn [OCU_TX1P] auf B.Cu, Länge 13,2600 mm",
+                    "pos": {
+                        "x": 5.75,
+                        "y": 70.25
+                    },
+                    "uuid": "9fe1a0b8-ed04-4516-95e5-2ce5a7a0db2d"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_TX0P] auf B.Cu, Länge 13,2600 mm",
+                    "pos": {
+                        "x": 6.9,
+                        "y": 71.4
+                    },
+                    "uuid": "51295934-7833-409a-831c-1f19f09ed741"
+                },
+                {
+                    "description": "Leiterbahn [OCU_TX1N] auf B.Cu, Länge 23,0600 mm",
+                    "pos": {
+                        "x": 18.65,
+                        "y": 70.61
+                    },
+                    "uuid": "ac388f41-ed98-4386-8a56-d3580fda42a4"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_RX3N] auf F.Cu, Länge 15,8100 mm",
+                    "pos": {
+                        "x": 21.01,
+                        "y": 51.75
+                    },
+                    "uuid": "7b6477a5-98a5-419b-8fe1-2c7db5a60003"
+                },
+                {
+                    "description": "Leiterbahn [OCU_SMB_CLK] auf F.Cu, Länge 10,5150 mm",
+                    "pos": {
+                        "x": 11.885,
+                        "y": 56.75
+                    },
+                    "uuid": "caba05f5-17e1-49ac-916b-f7334b7bc0fb"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_RX3P] auf F.Cu, Länge 13,6100 mm",
+                    "pos": {
+                        "x": 20.65,
+                        "y": 67.2
+                    },
+                    "uuid": "22053a3c-c49c-4ac5-90ee-1d2472232125"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX1P] auf F.Cu, Länge 11,2500 mm",
+                    "pos": {
+                        "x": 18.35,
+                        "y": 58.25
+                    },
+                    "uuid": "5b1442be-a3f5-44ee-8c49-16e82c727225"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_RX3P] auf F.Cu, Länge 21,5500 mm",
+                    "pos": {
+                        "x": 7.04,
+                        "y": 67.2
+                    },
+                    "uuid": "12f14276-6455-4c32-aff9-59debb98e146"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX0P] auf F.Cu, Länge 13,6100 mm",
+                    "pos": {
+                        "x": 17.2,
+                        "y": 70.65
+                    },
+                    "uuid": "bf2717ba-37ec-4507-8935-215eaf66abc6"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_RX2N] auf F.Cu, Länge 15,4600 mm",
+                    "pos": {
+                        "x": 19.86,
+                        "y": 53.25
+                    },
+                    "uuid": "2edb9fe5-915c-41c3-96fe-e8c1386f752d"
+                },
+                {
+                    "description": "Leiterbahn [OCU_SMB_CLK] auf F.Cu, Länge 10,5150 mm",
+                    "pos": {
+                        "x": 11.885,
+                        "y": 56.75
+                    },
+                    "uuid": "caba05f5-17e1-49ac-916b-f7334b7bc0fb"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_RX2P] auf F.Cu, Länge 21,9000 mm",
+                    "pos": {
+                        "x": 5.89,
+                        "y": 68.35
+                    },
+                    "uuid": "ba720981-881b-4618-b334-282ffc2f90d7"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX0P] auf F.Cu, Länge 13,6100 mm",
+                    "pos": {
+                        "x": 17.2,
+                        "y": 70.65
+                    },
+                    "uuid": "bf2717ba-37ec-4507-8935-215eaf66abc6"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_RX2P] auf F.Cu, Länge 14,6000 mm",
+                    "pos": {
+                        "x": 19.5,
+                        "y": 53.75
+                    },
+                    "uuid": "73119ba5-53f1-4671-8524-16ac2b4e3f98"
+                },
+                {
+                    "description": "Leiterbahn [OCU_SMB_CLK] auf F.Cu, Länge 10,5150 mm",
+                    "pos": {
+                        "x": 11.885,
+                        "y": 56.75
+                    },
+                    "uuid": "caba05f5-17e1-49ac-916b-f7334b7bc0fb"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_RX2P] auf F.Cu, Länge 13,6100 mm",
+                    "pos": {
+                        "x": 19.5,
+                        "y": 68.35
+                    },
+                    "uuid": "3d453adf-c8d6-4559-872b-1a867d4e926f"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX3N] auf F.Cu, Länge 20,6900 mm",
+                    "pos": {
+                        "x": 7.4,
+                        "y": 67.56
+                    },
+                    "uuid": "9e0f169b-4c74-4193-ab5c-3a47e6bed11b"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_RX3N] auf F.Cu, Länge 20,6900 mm",
+                    "pos": {
+                        "x": 7.4,
+                        "y": 67.56
+                    },
+                    "uuid": "9e0f169b-4c74-4193-ab5c-3a47e6bed11b"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX0P] auf F.Cu, Länge 13,6100 mm",
+                    "pos": {
+                        "x": 17.2,
+                        "y": 70.65
+                    },
+                    "uuid": "bf2717ba-37ec-4507-8935-215eaf66abc6"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_RX2N] auf F.Cu, Länge 21,0400 mm",
+                    "pos": {
+                        "x": 6.25,
+                        "y": 68.71
+                    },
+                    "uuid": "68185a8a-f83a-41c6-bfdf-ae4de18349ff"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX0P] auf F.Cu, Länge 13,6100 mm",
+                    "pos": {
+                        "x": 17.2,
+                        "y": 70.65
+                    },
+                    "uuid": "bf2717ba-37ec-4507-8935-215eaf66abc6"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_TX1P] auf B.Cu, Länge 24,0800 mm",
+                    "pos": {
+                        "x": 19.01,
+                        "y": 70.25
+                    },
+                    "uuid": "4974bd0a-ff15-4e6f-b60d-64313adad2fa"
+                },
+                {
+                    "description": "Leiterbahn [OCU_WAKE_L] auf B.Cu, Länge 8,2000 mm",
+                    "pos": {
+                        "x": 21.5,
+                        "y": 92.25
+                    },
+                    "uuid": "66883a14-6627-4d62-a72a-be4f29ee6b72"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_SMB_DAT] auf F.Cu, Länge 19,0500 mm",
+                    "pos": {
+                        "x": 1.9,
+                        "y": 73.7
+                    },
+                    "uuid": "86326d8d-5f97-4013-951f-d4f1bafcf2f8"
+                },
+                {
+                    "description": "Leiterbahn [OCU_SMB_CLK] auf F.Cu, Länge 21,0500 mm",
+                    "pos": {
+                        "x": 22.4,
+                        "y": 74.25
+                    },
+                    "uuid": "c091171f-300f-477f-a6c6-8baa4f3eb423"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_PERST_L] auf F.Cu, Länge 7,2450 mm",
+                    "pos": {
+                        "x": 2.45,
+                        "y": 91.75
+                    },
+                    "uuid": "3c8bbd31-6c24-4d4f-bfeb-fc0c2e0d9998"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX0P] auf F.Cu, Länge 25,6000 mm",
+                    "pos": {
+                        "x": 3.59,
+                        "y": 70.65
+                    },
+                    "uuid": "7daf2700-98c7-4264-b58c-6d52c7264d0c"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_CPRSNT_L] auf F.Cu, Länge 18,6500 mm",
+                    "pos": {
+                        "x": 3.0,
+                        "y": 72.6
+                    },
+                    "uuid": "2138fd3f-f268-489f-beb7-0a4163e83b3c"
+                },
+                {
+                    "description": "Leiterbahn [OCU_SMB_CLK] auf F.Cu, Länge 21,0500 mm",
+                    "pos": {
+                        "x": 22.4,
+                        "y": 74.25
+                    },
+                    "uuid": "c091171f-300f-477f-a6c6-8baa4f3eb423"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_PERST_L] auf F.Cu, Länge 11,6150 mm",
+                    "pos": {
+                        "x": 11.885,
+                        "y": 55.25
+                    },
+                    "uuid": "54ff42ec-8df8-4742-829f-f4108b42402e"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX2P] auf F.Cu, Länge 14,6000 mm",
+                    "pos": {
+                        "x": 19.5,
+                        "y": 53.75
+                    },
+                    "uuid": "73119ba5-53f1-4671-8524-16ac2b4e3f98"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_SMB_DAT] auf F.Cu, Länge 17,4500 mm",
+                    "pos": {
+                        "x": 22.95,
+                        "y": 56.25
+                    },
+                    "uuid": "4baf5836-66da-4aa8-8dd9-fda301c07124"
+                },
+                {
+                    "description": "Leiterbahn [OCU_PERST_L] auf F.Cu, Länge 21,0500 mm",
+                    "pos": {
+                        "x": 23.5,
+                        "y": 73.15
+                    },
+                    "uuid": "e657e3e6-97d9-44f8-87cc-29eea9c8b02e"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_SMB_DAT] auf F.Cu, Länge 21,0500 mm",
+                    "pos": {
+                        "x": 22.95,
+                        "y": 73.7
+                    },
+                    "uuid": "392c7665-d3f3-4a33-9ae9-17530e0ac8b4"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX0P] auf F.Cu, Länge 25,6000 mm",
+                    "pos": {
+                        "x": 3.59,
+                        "y": 70.65
+                    },
+                    "uuid": "7daf2700-98c7-4264-b58c-6d52c7264d0c"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_PERST_L] auf F.Cu, Länge 17,9000 mm",
+                    "pos": {
+                        "x": 23.5,
+                        "y": 55.25
+                    },
+                    "uuid": "516463e9-e214-4772-be94-a3c79b72b425"
+                },
+                {
+                    "description": "Leiterbahn [OCU_CPRSNT_L] auf F.Cu, Länge 21,0500 mm",
+                    "pos": {
+                        "x": 24.05,
+                        "y": 72.6
+                    },
+                    "uuid": "f37e893b-0d1c-40cc-94e4-9bb90392a7b0"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_SMB_CLK] auf F.Cu, Länge 17,5000 mm",
+                    "pos": {
+                        "x": 22.4,
+                        "y": 56.75
+                    },
+                    "uuid": "cb8ec6a1-9222-40a4-8a23-f1a52a3b3d88"
+                },
+                {
+                    "description": "Leiterbahn [OCU_PERST_L] auf F.Cu, Länge 21,0500 mm",
+                    "pos": {
+                        "x": 23.5,
+                        "y": 73.15
+                    },
+                    "uuid": "e657e3e6-97d9-44f8-87cc-29eea9c8b02e"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_SMB_DAT] auf F.Cu, Länge 11,0650 mm",
+                    "pos": {
+                        "x": 11.885,
+                        "y": 56.25
+                    },
+                    "uuid": "523da93b-54f6-4207-99e6-9e907d79cb5f"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX2P] auf F.Cu, Länge 14,6000 mm",
+                    "pos": {
+                        "x": 19.5,
+                        "y": 53.75
+                    },
+                    "uuid": "73119ba5-53f1-4671-8524-16ac2b4e3f98"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_SMB_CLK] auf F.Cu, Länge 10,5150 mm",
+                    "pos": {
+                        "x": 11.885,
+                        "y": 56.75
+                    },
+                    "uuid": "caba05f5-17e1-49ac-916b-f7334b7bc0fb"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX3P] auf F.Cu, Länge 14,9500 mm",
+                    "pos": {
+                        "x": 20.65,
+                        "y": 52.25
+                    },
+                    "uuid": "d253145f-b7ee-47c6-83fb-ac4bacac71f5"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_SMB_DAT] auf F.Cu, Länge 7,7950 mm",
+                    "pos": {
+                        "x": 1.9,
+                        "y": 92.75
+                    },
+                    "uuid": "490cc23b-c329-4d04-881c-028134a8cb53"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX0P] auf F.Cu, Länge 25,6000 mm",
+                    "pos": {
+                        "x": 3.59,
+                        "y": 70.65
+                    },
+                    "uuid": "7daf2700-98c7-4264-b58c-6d52c7264d0c"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_RX1N] auf F.Cu, Länge 12,1100 mm",
+                    "pos": {
+                        "x": 18.71,
+                        "y": 57.75
+                    },
+                    "uuid": "9cc9891a-a946-4565-808e-d9b6c169e59b"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX2N] auf F.Cu, Länge 13,6100 mm",
+                    "pos": {
+                        "x": 19.86,
+                        "y": 68.71
+                    },
+                    "uuid": "e3f3a1b8-006a-4bf5-8651-2221926a95c4"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_RX1P] auf F.Cu, Länge 25,2500 mm",
+                    "pos": {
+                        "x": 4.74,
+                        "y": 69.5
+                    },
+                    "uuid": "b5826301-63cd-4528-ac55-9129113bfbe1"
+                },
+                {
+                    "description": "Leiterbahn [OCU_CPRSNT_L] auf F.Cu, Länge 6,6950 mm",
+                    "pos": {
+                        "x": 3.0,
+                        "y": 91.25
+                    },
+                    "uuid": "bd90b31b-a23b-4ade-a7d9-2570daeb3cd8"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_RX1P] auf F.Cu, Länge 11,2500 mm",
+                    "pos": {
+                        "x": 18.35,
+                        "y": 58.25
+                    },
+                    "uuid": "5b1442be-a3f5-44ee-8c49-16e82c727225"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX2N] auf F.Cu, Länge 13,6100 mm",
+                    "pos": {
+                        "x": 19.86,
+                        "y": 68.71
+                    },
+                    "uuid": "e3f3a1b8-006a-4bf5-8651-2221926a95c4"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_RX1P] auf F.Cu, Länge 13,6100 mm",
+                    "pos": {
+                        "x": 18.35,
+                        "y": 69.5
+                    },
+                    "uuid": "954d502b-e222-4900-beee-e24539fd29d5"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX2P] auf F.Cu, Länge 21,9000 mm",
+                    "pos": {
+                        "x": 5.89,
+                        "y": 68.35
+                    },
+                    "uuid": "ba720981-881b-4618-b334-282ffc2f90d7"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_SMB_CLK] auf F.Cu, Länge 8,3450 mm",
+                    "pos": {
+                        "x": 1.35,
+                        "y": 93.25
+                    },
+                    "uuid": "041a1e33-0c60-44db-9a26-dc1e65d1869c"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX0P] auf F.Cu, Länge 25,6000 mm",
+                    "pos": {
+                        "x": 3.59,
+                        "y": 70.65
+                    },
+                    "uuid": "7daf2700-98c7-4264-b58c-6d52c7264d0c"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_RX1N] auf F.Cu, Länge 24,3900 mm",
+                    "pos": {
+                        "x": 5.1,
+                        "y": 69.86
+                    },
+                    "uuid": "16c7f3d3-54a7-43a8-92af-4a68eb1119d4"
+                },
+                {
+                    "description": "Leiterbahn [OCU_SMB_DAT] auf F.Cu, Länge 7,7950 mm",
+                    "pos": {
+                        "x": 1.9,
+                        "y": 92.75
+                    },
+                    "uuid": "490cc23b-c329-4d04-881c-028134a8cb53"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_CPRSNT_L] auf F.Cu, Länge 12,1650 mm",
+                    "pos": {
+                        "x": 11.885,
+                        "y": 54.75
+                    },
+                    "uuid": "4dcee892-361e-489e-9868-d9fdc12c4866"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX2P] auf F.Cu, Länge 14,6000 mm",
+                    "pos": {
+                        "x": 19.5,
+                        "y": 53.75
+                    },
+                    "uuid": "73119ba5-53f1-4671-8524-16ac2b4e3f98"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_RX0N] auf F.Cu, Länge 24,7400 mm",
+                    "pos": {
+                        "x": 3.95,
+                        "y": 71.01
+                    },
+                    "uuid": "77800bd0-4439-4563-8715-aaad60961080"
+                },
+                {
+                    "description": "Leiterbahn [OCU_CPRSNT_L] auf F.Cu, Länge 6,6950 mm",
+                    "pos": {
+                        "x": 3.0,
+                        "y": 91.25
+                    },
+                    "uuid": "bd90b31b-a23b-4ade-a7d9-2570daeb3cd8"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_RX0P] auf F.Cu, Länge 10,9000 mm",
+                    "pos": {
+                        "x": 17.2,
+                        "y": 59.75
+                    },
+                    "uuid": "c0dfb588-96b3-4a4a-86cd-73fc3fd78f50"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX2N] auf F.Cu, Länge 13,6100 mm",
+                    "pos": {
+                        "x": 19.86,
+                        "y": 68.71
+                    },
+                    "uuid": "e3f3a1b8-006a-4bf5-8651-2221926a95c4"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_RX0N] auf F.Cu, Länge 13,6100 mm",
+                    "pos": {
+                        "x": 17.56,
+                        "y": 71.01
+                    },
+                    "uuid": "01ce3173-a26e-4608-b0cb-f2ff0656ce6c"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX1P] auf F.Cu, Länge 25,2500 mm",
+                    "pos": {
+                        "x": 4.74,
+                        "y": 69.5
+                    },
+                    "uuid": "b5826301-63cd-4528-ac55-9129113bfbe1"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_RX0P] auf F.Cu, Länge 25,6000 mm",
+                    "pos": {
+                        "x": 3.59,
+                        "y": 70.65
+                    },
+                    "uuid": "7daf2700-98c7-4264-b58c-6d52c7264d0c"
+                },
+                {
+                    "description": "Leiterbahn [OCU_CPRSNT_L] auf F.Cu, Länge 6,6950 mm",
+                    "pos": {
+                        "x": 3.0,
+                        "y": 91.25
+                    },
+                    "uuid": "bd90b31b-a23b-4ade-a7d9-2570daeb3cd8"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze VBUS_USBC und U4A_DP)",
+            "items": [
+                {
+                    "description": "Leiterbahn [VBUS_USBC] auf In2.Cu, Länge 2,5000 mm",
+                    "pos": {
+                        "x": 6.15,
+                        "y": 22.5
+                    },
+                    "uuid": "566c2a82-6144-47da-b278-1b192e75e8a7"
+                },
+                {
+                    "description": "Via [U4A_DP] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 6.15,
+                        "y": 24.0
+                    },
+                    "uuid": "c74b3aed-bd8a-4509-897f-4f3931bda623"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Freiraum-Verstoß ( Freiraum 0,1500 mm; tatsächlich 0,0561 mm)",
+            "items": [
+                {
+                    "description": "Leiterbahn [VBUS_USBC] auf In2.Cu, Länge 3,2297 mm",
+                    "pos": {
+                        "x": 9.37,
+                        "y": 22.75
+                    },
+                    "uuid": "b6ff2043-726e-4996-b9e2-483404b9c4e0"
+                },
+                {
+                    "description": "Via [U4A_SBU2] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 7.15,
+                        "y": 23.0
+                    },
+                    "uuid": "eb7057ab-447b-463f-afe8-62b3dd0b30f3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Freiraum-Verstoß ( Freiraum 0,1500 mm; tatsächlich 0,1159 mm)",
+            "items": [
+                {
+                    "description": "Leiterbahn [VBUS_USBC] auf In2.Cu, Länge 3,2297 mm",
+                    "pos": {
+                        "x": 6.15,
+                        "y": 25.0
+                    },
+                    "uuid": "54a954ef-6160-420e-afaa-497103af4530"
+                },
+                {
+                    "description": "Via [U4A_TX2N] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 7.15,
+                        "y": 25.56
+                    },
+                    "uuid": "a797a09c-3e17-439a-8548-6477b567dbee"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_RX1N] auf F.Cu, Länge 13,6100 mm",
+                    "pos": {
+                        "x": 18.71,
+                        "y": 69.86
+                    },
+                    "uuid": "7499feb4-1dac-4cfb-8995-1b3352bdd7cd"
+                },
+                {
+                    "description": "Leiterbahn [OCU_RX2P] auf F.Cu, Länge 21,9000 mm",
+                    "pos": {
+                        "x": 5.89,
+                        "y": 68.35
+                    },
+                    "uuid": "ba720981-881b-4618-b334-282ffc2f90d7"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze VBUS_USBC und U4A_SBU2)",
+            "items": [
+                {
+                    "description": "Via [VBUS_USBC] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 9.37,
+                        "y": 22.75
+                    },
+                    "uuid": "70826108-81af-4806-9a17-0218f77298f3"
+                },
+                {
+                    "description": "Leiterbahn [U4A_SBU2] auf B.Cu, Länge 14,8500 mm",
+                    "pos": {
+                        "x": 7.15,
+                        "y": 23.0
+                    },
+                    "uuid": "ce091b6d-d2cb-4921-bcc9-f2e5391c710e"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [OCU_PERST_L] auf F.Cu, Länge 18,6000 mm",
+                    "pos": {
+                        "x": 2.45,
+                        "y": 73.15
+                    },
+                    "uuid": "4b14e1bb-9c91-49ec-af85-4af76bcb4a20"
+                },
+                {
+                    "description": "Leiterbahn [OCU_SMB_CLK] auf F.Cu, Länge 21,0500 mm",
+                    "pos": {
+                        "x": 22.4,
+                        "y": 74.25
+                    },
+                    "uuid": "c091171f-300f-477f-a6c6-8baa4f3eb423"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [+48V_STACK] auf F.Cu, Länge 10,7000 mm",
+                    "pos": {
+                        "x": 148.2,
+                        "y": 27.0
+                    },
+                    "uuid": "84fe51e9-21af-4a08-95b0-c7f90a53f84b"
+                },
+                {
+                    "description": "Leiterbahn [ID_EN] auf F.Cu, Länge 3,7500 mm",
+                    "pos": {
+                        "x": 143.1,
+                        "y": 25.45
+                    },
+                    "uuid": "a6b3ff11-7384-4fce-aa61-e6108d32d99d"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Freiraum-Verstoß ( Freiraum 0,2000 mm; tatsächlich 0,0750 mm)",
+            "items": [
+                {
+                    "description": "Pad 3 [GND] von J_SLAB_48V auf F.Cu",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 14.5
+                    },
+                    "uuid": "58d12fb0-2d3d-43f0-b6ce-308f4567fc43"
+                },
+                {
+                    "description": "Leiterbahn [+48V_STACK] auf F.Cu, Länge 2,0000 mm",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 10.5
+                    },
+                    "uuid": "d0dd2fd8-aaa6-4d22-8bbd-a7b93e890fab"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [U4A_SBU1] auf F.Cu, Länge 5,4500 mm",
+                    "pos": {
+                        "x": 17.5,
+                        "y": 24.75
+                    },
+                    "uuid": "0f8112a7-ab82-49ea-b242-142e55c5d88c"
+                },
+                {
+                    "description": "Leiterbahn [U4A_RX2N] auf F.Cu, Länge 64,3300 mm",
+                    "pos": {
+                        "x": 16.32,
+                        "y": 28.36
+                    },
+                    "uuid": "8d3e5b1b-a3e6-480a-b073-432f2c76a60e"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [U4A_RX2P] auf F.Cu, Länge 30,5100 mm",
+                    "pos": {
+                        "x": 15.96,
+                        "y": 28.0
+                    },
+                    "uuid": "0a232f0d-e451-4db9-99ec-154ac44d4d29"
+                },
+                {
+                    "description": "Leiterbahn [U4A_RX2N] auf F.Cu, Länge 2,6100 mm",
+                    "pos": {
+                        "x": 16.32,
+                        "y": 25.75
+                    },
+                    "uuid": "310107bc-d2ed-4b92-af45-1fb562d1e29e"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze U4A_CC2 und U4A_DN)",
+            "items": [
+                {
+                    "description": "Leiterbahn [U4A_CC2] auf B.Cu, Länge 11,3500 mm",
+                    "pos": {
+                        "x": 7.15,
+                        "y": 24.5
+                    },
+                    "uuid": "17a27365-b47b-4be0-99e6-21f18c98d701"
+                },
+                {
+                    "description": "Via [U4A_DN] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 9.37,
+                        "y": 24.38
+                    },
+                    "uuid": "59714295-5c17-409a-b601-57acb55e98a7"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze U4A_DN und U4A_DP)",
+            "items": [
+                {
+                    "description": "Leiterbahn [U4A_DN] auf In2.Cu, Länge 4,3108 mm",
+                    "pos": {
+                        "x": 5.15,
+                        "y": 23.5
+                    },
+                    "uuid": "1cb65572-a0cd-4153-bab0-e715f0236b53"
+                },
+                {
+                    "description": "Via [U4A_DP] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 6.15,
+                        "y": 24.0
+                    },
+                    "uuid": "c74b3aed-bd8a-4509-897f-4f3931bda623"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [U4A_DN] auf F.Cu, Länge 68,6300 mm",
+                    "pos": {
+                        "x": 14.56,
+                        "y": 8.16
+                    },
+                    "uuid": "85fd6ccd-7cf4-460b-871d-a6fbbb4c6c94"
+                },
+                {
+                    "description": "Leiterbahn [U4A_TX1N] auf F.Cu, Länge 5,0350 mm",
+                    "pos": {
+                        "x": 77.475,
+                        "y": 6.56
+                    },
+                    "uuid": "d2d61894-4ea5-4489-8d94-a5876a6c5c71"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [U4A_CC1] auf F.Cu, Länge 19,0500 mm",
+                    "pos": {
+                        "x": 11.8,
+                        "y": 23.25
+                    },
+                    "uuid": "472cffd4-ce0e-42a6-8fbd-cf957eedcdcc"
+                },
+                {
+                    "description": "Leiterbahn [U4A_TX1P] auf F.Cu, Länge 2,5800 mm",
+                    "pos": {
+                        "x": 10.22,
+                        "y": 21.75
+                    },
+                    "uuid": "67ea04bd-d292-4ec1-946c-e2cac797f4f5"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [U4A_DP] auf In2.Cu, Länge 3,2423 mm",
+                    "pos": {
+                        "x": 6.15,
+                        "y": 24.0
+                    },
+                    "uuid": "046ab3ca-7534-4557-b4fb-4e1d03937355"
+                },
+                {
+                    "description": "Leiterbahn [U4A_DN] auf In2.Cu, Länge 4,3108 mm",
+                    "pos": {
+                        "x": 5.15,
+                        "y": 23.5
+                    },
+                    "uuid": "1cb65572-a0cd-4153-bab0-e715f0236b53"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [U4A_DP] auf F.Cu, Länge 33,6125 mm",
+                    "pos": {
+                        "x": 50.2125,
+                        "y": 7.8
+                    },
+                    "uuid": "724ab75d-2d3f-4c9d-a4b8-b9682171192b"
+                },
+                {
+                    "description": "Leiterbahn [U4A_TX1N] auf F.Cu, Länge 5,0350 mm",
+                    "pos": {
+                        "x": 77.475,
+                        "y": 6.56
+                    },
+                    "uuid": "d2d61894-4ea5-4489-8d94-a5876a6c5c71"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [U4A_TX1N] auf F.Cu, Länge 2,9400 mm",
+                    "pos": {
+                        "x": 10.22,
+                        "y": 22.25
+                    },
+                    "uuid": "23960175-ac7a-4a03-af6a-33374baa9bc4"
+                },
+                {
+                    "description": "Leiterbahn [U4A_CC1] auf F.Cu, Länge 19,0500 mm",
+                    "pos": {
+                        "x": 11.8,
+                        "y": 23.25
+                    },
+                    "uuid": "472cffd4-ce0e-42a6-8fbd-cf957eedcdcc"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [U4A_TX1P] auf F.Cu, Länge 5,3950 mm",
+                    "pos": {
+                        "x": 76.205,
+                        "y": 6.2
+                    },
+                    "uuid": "65781e3d-9802-4241-940d-4ec4711f8f6f"
+                },
+                {
+                    "description": "Leiterbahn [U4A_TX1N] auf F.Cu, Länge 64,3150 mm",
+                    "pos": {
+                        "x": 13.16,
+                        "y": 6.56
+                    },
+                    "uuid": "9f6d9b80-0950-477e-8d93-82be266ebe96"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze GND und U4A_RX1P)",
+            "items": [
+                {
+                    "description": "Via [GND] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 11.25,
+                        "y": 21.25
+                    },
+                    "uuid": "2408b5de-414f-4a8c-8db8-9625220d6d36"
+                },
+                {
+                    "description": "Leiterbahn [U4A_RX1P] auf B.Cu, Länge 12,8500 mm",
+                    "pos": {
+                        "x": 7.15,
+                        "y": 21.28
+                    },
+                    "uuid": "3debcbc2-a74c-4335-800f-2ccf56ba6e4a"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze +48V_FUSED und GND)",
+            "items": [
+                {
+                    "description": "Pad 1 [+48V_FUSED] von D1 auf F.Cu",
+                    "pos": {
+                        "x": 164.0,
+                        "y": 22.35
+                    },
+                    "uuid": "23a3740a-538c-4ff7-ab23-0bcbc62767c3"
+                },
+                {
+                    "description": "Leiterbahn [GND] auf F.Cu, Länge 6,8500 mm",
+                    "pos": {
+                        "x": 164.0,
+                        "y": 26.65
+                    },
+                    "uuid": "59789283-51b5-4361-8545-276ec94e5d78"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Freiraum-Verstoß ( Freiraum 0,2000 mm; tatsächlich 0,1000 mm)",
+            "items": [
+                {
+                    "description": "Leiterbahn [GND] auf F.Cu, Länge 6,1000 mm",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 14.5
+                    },
+                    "uuid": "6a3e9ff4-f2fe-499e-acdc-d7bfad70a6eb"
+                },
+                {
+                    "description": "Leiterbahn [+48V_STACK] auf F.Cu, Länge 2,0000 mm",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 10.5
+                    },
+                    "uuid": "d0dd2fd8-aaa6-4d22-8bbd-a7b93e890fab"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Freiraum-Verstoß ( Freiraum 0,2000 mm; tatsächlich 0,1000 mm)",
+            "items": [
+                {
+                    "description": "Leiterbahn [GND] auf F.Cu, Länge 2,0000 mm",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 14.5
+                    },
+                    "uuid": "3753e716-5683-474a-9cb3-b2b449253e9f"
+                },
+                {
+                    "description": "Leiterbahn [+48V_STACK] auf F.Cu, Länge 28,8000 mm",
+                    "pos": {
+                        "x": 145.8,
+                        "y": 11.5
+                    },
+                    "uuid": "ebc96976-0974-45c4-a2aa-bcd8226495a9"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Loch-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zu Löchern Freiraum 0,2000 mm; tatsächlich 0,1429 mm)",
+            "items": [
+                {
+                    "description": "Pad A1 [<no net>] von J3 auf F.Cu",
+                    "pos": {
+                        "x": 11.885,
+                        "y": 60.75
+                    },
+                    "uuid": "fe7e75c0-00d1-4f4c-9e7a-fb61a03c9441"
+                },
+                {
+                    "description": "NPTH-Pad von J3",
+                    "pos": {
+                        "x": 12.605,
+                        "y": 61.42
+                    },
+                    "uuid": "2eb8342c-8f68-4861-ab46-1e1f314bb225"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Loch-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zu Löchern Freiraum 0,2000 mm; tatsächlich 0,1429 mm)",
+            "items": [
+                {
+                    "description": "Pad A1 [<no net>] von J4 auf F.Cu",
+                    "pos": {
+                        "x": 11.885,
+                        "y": 96.75
+                    },
+                    "uuid": "bdb20d28-c105-43c7-a567-2bd4f86062c2"
+                },
+                {
+                    "description": "NPTH-Pad von J4",
+                    "pos": {
+                        "x": 12.605,
+                        "y": 97.42
+                    },
+                    "uuid": "ebf2bb61-650f-4697-a558-09c4e33ebf79"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Loch-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zu Löchern Freiraum 0,2000 mm; tatsächlich 0,1687 mm)",
+            "items": [
+                {
+                    "description": "Pad A21 [<no net>] von J3 auf F.Cu",
+                    "pos": {
+                        "x": 11.885,
+                        "y": 50.75
+                    },
+                    "uuid": "b50d91b9-30c8-4f7c-a803-65e63e24d971"
+                },
+                {
+                    "description": "NPTH-Pad von J3",
+                    "pos": {
+                        "x": 12.605,
+                        "y": 50.05
+                    },
+                    "uuid": "413087d8-10a9-4a36-b0ea-aafc6bcb7c0e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Loch-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zu Löchern Freiraum 0,2000 mm; tatsächlich 0,1827 mm)",
+            "items": [
+                {
+                    "description": "Durchsteckpad S1 [GND] von J_USB4",
+                    "pos": {
+                        "x": 8.31,
+                        "y": 28.13
+                    },
+                    "uuid": "b7725619-e392-4a27-8a40-4c8a63c0833d"
+                },
+                {
+                    "description": "NPTH-Pad von J_USB4",
+                    "pos": {
+                        "x": 9.56,
+                        "y": 27.6
+                    },
+                    "uuid": "e8e64783-5c33-40af-b887-a0e71da48c99"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Loch-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zu Löchern Freiraum 0,2000 mm; tatsächlich 0,1827 mm)",
+            "items": [
+                {
+                    "description": "Durchsteckpad S1 [GND] von J_USB4",
+                    "pos": {
+                        "x": 8.31,
+                        "y": 28.13
+                    },
+                    "uuid": "b7725619-e392-4a27-8a40-4c8a63c0833d"
+                },
+                {
+                    "description": "NPTH-Pad von J_USB4",
+                    "pos": {
+                        "x": 9.56,
+                        "y": 27.6
+                    },
+                    "uuid": "e8e64783-5c33-40af-b887-a0e71da48c99"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Loch-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zu Löchern Freiraum 0,2000 mm; tatsächlich 0,1827 mm)",
+            "items": [
+                {
+                    "description": "Durchsteckpad S1 [GND] von J_USB4",
+                    "pos": {
+                        "x": 8.31,
+                        "y": 28.13
+                    },
+                    "uuid": "b7725619-e392-4a27-8a40-4c8a63c0833d"
+                },
+                {
+                    "description": "NPTH-Pad von J_USB4",
+                    "pos": {
+                        "x": 9.56,
+                        "y": 27.6
+                    },
+                    "uuid": "e8e64783-5c33-40af-b887-a0e71da48c99"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Loch-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zu Löchern Freiraum 0,2000 mm; tatsächlich 0,1827 mm)",
+            "items": [
+                {
+                    "description": "Durchsteckpad S1 [GND] von J_USB4",
+                    "pos": {
+                        "x": 8.31,
+                        "y": 28.13
+                    },
+                    "uuid": "b7725619-e392-4a27-8a40-4c8a63c0833d"
+                },
+                {
+                    "description": "NPTH-Pad von J_USB4",
+                    "pos": {
+                        "x": 9.56,
+                        "y": 27.6
+                    },
+                    "uuid": "e8e64783-5c33-40af-b887-a0e71da48c99"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Loch-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zu Löchern Freiraum 0,2000 mm; tatsächlich 0,1687 mm)",
+            "items": [
+                {
+                    "description": "Pad A21 [<no net>] von J4 auf F.Cu",
+                    "pos": {
+                        "x": 11.885,
+                        "y": 86.75
+                    },
+                    "uuid": "3151c3cf-f9a0-4820-a9f0-d13de8f53db9"
+                },
+                {
+                    "description": "NPTH-Pad von J4",
+                    "pos": {
+                        "x": 12.605,
+                        "y": 86.05
+                    },
+                    "uuid": "f6f09d14-fae8-4e91-8f20-17b34486afa2"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Verbindung der Wärmefalle zur Zone unvollständig (Lage F.Cu; Zone min. Steganzahl 2; tatsächlich 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] auf F.Cu, Priorität 0",
+                    "pos": {
+                        "x": 0.6,
+                        "y": 0.6
+                    },
+                    "uuid": "4f9c9363-882e-4bcc-8399-8c87c95bdd69"
+                },
+                {
+                    "description": "Pad B12 [GND] von J_USB4 auf F.Cu",
+                    "pos": {
+                        "x": 8.52,
+                        "y": 21.0
+                    },
+                    "uuid": "81241547-e732-4f1f-b77d-18343e0f4488"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        }
+    ]
+}

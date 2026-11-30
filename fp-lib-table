@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Slab")(type "KiCad")(uri "${KIPRJMOD}/lib/Slab.pretty")(options "")(descr "Slab-Projekt: eigene Footprints (AM5, DDR5-SO-DIMM, OCuLink, Platzhalter)"))
+)

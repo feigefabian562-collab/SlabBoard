@@ -1,0 +1,15 @@
+refs,value,footprint,qty,mpn,unit_price_eur,source,note
+F1,5A SF-1206F500-2,Fuse_1206_3216Metric,1,SF-1206F500-2,0.30,https://www.mouser.de,"FC-V17: Korrigiert von 0,5A (SF-1206F050-2) auf 5A/32VDC Bourns SF-1206F500-2 (~0,30 EUR)"
+J2,JST XH B4B Balance,JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,1,B4B-XH-A(LF)(SN),0.15,https://www.lcsc.com,"FC-V17: LCSC C158014 / Mouser ~0,15 EUR @1"
+J1,Pico-Lock 205338-0006,Molex_Pico-Lock_205338-0006_1x06-1MP_P2.00mm_Horizontal,1,205338-0006,0.55,https://www.mouser.com,"FC-V16: DigiKey/Mouser ~0,40-0,80 USD (~0,40-0,75 EUR) @1"
+H1 H2 H3 H4,MountingHole_3.2mm_M3,MountingHole_3.2mm_M3,4,gebohrt,0.00,mechanisch,FC-V16: Bohrung auf PCB (0 EUR)
+J3,PCM 3S (B- B1 B2 B+ P- P+),PinHeader_1x06_P2.54mm_Vertical,1,1x06 PinHeader 2.54mm,0.10,https://www.lcsc.com,"FC-V17: Standard-Stiftleiste 1x06 2,54 mm (~0,10 EUR)"
+TP2,BAT_N,TestPoint_Pad_D1.5mm,1,PCB-Pad,0.00,mechanisch,FC-V16: Testpunkt auf PCB (0 EUR)
+TP1,BAT_P (nach Sicherung),TestPoint_Pad_D1.5mm,1,PCB-Pad,0.00,mechanisch,FC-V16: Testpunkt auf PCB (0 EUR)
+TP3,BAT_ID (optional),TestPoint_THTPad_D1.5mm_Drill0.7mm,1,PCB-Pad,0.00,mechanisch,FC-V16: Testpunkt auf PCB (0 EUR)
+TH2,NTC -> BAT_N,TestPoint_THTPad_D1.5mm_Drill0.7mm,1,PCB-Pad,0.00,mechanisch,FC-V16: Loetpad auf PCB (0 EUR)
+TH1,NTC 10k B3435,TestPoint_THTPad_D1.5mm_Drill0.7mm,1,MF52A103J3435,0.15,https://www.lcsc.com,"FC-V17: NTC 10k B3435 Perle mit Draht (~0,15 EUR)"
+TB2,B1 (Z1+/Z2-),TestPoint_THTPad_D2.0mm_Drill1.0mm,1,PCB-Pad,0.00,mechanisch,FC-V16: Loetpad auf PCB (0 EUR)
+TB3,B2 (Z2+/Z3-),TestPoint_THTPad_D2.0mm_Drill1.0mm,1,PCB-Pad,0.00,mechanisch,FC-V16: Loetpad auf PCB (0 EUR)
+TB4,Zelle B+,TestPoint_THTPad_D2.0mm_Drill1.0mm,1,PCB-Pad,0.00,mechanisch,FC-V16: Loetpad auf PCB (0 EUR)
+TB1,Zelle B-,TestPoint_THTPad_D2.0mm_Drill1.0mm,1,PCB-Pad,0.00,mechanisch,FC-V16: Loetpad auf PCB (0 EUR)

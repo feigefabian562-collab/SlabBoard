@@ -1,0 +1,514 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-08T19:52:10",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "SlabPWR.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [VSYS] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 103.64,
+                        "y": 124.5
+                    },
+                    "uuid": "489edc9e-da4e-4cfc-aff9-06adfa9b786b"
+                },
+                {
+                    "description": "Pad 1 [VSYS] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 103.64,
+                        "y": 126.5
+                    },
+                    "uuid": "cb5110df-8f77-48fa-af7d-057783334a28"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [VSYS] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 103.64,
+                        "y": 126.5
+                    },
+                    "uuid": "cb5110df-8f77-48fa-af7d-057783334a28"
+                },
+                {
+                    "description": "Pad 1 [VSYS] von C1 auf F.Cu",
+                    "pos": {
+                        "x": 114.75,
+                        "y": 128.0
+                    },
+                    "uuid": "ef3aa580-a440-41fc-a674-3046aad98155"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [VSYS] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 114.35,
+                        "y": 104.6
+                    },
+                    "uuid": "94a6cdc6-a0d0-4e7c-a109-2b34d19940d4"
+                },
+                {
+                    "description": "Pad 1 [VSYS] von C3 auf F.Cu",
+                    "pos": {
+                        "x": 113.05,
+                        "y": 102.5
+                    },
+                    "uuid": "6c8a5847-f263-480c-826e-8a26f7837543"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [VSYS] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 114.35,
+                        "y": 104.6
+                    },
+                    "uuid": "94a6cdc6-a0d0-4e7c-a109-2b34d19940d4"
+                },
+                {
+                    "description": "Pad 2 [VSYS] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 103.64,
+                        "y": 124.5
+                    },
+                    "uuid": "489edc9e-da4e-4cfc-aff9-06adfa9b786b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 8 [+3V3] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 103.64,
+                        "y": 112.5
+                    },
+                    "uuid": "56d9e577-4ca9-4fa5-9da3-c5b1175aac02"
+                },
+                {
+                    "description": "Pad 7 [+3V3] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 103.64,
+                        "y": 114.5
+                    },
+                    "uuid": "695f02a3-3cb4-4c7b-955c-68a3607f3672"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [+3V3] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 103.64,
+                        "y": 114.5
+                    },
+                    "uuid": "695f02a3-3cb4-4c7b-955c-68a3607f3672"
+                },
+                {
+                    "description": "Pad 1 [+3V3] von C6 auf F.Cu",
+                    "pos": {
+                        "x": 145.05,
+                        "y": 131.0
+                    },
+                    "uuid": "06c13aa9-0ebd-4d83-aebf-b378ce691d88"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [+3V3] von C6 auf F.Cu",
+                    "pos": {
+                        "x": 145.05,
+                        "y": 131.0
+                    },
+                    "uuid": "06c13aa9-0ebd-4d83-aebf-b378ce691d88"
+                },
+                {
+                    "description": "Pad 2 [+3V3] von U2 auf F.Cu",
+                    "pos": {
+                        "x": 148.85,
+                        "y": 126.0
+                    },
+                    "uuid": "73d39c40-9dd0-4681-be4a-541414fad42b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [+5V] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 103.64,
+                        "y": 116.5
+                    },
+                    "uuid": "29fd0185-c8b8-4ce9-aa03-cdb402748297"
+                },
+                {
+                    "description": "Pad 5 [+5V] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 103.64,
+                        "y": 118.5
+                    },
+                    "uuid": "50bbe48c-dbdb-44a9-9885-20aefa84ba08"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [+5V] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 114.35,
+                        "y": 109.7
+                    },
+                    "uuid": "b44fd423-b7a8-4a14-96ea-e4bb0f2c32fa"
+                },
+                {
+                    "description": "Pad 6 [+5V] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 103.64,
+                        "y": 116.5
+                    },
+                    "uuid": "29fd0185-c8b8-4ce9-aa03-cdb402748297"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [+5V] von L1 auf F.Cu",
+                    "pos": {
+                        "x": 139.3,
+                        "y": 108.0
+                    },
+                    "uuid": "4ad53205-7e83-49a1-9d7d-b0c50321e46d"
+                },
+                {
+                    "description": "Pad 4 [+5V] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 114.35,
+                        "y": 109.7
+                    },
+                    "uuid": "b44fd423-b7a8-4a14-96ea-e4bb0f2c32fa"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] von C4 auf F.Cu",
+                    "pos": {
+                        "x": 141.05,
+                        "y": 116.0
+                    },
+                    "uuid": "c03d614f-9d96-4a3b-aca9-e555759c92bc"
+                },
+                {
+                    "description": "Pad 1 [+5V] von C2 auf F.Cu",
+                    "pos": {
+                        "x": 142.75,
+                        "y": 108.0
+                    },
+                    "uuid": "73c35099-03b5-4363-a249-8e5e0ecbc935"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] von C4 auf F.Cu",
+                    "pos": {
+                        "x": 141.05,
+                        "y": 116.0
+                    },
+                    "uuid": "c03d614f-9d96-4a3b-aca9-e555759c92bc"
+                },
+                {
+                    "description": "Pad 1 [+5V] von C5 auf F.Cu",
+                    "pos": {
+                        "x": 155.05,
+                        "y": 119.0
+                    },
+                    "uuid": "8a438baf-0698-41ae-b9df-15ed6036256a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [+5V] von U2 auf F.Cu",
+                    "pos": {
+                        "x": 148.85,
+                        "y": 128.3
+                    },
+                    "uuid": "af0d6bc3-21ea-4923-a8fb-3675e012b756"
+                },
+                {
+                    "description": "Pad 1 [+5V] von C5 auf F.Cu",
+                    "pos": {
+                        "x": 155.05,
+                        "y": 119.0
+                    },
+                    "uuid": "8a438baf-0698-41ae-b9df-15ed6036256a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [SW5V] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 114.35,
+                        "y": 106.3
+                    },
+                    "uuid": "0c00beba-db9a-4173-8cb7-02fea1ef43b2"
+                },
+                {
+                    "description": "Pad 1 [SW5V] von D1 auf F.Cu",
+                    "pos": {
+                        "x": 124.0,
+                        "y": 117.0
+                    },
+                    "uuid": "1fbaa254-fc6c-44ed-a876-4aca8722730f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [SW5V] von D1 auf F.Cu",
+                    "pos": {
+                        "x": 124.0,
+                        "y": 117.0
+                    },
+                    "uuid": "1fbaa254-fc6c-44ed-a876-4aca8722730f"
+                },
+                {
+                    "description": "Pad 1 [SW5V] von L1 auf F.Cu",
+                    "pos": {
+                        "x": 132.7,
+                        "y": 108.0
+                    },
+                    "uuid": "ba2960e2-8e91-4d2a-b3db-e96b5aeeb6f0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C3",
+                    "pos": {
+                        "x": 114.0,
+                        "y": 102.5
+                    },
+                    "uuid": "042ae66b-4c49-47a8-be6b-a472729d5bd5"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 108.0
+                    },
+                    "uuid": "3c034738-fc8c-4b10-a779-522ea6fbb309"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint L1",
+                    "pos": {
+                        "x": 136.0,
+                        "y": 108.0
+                    },
+                    "uuid": "53b2e9f4-7980-4162-b953-df6ddd62546a"
+                },
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 146.0,
+                        "y": 108.0
+                    },
+                    "uuid": "c02def7d-31ee-4ed8-ba1f-eb063ba09b86"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone [GND] auf B.Cu, Priorität 0",
+                    "pos": {
+                        "x": 100.5,
+                        "y": 100.5
+                    },
+                    "uuid": "84a36e34-d75f-44da-a769-544d949f36ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Abschnitt von C3 auf F.Silkscreen",
+                    "pos": {
+                        "x": 113.738748,
+                        "y": 103.235
+                    },
+                    "uuid": "6e828630-9287-4a5e-81d9-1be5334d393e"
+                },
+                {
+                    "description": "Polygon von U1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 114.35,
+                        "y": 103.79
+                    },
+                    "uuid": "b4dd31de-bd7a-4290-807a-9689e403e7e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Abschnitt von C2 auf F.Silkscreen",
+                    "pos": {
+                        "x": 140.5,
+                        "y": 105.49
+                    },
+                    "uuid": "6809d2ca-208e-4cfb-8b5b-70a5e2584793"
+                },
+                {
+                    "description": "Pad 2 [+5V] von L1 auf F.Cu",
+                    "pos": {
+                        "x": 139.3,
+                        "y": 108.0
+                    },
+                    "uuid": "4ad53205-7e83-49a1-9d7d-b0c50321e46d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Abschnitt von C2 auf F.Silkscreen",
+                    "pos": {
+                        "x": 141.0,
+                        "y": 104.99
+                    },
+                    "uuid": "91f7ebf3-1786-440b-aa57-9945f1221930"
+                },
+                {
+                    "description": "Pad 2 [+5V] von L1 auf F.Cu",
+                    "pos": {
+                        "x": 139.3,
+                        "y": 108.0
+                    },
+                    "uuid": "4ad53205-7e83-49a1-9d7d-b0c50321e46d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

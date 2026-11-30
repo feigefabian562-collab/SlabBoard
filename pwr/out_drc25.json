@@ -1,0 +1,85 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-08T20:03:41",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "SlabPWR.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [+3V3] von U2 auf F.Cu",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 126.0
+                    },
+                    "uuid": "337f05fa-cdc6-4bc4-a246-7a0705b099db"
+                },
+                {
+                    "description": "Pad 2 [+3V3] von U2 auf F.Cu",
+                    "pos": {
+                        "x": 150.85,
+                        "y": 126.0
+                    },
+                    "uuid": "29e5d2a8-5e64-488a-aebc-41cc42e58b70"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Freiraum-Verstoß ( Freiraum 0,2000 mm; tatsächlich 0,1989 mm)",
+            "items": [
+                {
+                    "description": "Leiterbahn [VSYS] auf F.Cu, Länge 1,4500 mm",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 102.6
+                    },
+                    "uuid": "29e04688-288a-48b2-a631-a33b1dbfc602"
+                },
+                {
+                    "description": "Pad 2 [GND] von C3 auf F.Cu",
+                    "pos": {
+                        "x": 113.45,
+                        "y": 101.3
+                    },
+                    "uuid": "9a021c92-1a73-4d56-8ec6-43b01b5a1da1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

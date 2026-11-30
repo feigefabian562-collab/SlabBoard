@@ -1,0 +1,185 @@
+23:38:34 | INFO: Data are loaded, start creating Blender stuff
+23:38:34 | INFO: Blender create Mesh node Gehaeuse__body
+23:38:34 | INFO: Blender create Mesh node Gehaeuse__chamfer
+23:38:34 | INFO: Blender create Mesh node Gehaeuse__band
+23:38:34 | INFO: Blender create Mesh node Gehaeuse__druck_sf
+23:38:34 | INFO: Blender create Mesh node Gehaeuse__druck_sr
+23:38:34 | INFO: Blender create Mesh node Gehaeuse__druck_rtv
+23:38:34 | INFO: Blender create Mesh node Gehaeuse__druck_logo0
+23:38:34 | INFO: Blender create Mesh node Gehaeuse__steel
+23:38:34 | INFO: Blender create Mesh node Gehaeuse__linkTop
+23:38:34 | INFO: Blender create Mesh node Gehaeuse__gold
+23:38:34 | INFO: Blender create Mesh node Gehaeuse__black
+23:38:34 | INFO: Blender create Mesh node Gehaeuse__ledW
+23:38:34 | INFO: Blender create Mesh node Gehaeuse__button
+23:38:34 | INFO: Blender create Mesh node Gehaeuse__glow
+23:38:34 | INFO: Blender create Mesh node Gehaeuse__ledGreen
+23:38:34 | INFO: Blender create Mesh node Gehaeuse__ledAmber
+23:38:34 | INFO: Blender create Mesh node Gehaeuse__druck_mb
+23:38:34 | INFO: Blender create Mesh node Gehaeuse__flex
+23:38:34 | INFO: Blender create Mesh node Gehaeuse__chip
+23:38:34 | INFO: Blender create Mesh node Kabel_Antennen__black
+23:38:34 | INFO: Blender create Mesh node Kabel_Antennen__flex
+23:38:34 | INFO: Blender create Mesh node Akku__alu
+23:38:34 | INFO: Blender create Mesh node Akku__foam
+23:38:34 | INFO: Blender create Mesh node Akku__pouch
+23:38:34 | INFO: Blender create Mesh node Akku__copper
+23:38:34 | INFO: Blender create Mesh node Akku__dimm
+23:38:34 | INFO: Blender create Mesh node Akku__chip
+23:38:34 | INFO: Blender create Mesh node Akku__white
+23:38:34 | INFO: Blender create Mesh node Akku__aerogel
+23:38:34 | INFO: Blender create Mesh node Akku__plasticPlug
+23:38:34 | INFO: Blender create Mesh node Akku__black
+23:38:34 | INFO: Blender create Mesh node Bodenplatte__body
+23:38:34 | INFO: Blender create Mesh node Bodenplatte__chamfer
+23:38:34 | INFO: Blender create Mesh node Bodenplatte__druck_bt
+23:38:34 | INFO: Blender create Mesh node Bodenplatte__solid
+23:38:34 | INFO: Blender create Mesh node Bodenplatte__rubber
+23:38:34 | INFO: Blender create Mesh node Bodenplatte__linkFoot
+23:38:34 | INFO: Blender create Mesh node Bodenplatte__gold
+23:38:34 | INFO: Blender create Mesh node Bodenplatte__flex
+23:38:34 | INFO: Blender create Mesh node Platine__pcbEdge
+23:38:34 | INFO: Blender create Mesh node Platine__druck_pt
+23:38:34 | INFO: Blender create Mesh node Platine__druck_pb
+23:38:34 | INFO: Blender create Mesh node Platine__socket
+23:38:34 | INFO: Blender create Mesh node Platine__dark
+23:38:34 | INFO: Blender create Mesh node Platine__steel
+23:38:34 | INFO: Blender create Mesh node Platine__sub
+23:38:34 | INFO: Blender create Mesh node Platine__ihs
+23:38:34 | INFO: Blender create Mesh node Platine__gold
+23:38:34 | INFO: Blender create Mesh node Platine__choke
+23:38:34 | INFO: Blender create Mesh node Platine__chip
+23:38:34 | INFO: Blender create Mesh node Platine__alu
+23:38:34 | INFO: Blender create Mesh node Platine__pad
+23:38:34 | INFO: Blender create Mesh node Platine__cap
+23:38:34 | INFO: Blender create Mesh node Platine__black
+23:38:34 | INFO: Blender create Mesh node Platine__flex
+23:38:34 | INFO: Blender create Mesh node Platine__white
+23:38:34 | INFO: Blender create Mesh node Platine__dimm
+23:38:34 | INFO: Blender create Mesh node Platine__foam
+23:38:34 | INFO: Blender create Mesh node Platine__cell
+23:38:34 | INFO: Blender create Mesh node Platine__druck_cl
+23:38:34 | INFO: Blender create Mesh node Platine__red
+23:38:34 | INFO: Blender create Mesh node Platine__ssd
+23:38:34 | INFO: Blender create Mesh node Platine__druck_sl
+23:38:34 | INFO: Blender create Mesh node Platine__druck_dl
+23:38:34 | INFO: Blender create Mesh node Kuehlung__copper
+23:38:34 | INFO: Blender create Mesh node Kuehlung__spring
+23:38:34 | INFO: Blender create Mesh node Kuehlung__steel
+23:38:34 | INFO: Blender create Mesh node Kuehlung__dark
+23:38:34 | INFO: Blender create Mesh node Kuehlung__finCu
+23:38:34 | INFO: Blender create Mesh node Kuehlung__alu
+23:38:34 | INFO: Blender create Mesh node Luefter__fan
+23:38:34 | INFO: Blender create Mesh node Luefter__black
+23:38:34 | INFO: Blender create Mesh node Luefter__dark
+23:38:34 | INFO: Blender create Mesh node Luefter__blade
+23:38:34 | INFO: Blender create Mesh node Kabel_Luefter__black
+23:38:34 | INFO: Blender create Mesh node Dock__body
+23:38:34 | INFO: Blender create Mesh node Dock__tray
+23:38:34 | INFO: Blender create Mesh node Dock__black
+23:38:34 | INFO: Blender create Mesh node Dock__linkTop
+23:38:34 | INFO: Blender create Mesh node Dock__gold
+23:38:34 | INFO: Blender create Mesh node Dock__ledW
+23:38:34 | INFO: Blender create Mesh node Cube__body
+23:38:34 | INFO: Blender create Mesh node Cube__chamfer
+23:38:34 | INFO: Blender create Mesh node Cube__band
+23:38:34 | INFO: Blender create Mesh node Cube__druck_nf
+23:38:34 | INFO: Blender create Mesh node Cube__druck_nr
+23:38:34 | INFO: Blender create Mesh node Cube__druck_rtv
+23:38:34 | INFO: Blender create Mesh node Cube__druck_logo1
+23:38:34 | INFO: Blender create Mesh node Cube__steel
+23:38:34 | INFO: Blender create Mesh node Cube__linkTop
+23:38:34 | INFO: Blender create Mesh node Cube__gold
+23:38:34 | INFO: Blender create Mesh node Cube__black
+23:38:34 | INFO: Blender create Mesh node Cube__ledW
+23:38:34 | INFO: Blender create Mesh node Cube__button
+23:38:34 | INFO: Blender create Mesh node Cube__glow
+23:38:34 | INFO: Blender create Mesh node Cube__ledGreen
+23:38:34 | INFO: Blender create Mesh node Cube__ledAmber
+23:38:34 | INFO: Blender create Mesh node Cube_Boden__body
+23:38:34 | INFO: Blender create Mesh node Cube_Boden__chamfer
+23:38:34 | INFO: Blender create Mesh node Cube_Boden__druck_bt
+23:38:34 | INFO: Blender create Mesh node Cube_Boden__solid
+23:38:34 | INFO: Blender create Mesh node Cube_Boden__rubber
+23:38:34 | INFO: Blender create Mesh node Cube_Boden__linkFoot
+23:38:34 | INFO: Blender create Mesh node Cube_Boden__gold
+23:38:34 | INFO: Blender create Mesh node Cube_Boden__flex
+23:38:34 | INFO: glTF import finished in 0.20s
+Blender 4.4.3 (hash 802179c51ccc built 2025-04-29 15:39:58)
+Fra:120 Mem:189.07M (Peak 192.25M) | Time:00:04.82 | Rendering 1 / 16 samples
+Fra:120 Mem:189.07M (Peak 192.25M) | Time:00:05.33 | Rendering 16 / 16 samples
+Saved: '.\blender\v12\v12_0120.png'
+Time: 00:05.65 (Saving: 00:00.18)
+
+Fra:300 Mem:182.68M (Peak 182.68M) | Time:00:00.05 | Rendering 1 / 16 samples
+Fra:300 Mem:182.68M (Peak 182.68M) | Time:00:00.40 | Rendering 16 / 16 samples
+Saved: '.\blender\v12\v12_0300.png'
+Time: 00:00.50 (Saving: 00:00.06)
+
+Fra:470 Mem:203.20M (Peak 206.60M) | Time:00:02.30 | Rendering 1 / 16 samples
+Fra:470 Mem:203.20M (Peak 206.60M) | Time:00:02.94 | Rendering 16 / 16 samples
+Saved: '.\blender\v12\v12_0470.png'
+Time: 00:03.02 (Saving: 00:00.07)
+
+Fra:560 Mem:203.20M (Peak 206.60M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:560 Mem:203.20M (Peak 206.60M) | Time:00:00.51 | Rendering 16 / 16 samples
+Saved: '.\blender\v12\v12_0560.png'
+Time: 00:00.60 (Saving: 00:00.07)
+
+Fra:780 Mem:199.37M (Peak 202.63M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:780 Mem:199.37M (Peak 202.63M) | Time:00:00.53 | Rendering 16 / 16 samples
+Saved: '.\blender\v12\v12_0780.png'
+Time: 00:00.63 (Saving: 00:00.07)
+
+Fra:1000 Mem:196.53M (Peak 196.53M) | Time:00:00.04 | Rendering 1 / 16 samples
+Fra:1000 Mem:196.53M (Peak 196.53M) | Time:00:00.32 | Rendering 16 / 16 samples
+Saved: '.\blender\v12\v12_1000.png'
+Time: 00:00.41 (Saving: 00:00.06)
+
+Fra:1120 Mem:197.44M (Peak 197.91M) | Time:00:00.04 | Rendering 1 / 16 samples
+Fra:1120 Mem:197.44M (Peak 197.91M) | Time:00:00.42 | Rendering 16 / 16 samples
+Saved: '.\blender\v12\v12_1120.png'
+Time: 00:00.53 (Saving: 00:00.07)
+
+Fra:1360 Mem:199.59M (Peak 199.85M) | Time:00:00.04 | Rendering 1 / 16 samples
+Fra:1360 Mem:199.59M (Peak 199.85M) | Time:00:00.40 | Rendering 16 / 16 samples
+Saved: '.\blender\v12\v12_1360.png'
+Time: 00:00.50 (Saving: 00:00.07)
+
+Fra:1590 Mem:201.14M (Peak 201.14M) | Time:00:00.05 | Rendering 1 / 16 samples
+Fra:1590 Mem:201.14M (Peak 201.14M) | Time:00:00.44 | Rendering 16 / 16 samples
+Saved: '.\blender\v12\v12_1590.png'
+Time: 00:00.54 (Saving: 00:00.06)
+
+Fra:1700 Mem:214.84M (Peak 224.28M) | Time:00:00.52 | Rendering 1 / 16 samples
+Fra:1700 Mem:214.84M (Peak 224.28M) | Time:00:00.92 | Rendering 16 / 16 samples
+Saved: '.\blender\v12\v12_1700.png'
+Time: 00:01.03 (Saving: 00:00.07)
+
+Fra:1760 Mem:214.84M (Peak 216.79M) | Time:00:00.05 | Rendering 1 / 16 samples
+Fra:1760 Mem:214.84M (Peak 216.79M) | Time:00:00.43 | Rendering 16 / 16 samples
+Saved: '.\blender\v12\v12_1760.png'
+Time: 00:00.53 (Saving: 00:00.06)
+
+Fra:1900 Mem:214.84M (Peak 216.79M) | Time:00:00.04 | Rendering 1 / 16 samples
+Fra:1900 Mem:214.84M (Peak 216.79M) | Time:00:00.36 | Rendering 16 / 16 samples
+Saved: '.\blender\v12\v12_1900.png'
+Time: 00:00.46 (Saving: 00:00.06)
+
+Fra:2000 Mem:238.21M (Peak 246.52M) | Time:00:00.14 | Rendering 1 / 16 samples
+Fra:2000 Mem:238.21M (Peak 246.52M) | Time:00:00.59 | Rendering 16 / 16 samples
+Saved: '.\blender\v12\v12_2000.png'
+Time: 00:00.69 (Saving: 00:00.06)
+
+Fra:2200 Mem:238.21M (Peak 246.54M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:2200 Mem:238.21M (Peak 246.54M) | Time:00:00.42 | Rendering 16 / 16 samples
+Saved: '.\blender\v12\v12_2200.png'
+Time: 00:00.53 (Saving: 00:00.07)
+
+Fra:2500 Mem:232.26M (Peak 236.94M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:2500 Mem:232.26M (Peak 236.94M) | Time:00:00.48 | Rendering 16 / 16 samples
+Saved: '.\blender\v12\v12_2500.png'
+Time: 00:00.58 (Saving: 00:00.06)
+
+
+Blender quit

@@ -1,0 +1,14 @@
+{
+  "datum": "2026-11-28",
+  "name": "SlabPWR",
+  "erc_errors": 0,
+  "erc_warnings": 52,
+  "drc_viol": 26,
+  "drc_unc": 0,
+  "drc_parity": 121,
+  "drclite_viol": 2,
+  "drclite_open": {},
+  "drclite_zones": {
+    "GND": 35
+  }
+}

@@ -1,0 +1,21 @@
+refs,value,footprint,qty,mpn,unit_price_eur,source,note
+J1A J1B J2A J2B,74221-101LF (SXM2 400-Pin MEG-Array),Slab_Amphenol_74221_101LF_400P,4,74221-101LF,25.00,https://www.digikey.com,"FC-V17: Amphenol MEG-Array 400-Pin (~19,75-39,96 USD ≈ 18,50-37,00 EUR/Stk., Mittel 25,00 EUR; Bestand/Lead-Time pruefen)"
+J1O J2O,G14A421211112HR,Slab_OCuLink_4i_Amphenol_G14A421211112HR,2,G14A421211112HR,3.60,https://www.digikey.com,"FC-V17: DigiKey 609-5208-1-ND (~3,44-4,10 EUR @1, >1.400 lagernd)"
+J_XT90,XT90_12V_IN,AMASS_XT90PW-M_1x02_P10.90mm_Horizontal,1,XT90PW-M,1.20,https://www.lcsc.com,"FC-V17: Amass XT90PW-M 90A Horizontal (~1,10-1,50 EUR LCSC/Reichelt)"
+J_EPS0 J_EPS1,EPS-8-PIN,Molex_Mini-Fit_Jr_5566-08A2_2x04_P4.20mm_Vertical,2,39-28-1083,0.45,https://www.mouser.de,"FC-V17: Molex 39-28-1083 (5566-08A2) (~0,45 EUR)"
+CB1 CB2 CB3 CB4 CB5 CB6,470uF/25V,CP_Radial_D10.0mm_P5.00mm,6,EEU-FR1E471,0.45,https://www.mouser.de,"FC-V17: Panasonic Low-ESR Elko 470uF 25V (~0,45 EUR/Stk.)"
+U1,TPS563201DDCR,SOT-23-6,1,TPS563201DDCR,0.52,https://www.digikey.de,"FC-V17: TI 12V->3,3V 3A Sync-Buck (LCSC C116592 ~0,06 USD / DigiKey ~0,56 USD)"
+L1,4.7uH/4.5A,L_6.3x6.3_H3,1,SWPA6045S4R7MT,0.18,https://www.lcsc.com,FC-V17: Sunlord SWPA6045S4R7MT LCSC C46041
+C11 C12 C13 C14 C21 C22 C23 C24,10uF/25V,C_0805_2012Metric,8,CL21A106KAYNNNE,0.03,https://www.lcsc.com,FC-V17: LCSC C15850 Basic
+C_IN,22uF/25V,C_0805_2012Metric,1,CL21A226MAYNNNE,0.05,https://www.lcsc.com,FC-V17: LCSC C159801
+C_O1 C_O2,22uF/10V,C_0805_2012Metric,2,CL21A226MAQNNNE,0.03,https://www.lcsc.com,FC-V17: LCSC C45783
+C15 C16 C25 C26 C_BST,100nF,C_0402_1005Metric,5,CL05B104KO5NNNC,0.01,https://www.lcsc.com,FC-V17: LCSC C1525 Basic
+J_FAN0 J_FAN1,FAN_PWM_4P,PinHeader_1x04_P2.54mm_Vertical,2,22-23-2041,0.25,https://www.mouser.de,FC-V17: 4-Pin PWM Fan Header
+D_12V D_3V3,LED_GRUEN,D_0805_2012Metric,2,19-217/GHC-YR1S2/3T,0.03,https://www.lcsc.com,FC-V17: LCSC C72043 Basic
+R11 R14 R1P R1C R21 R24 R2P R2C R_FB2 RT0 RT1 RP0 RP1,10k,R_0402_1005Metric,13,0402WGF1002TCE,0.01,https://www.lcsc.com,FC-V17: LCSC C25744 Basic
+R12 R13 R22 R23,2.2k,R_0402_1005Metric,4,0402WGF2201TCE,0.01,https://www.lcsc.com,FC-V17: LCSC C25879 Basic
+R1R R2R,0R,R_0402_1005Metric,2,0402WGF0000TCE,0.01,https://www.lcsc.com,FC-V17: LCSC C17168 Basic
+R_EN,100k,R_0402_1005Metric,1,0402WGF1003TCE,0.01,https://www.lcsc.com,FC-V17: LCSC C25741 Basic
+R_FB1,33.2k,R_0402_1005Metric,1,0402WGF3322TCE,0.01,https://www.lcsc.com,FC-V17: LCSC C25777 Basic
+R_LED12,4.7k,R_0402_1005Metric,1,0402WGF4701TCE,0.01,https://www.lcsc.com,FC-V17: LCSC C25900 Basic
+R_LED33,1k,R_0402_1005Metric,1,0402WGF1001TCE,0.01,https://www.lcsc.com,FC-V17: LCSC C11702 Basic

@@ -1,0 +1,161 @@
+# K2 – Footprint-Prüfung (KiCad-Standardbibliothek 10.0.8)
+
+> **Prüfvermerk tool, 07.11.2026:** `M.2_*-xx-M/E` und `SODIMM-200_*_Card_edge` sind Karten-Goldkontakte, keine Mainboard-Sockel. `SODIMM-260_DDR4` ist DDR4. DDR5-SO-DIMM hat 0,5 mm Raster (nicht 1,0 mm). Brauchbar sind nur `TE_M.2_M/E_2x38-1MP_P0.5mm`. Die „Footprint-Umfänge“ sind keine echten Maße. Details und Kandidaten: research/review.md und research/parts.md.
+
+## SO-DIMM (DDR5)
+- `SODIMM-200_1.8V_Card_edge` (Library `Connector_PCBEdge`)
+  - Pad-Count: 213, max Pad-Größe (Textscan, unverifiziert): 1.270 × 2.350 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 63.300 × 0.000 mm
+- `SODIMM-200_2.5V_Card_edge` (Library `Connector_PCBEdge`)
+  - Pad-Count: 213, max Pad-Größe (Textscan, unverifiziert): 1.270 × 2.350 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 63.300 × 0.000 mm
+- `SODIMM-260_DDR4_H4.0-5.2_OrientationStd_Socket` (Library `Connector_PCBEdge`)
+  - Pad-Count: 270, max Pad-Größe (Textscan, unverifiziert): 3.500 × 4.600 mm
+  - Footprint-Umfang: **unbekannt**
+
+## M.2 M-Key
+- `M.2_22110-xx-M` (Library `Connector_PCBEdge`)
+  - Pad-Count: 76, max Pad-Größe (Textscan, unverifiziert): 1.000 × 2.000 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 18.500 × 0.250 mm
+- `M.2_2230-xx-M` (Library `Connector_PCBEdge`)
+  - Pad-Count: 76, max Pad-Größe (Textscan, unverifiziert): 1.000 × 2.000 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 18.500 × 0.250 mm
+- `M.2_2242-xx-M` (Library `Connector_PCBEdge`)
+  - Pad-Count: 76, max Pad-Größe (Textscan, unverifiziert): 1.000 × 2.000 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 18.500 × 0.250 mm
+- `M.2_2260-xx-M` (Library `Connector_PCBEdge`)
+  - Pad-Count: 76, max Pad-Größe (Textscan, unverifiziert): 1.000 × 2.000 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 18.500 × 0.250 mm
+- `M.2_2280-xx-M` (Library `Connector_PCBEdge`)
+  - Pad-Count: 76, max Pad-Größe (Textscan, unverifiziert): 1.000 × 2.000 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 18.500 × 0.250 mm
+- `TE_M.2_M_2x38-1MP_P0.5mm` (Library `Connector_PCBEdge`)
+  - Pad-Count: 75, max Pad-Größe (Textscan, unverifiziert): 1.800 × 2.750 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 20.700 × 7.550 mm
+
+## M.2 E-Key
+- `M.2_2230-xx-E` (Library `Connector_PCBEdge`)
+  - Pad-Count: 76, max Pad-Größe (Textscan, unverifiziert): 1.000 × 2.000 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 18.500 × 0.250 mm
+- `M.2_3030-xx-E` (Library `Connector_PCBEdge`)
+  - Pad-Count: 76, max Pad-Größe (Textscan, unverifiziert): 1.000 × 2.000 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 18.500 × 0.250 mm
+- `TE_M.2_E_2x38-1MP_P0.5mm` (Library `Connector_PCBEdge`)
+  - Pad-Count: 75, max Pad-Größe (Textscan, unverifiziert): 1.800 × 2.750 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 20.700 × 7.550 mm
+
+## USB-C
+- `USB_C_Plug_JAE_DX07P024AJ1` (Library `Connector_USB`)
+  - Pad-Count: 36, max Pad-Größe (Textscan, unverifiziert): 1.270 × 2.050 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 7.030 × 2.320 mm
+- `USB_C_Plug_Molex_105444` (Library `Connector_USB`)
+  - Pad-Count: 30, max Pad-Größe (Textscan, unverifiziert): 1.270 × 1.270 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 6.840 × 0.840 mm
+- `USB_C_Plug_ShenzhenJingTuoJin_918-118A2021Y40002_Vertical` (Library `Connector_USB`)
+  - Pad-Count: 23, max Pad-Größe (Textscan, unverifiziert): 1.270 × 1.600 mm
+  - Footprint-Umfang: **unbekannt**
+- `USB_C_Receptacle_Amphenol_12401548E4-2A` (Library `Connector_USB`)
+  - Pad-Count: 35, max Pad-Größe (Textscan, unverifiziert): 1.270 × 1.400 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 8.980 × 7.860 mm
+- `USB_C_Receptacle_Amphenol_12401548E4-2A_CircularHoles` (Library `Connector_USB`)
+  - Pad-Count: 35, max Pad-Größe (Textscan, unverifiziert): 1.400 × 1.400 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 8.980 × 7.860 mm
+- `USB_C_Receptacle_Amphenol_12401610E4-2A` (Library `Connector_USB`)
+  - Pad-Count: 35, max Pad-Größe (Textscan, unverifiziert): 1.270 × 1.400 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 8.980 × 7.860 mm
+- `USB_C_Receptacle_Amphenol_12401610E4-2A_CircularHoles` (Library `Connector_USB`)
+  - Pad-Count: 35, max Pad-Größe (Textscan, unverifiziert): 1.400 × 1.400 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 8.980 × 7.860 mm
+- `USB_C_Receptacle_Amphenol_12401948E412A` (Library `Connector_USB`)
+  - Pad-Count: 28, max Pad-Größe (Textscan, unverifiziert): 1.270 × 1.800 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 11.840 × 5.100 mm
+- `USB_C_Receptacle_Amphenol_124019772112A` (Library `Connector_USB`)
+  - Pad-Count: 29, max Pad-Größe (Textscan, unverifiziert): 1.000 × 2.150 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 8.900 × 3.375 mm
+- `USB_C_Receptacle_CNCTech_C-ARA1-AK51X` (Library `Connector_USB`)
+  - Pad-Count: 38, max Pad-Größe (Textscan, unverifiziert): 1.330 × 2.280 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 9.150 × 6.095 mm
+- `USB_C_Receptacle_G-Switch_GT-USB-7010ASV` (Library `Connector_USB`)
+  - Pad-Count: 27, max Pad-Größe (Textscan, unverifiziert): 1.270 × 2.100 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 8.640 × 4.800 mm
+- `USB_C_Receptacle_G-Switch_GT-USB-7025` (Library `Connector_USB`)
+  - Pad-Count: 28, max Pad-Größe (Textscan, unverifiziert): 1.270 × 2.050 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 9.190 × 3.740 mm
+- `USB_C_Receptacle_G-Switch_GT-USB-7051x` (Library `Connector_USB`)
+  - Pad-Count: 27, max Pad-Größe (Textscan, unverifiziert): 1.270 × 1.270 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 7.500 × 4.300 mm
+- `USB_C_Receptacle_GCT_USB4085` (Library `Connector_USB`)
+  - Pad-Count: 26, max Pad-Größe (Textscan, unverifiziert): 1.270 × 2.400 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 8.650 × 4.360 mm
+- `USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal` (Library `Connector_USB`)
+  - Pad-Count: 28, max Pad-Größe (Textscan, unverifiziert): 1.270 × 2.100 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 8.640 × 4.755 mm
+- `USB_C_Receptacle_GCT_USB4110` (Library `Connector_USB`)
+  - Pad-Count: 28, max Pad-Größe (Textscan, unverifiziert): 2.180 × 2.000 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 10.220 × 4.505 mm
+- `USB_C_Receptacle_GCT_USB4115-03-C` (Library `Connector_USB`)
+  - Pad-Count: 35, max Pad-Größe (Textscan, unverifiziert): 1.270 × 1.270 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 7.500 × 4.300 mm
+- `USB_C_Receptacle_GCT_USB4125-xx-x-0190_6P_TopMnt_Horizontal` (Library `Connector_USB`)
+  - Pad-Count: 16, max Pad-Größe (Textscan, unverifiziert): 1.270 × 1.700 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 8.640 × 3.880 mm
+- `USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal` (Library `Connector_USB`)
+  - Pad-Count: 16, max Pad-Größe (Textscan, unverifiziert): 1.270 × 1.700 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 8.640 × 3.880 mm
+- `USB_C_Receptacle_GCT_USB4135-GF-A_6P_TopMnt_Horizontal` (Library `Connector_USB`)
+  - Pad-Count: 16, max Pad-Größe (Textscan, unverifiziert): 1.800 × 1.500 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 10.250 × 3.635 mm
+- `USB_C_Receptacle_HCTL_HC-TYPE-C-16P-01A` (Library `Connector_USB`)
+  - Pad-Count: 27, max Pad-Größe (Textscan, unverifiziert): 1.270 × 2.100 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 8.640 × 4.820 mm
+- `USB_C_Receptacle_HRO_TYPE-C-31-M-12` (Library `Connector_USB`)
+  - Pad-Count: 27, max Pad-Größe (Textscan, unverifiziert): 1.270 × 2.100 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 8.640 × 5.095 mm
+- `USB_C_Receptacle_HRO_TYPE-C-31-M-17` (Library `Connector_USB`)
+  - Pad-Count: 15, max Pad-Größe (Textscan, unverifiziert): 1.270 × 1.700 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 8.640 × 3.980 mm
+- `USB_C_Receptacle_JAE_DX07S016JA1R1500` (Library `Connector_USB`)
+  - Pad-Count: 30, max Pad-Größe (Textscan, unverifiziert): 1.300 × 2.600 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 8.640 × 4.200 mm
+- `USB_C_Receptacle_JAE_DX07S024WJ1R350` (Library `Connector_USB`)
+  - Pad-Count: 37, max Pad-Größe (Textscan, unverifiziert): 1.270 × 1.700 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 7.000 × 4.600 mm
+- `USB_C_Receptacle_JAE_DX07S024WJ3R400` (Library `Connector_USB`)
+  - Pad-Count: 35, max Pad-Größe (Textscan, unverifiziert): 1.270 × 1.700 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 11.000 × 3.500 mm
+- `USB_C_Receptacle_Molex_105450-0101` (Library `Connector_USB`)
+  - Pad-Count: 34, max Pad-Größe (Textscan, unverifiziert): 1.270 × 2.600 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 8.640 × 5.770 mm
+- `USB_C_Receptacle_Palconn_UTC16-G` (Library `Connector_USB`)
+  - Pad-Count: 28, max Pad-Größe (Textscan, unverifiziert): 2.000 × 1.270 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 6.400 × 0.000 mm
+- `USB_C_Receptacle_XKB_U262-16XN-4BVC11` (Library `Connector_USB`)
+  - Pad-Count: 27, max Pad-Größe (Textscan, unverifiziert): 1.270 × 2.100 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 8.640 × 4.745 mm
+
+## HDMI
+- `HDMI_A_Amphenol_10029449-x01xLF_Horizontal` (Library `Connector_Video`)
+  - Pad-Count: 29, max Pad-Größe (Textscan, unverifiziert): 1.800 × 1.900 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 15.700 × 5.900 mm
+- `HDMI_A_Contact_Technology_19APL2_Horizontal` (Library `Connector_Video`)
+  - Pad-Count: 29, max Pad-Größe (Textscan, unverifiziert): 1.270 × 2.800 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 13.550 × 0.100 mm
+- `HDMI_A_Kycon_KDMIX-SL1-NS-WS-B15_VerticalRightAngle` (Library `Connector_Video`)
+  - Pad-Count: 31, max Pad-Größe (Textscan, unverifiziert): 1.700 × 3.200 mm
+  - Footprint-Umfang: **unbekannt**
+- `HDMI_A_Molex_208658-1001_Horizontal` (Library `Connector_Video`)
+  - Pad-Count: 29, max Pad-Größe (Textscan, unverifiziert): 3.300 × 1.500 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 6.720 × 14.500 mm
+- `HDMI_Micro-D_Molex_46765-0xxx` (Library `Connector_Video`)
+  - Pad-Count: 29, max Pad-Größe (Textscan, unverifiziert): 1.800 × 2.000 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 5.700 × 4.775 mm
+- `HDMI_Micro-D_Molex_46765-1xxx` (Library `Connector_Video`)
+  - Pad-Count: 29, max Pad-Größe (Textscan, unverifiziert): 1.500 × 2.550 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 6.200 × 4.775 mm
+- `HDMI_Micro-D_Molex_46765-2xxx` (Library `Connector_Video`)
+  - Pad-Count: 29, max Pad-Größe (Textscan, unverifiziert): 2.400 × 2.550 mm
+  - Footprint-Umfang (Textscan, unverifiziert): 6.900 × 4.775 mm
+
+## OCuLink
+- **Kein Footprint in der Standardbibliothek gefunden.**
+- Gesamte Bauteil-Maße (Länge/Breite, Pitch, Pad-Größe): **unbekannt** (nicht in KiCad-Standardbibliothek)

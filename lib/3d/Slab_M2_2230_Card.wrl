@@ -1,0 +1,34 @@
+#VRML V2.0 utf8
+# Slab WLAN-Karte M.2 2230 – masshaltig (1 Einheit = 2,54 mm)
+Shape { appearance Appearance { material Material { diffuseColor 0.060 0.220 0.100 specularColor 0.15 0.15 0.15 shininess 0.30 } }
+ geometry IndexedFaceSet { solid FALSE coord Coordinate { point [ -5.9055 -4.3307 0.0000, 5.9055 -4.3307 0.0000, 5.9055 4.3307 0.0000, -5.9055 4.3307 0.0000, -5.9055 -4.3307 0.3150, 5.9055 -4.3307 0.3150, 5.9055 4.3307 0.3150, -5.9055 4.3307 0.3150 ] }
+  coordIndex [ 0,1,3,2,-1, 4,6,7,5,-1, 0,4,5,1,-1, 2,3,7,6,-1, 0,2,6,4,-1, 1,5,7,3,-1, ] } }
+
+Shape { appearance Appearance { material Material { diffuseColor 0.850 0.650 0.200 specularColor 0.60 0.60 0.60 shininess 0.60 } }
+ geometry IndexedFaceSet { solid FALSE coord Coordinate { point [ -5.9055 -3.1496 0.3150, -5.5906 -3.1496 0.3150, -5.5906 3.1496 0.3150, -5.9055 3.1496 0.3150, -5.9055 -3.1496 0.3346, -5.5906 -3.1496 0.3346, -5.5906 3.1496 0.3346, -5.9055 3.1496 0.3346 ] }
+  coordIndex [ 0,1,3,2,-1, 4,6,7,5,-1, 0,4,5,1,-1, 2,3,7,6,-1, 0,2,6,4,-1, 1,5,7,3,-1, ] } }
+
+Shape { appearance Appearance { material Material { diffuseColor 0.720 0.730 0.750 specularColor 0.40 0.40 0.40 shininess 0.50 } }
+ geometry IndexedFaceSet { solid FALSE coord Coordinate { point [ -3.1496 -2.7559 0.3150, 3.9370 -2.7559 0.3150, 3.9370 2.7559 0.3150, -3.1496 2.7559 0.3150, -3.1496 -2.7559 0.6693, 3.9370 -2.7559 0.6693, 3.9370 2.7559 0.6693, -3.1496 2.7559 0.6693 ] }
+  coordIndex [ 0,1,3,2,-1, 4,6,7,5,-1, 0,4,5,1,-1, 2,3,7,6,-1, 0,2,6,4,-1, 1,5,7,3,-1, ] } }
+
+Shape { appearance Appearance { material Material { diffuseColor 0.720 0.730 0.750 specularColor 0.50 0.50 0.50 shininess 0.50 } }
+ geometry IndexedFaceSet { solid FALSE coord Coordinate { point [ 4.1339 -1.7717 0.3150, 4.7244 -1.7717 0.3150, 4.7244 -1.1811 0.3150, 4.1339 -1.1811 0.3150, 4.1339 -1.7717 0.6299, 4.7244 -1.7717 0.6299, 4.7244 -1.1811 0.6299, 4.1339 -1.1811 0.6299 ] }
+  coordIndex [ 0,1,3,2,-1, 4,6,7,5,-1, 0,4,5,1,-1, 2,3,7,6,-1, 0,2,6,4,-1, 1,5,7,3,-1, ] } }
+
+Shape { appearance Appearance { material Material { diffuseColor 0.720 0.730 0.750 specularColor 0.50 0.50 0.50 shininess 0.50 } }
+ geometry IndexedFaceSet { solid FALSE coord Coordinate { point [ 4.1339 1.1811 0.3150, 4.7244 1.1811 0.3150, 4.7244 1.7717 0.3150, 4.1339 1.7717 0.3150, 4.1339 1.1811 0.6299, 4.7244 1.1811 0.6299, 4.7244 1.7717 0.6299, 4.1339 1.7717 0.6299 ] }
+  coordIndex [ 0,1,3,2,-1, 4,6,7,5,-1, 0,4,5,1,-1, 2,3,7,6,-1, 0,2,6,4,-1, 1,5,7,3,-1, ] } }
+
+Shape { appearance Appearance { material Material { diffuseColor 0.100 0.100 0.110 specularColor 0.15 0.15 0.15 shininess 0.30 } }
+ geometry IndexedFaceSet { solid FALSE coord Coordinate { point [ 4.7244 -1.6535 0.5512, 5.7087 -1.6535 0.5512, 5.7087 -1.2992 0.5512, 4.7244 -1.2992 0.5512, 4.7244 -1.6535 0.6102, 5.7087 -1.6535 0.6102, 5.7087 -1.2992 0.6102, 4.7244 -1.2992 0.6102 ] }
+  coordIndex [ 0,1,3,2,-1, 4,6,7,5,-1, 0,4,5,1,-1, 2,3,7,6,-1, 0,2,6,4,-1, 1,5,7,3,-1, ] } }
+
+Shape { appearance Appearance { material Material { diffuseColor 0.100 0.100 0.110 specularColor 0.15 0.15 0.15 shininess 0.30 } }
+ geometry IndexedFaceSet { solid FALSE coord Coordinate { point [ 4.7244 1.2992 0.5512, 5.7087 1.2992 0.5512, 5.7087 1.6535 0.5512, 4.7244 1.6535 0.5512, 4.7244 1.2992 0.6102, 5.7087 1.2992 0.6102, 5.7087 1.6535 0.6102, 4.7244 1.6535 0.6102 ] }
+  coordIndex [ 0,1,3,2,-1, 4,6,7,5,-1, 0,4,5,1,-1, 2,3,7,6,-1, 0,2,6,4,-1, 1,5,7,3,-1, ] } }
+
+Shape { appearance Appearance { material Material { diffuseColor 0.100 0.100 0.110 specularColor 0.15 0.15 0.15 shininess 0.30 } }
+ geometry IndexedFaceSet { solid FALSE coord Coordinate { point [ -2.7559 -3.8583 0.3150, 3.1496 -3.8583 0.3150, 3.1496 -3.3858 0.3150, -2.7559 -3.3858 0.3150, -2.7559 -3.8583 0.3346, 3.1496 -3.8583 0.3346, 3.1496 -3.3858 0.3346, -2.7559 -3.3858 0.3346 ] }
+  coordIndex [ 0,1,3,2,-1, 4,6,7,5,-1, 0,4,5,1,-1, 2,3,7,6,-1, 0,2,6,4,-1, 1,5,7,3,-1, ] } }
+

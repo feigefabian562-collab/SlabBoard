@@ -1,0 +1,61 @@
+(footprint "Slab:Loch_2.2"
+		(uuid "966a40d2-6817-4900-8fe8-a6c5f67aa1a5")
+		(property "Reference" "H2"
+			(at 0 -2.15 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7943f4d5-4753-494b-9145-fcdf60d79438")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Loch 2.2 mm"
+			(at 0 2.15 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d549aad8-f94c-46e9-ae34-3c447e57dea9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "38fbfc60-bb1c-4657-9d0f-844e2853fbd8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2889908f-3490-4ae0-99f0-cc77011ad4ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "fe476fb0-e62b-42b0-80a3-a089f396df83")
+		)
+		(embedded_fonts no)
+	)

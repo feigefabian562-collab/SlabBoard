@@ -1,0 +1,395 @@
+{
+  "project": "SlabBoard V20 – Konzept C (Sculpted Rear-Step Shoulder, Interlocking, 0 Schrauben oben)",
+  "date": "2026-11-23",
+  "units": "mm",
+  "sxm2_spec": {
+    "source": "bbenchoff/SXM2toPCIe + Amphenol GS-20-033 (#65/#73/#76, 0.000-mm Sync)",
+    "mod_w": 140.0,
+    "mod_d": 78.0,
+    "conn_dx": 32.945,
+    "conn_w_x": 17.34,
+    "conn_l_y": 56.8,
+    "hs_inner_dx": 32.945,
+    "hs_inner_dy": 34.48,
+    "hs_outer_dx": 65.5,
+    "hs_outer_dy": 34.03,
+    "align_left": [
+      -61.93,
+      5.97
+    ],
+    "align_right": [
+      63.66,
+      5.97
+    ],
+    "single_pcb_m3": [
+      [
+        -76.0,
+        46.0
+      ],
+      [
+        76.0,
+        46.0
+      ],
+      [
+        -76.0,
+        -46.0
+      ],
+      [
+        76.0,
+        -46.0
+      ]
+    ],
+    "single_mod_xy": [
+      -3.5,
+      -9.0
+    ],
+    "dual_pcb_m3": [
+      [
+        -91.5,
+        81.5
+      ],
+      [
+        91.5,
+        81.5
+      ],
+      [
+        -91.5,
+        -81.5
+      ],
+      [
+        91.5,
+        -81.5
+      ],
+      [
+        -91.5,
+        0.0
+      ],
+      [
+        91.5,
+        -68.0
+      ]
+    ],
+    "dual_mod_xys": [
+      [
+        -18.0,
+        43.0
+      ],
+      [
+        -18.0,
+        -43.0
+      ]
+    ],
+    "max_pcb_m3": [
+      [
+        -88.0,
+        49.0
+      ],
+      [
+        88.0,
+        49.0
+      ],
+      [
+        -88.0,
+        -49.0
+      ],
+      [
+        88.0,
+        -49.0
+      ]
+    ],
+    "max_mod_xy": [
+      -18.0,
+      -8.5
+    ]
+  },
+  "parts": [
+    {
+      "filename": "Slab_V20_Bodenplatte.stl",
+      "obj_filename": "Slab_V20_Bodenplatte.obj",
+      "case": "Slab V20 Konzept C (Bodenplatte mit 2,45mm Formschluss-Gegenlippe & verdeckten M3)",
+      "outer_dims_mm": [
+        206.0,
+        125.0,
+        6.45
+      ],
+      "min_wall_mm": 2.2,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 66.6,
+      "triangles": 2376,
+      "vertices": 1162,
+      "stl_triangles": 2376,
+      "bbox_size_mm": [
+        206.0,
+        125.0,
+        6.45
+      ],
+      "file_size_kb": 116.1
+    },
+    {
+      "filename": "Slab_V20_Deckel.stl",
+      "obj_filename": "Slab_V20_Deckel.obj",
+      "case": "Slab V20 Konzept C (Schraubenfreier Deckel mit 2,6mm 45°-CNC-Rückschulter)",
+      "outer_dims_mm": [
+        206.0,
+        125.0,
+        18.0
+      ],
+      "min_wall_mm": 2.2,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 129.81,
+      "triangles": 2696,
+      "vertices": 1290,
+      "stl_triangles": 2696,
+      "bbox_size_mm": [
+        206.0,
+        125.0,
+        18.0
+      ],
+      "file_size_kb": 131.7
+    },
+    {
+      "filename": "Slab_Mini_V20_Bodenplatte.stl",
+      "obj_filename": "Slab_Mini_V20_Bodenplatte.obj",
+      "case": "Slab Mini V20 ASRock (Bodenplatte, verdeckte M3)",
+      "outer_dims_mm": [
+        128.0,
+        125.0,
+        4.0
+      ],
+      "min_wall_mm": 2.2,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 35.17,
+      "triangles": 2052,
+      "vertices": 1008,
+      "stl_triangles": 2052,
+      "bbox_size_mm": [
+        128.0,
+        125.0,
+        4.0
+      ],
+      "file_size_kb": 100.3
+    },
+    {
+      "filename": "Slab_Mini_V20_Deckel.stl",
+      "obj_filename": "Slab_Mini_V20_Deckel.obj",
+      "case": "Slab Mini V20 ASRock (Konzept-C 2,6mm Rückschulter, Mikro-Luft-Kästchen)",
+      "outer_dims_mm": [
+        128.0,
+        125.0,
+        28.0
+      ],
+      "min_wall_mm": 2.2,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 95.28,
+      "triangles": 3318,
+      "vertices": 1585,
+      "stl_triangles": 3318,
+      "bbox_size_mm": [
+        128.0,
+        125.0,
+        28.0
+      ],
+      "file_size_kb": 162.1
+    },
+    {
+      "filename": "SlabDock_V20_Unterteil.stl",
+      "obj_filename": "SlabDock_V20_Unterteil.obj",
+      "case": "SlabDock V20 Konzept C (Unterteil, verdeckte M3)",
+      "outer_dims_mm": [
+        218.0,
+        137.0,
+        9.0
+      ],
+      "min_wall_mm": 3.0,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 80.6,
+      "triangles": 3596,
+      "vertices": 1742,
+      "stl_triangles": 3596,
+      "bbox_size_mm": [
+        218.0,
+        137.0,
+        9.0
+      ],
+      "file_size_kb": 175.7
+    },
+    {
+      "filename": "SlabDock_V20_Oberteil.stl",
+      "obj_filename": "SlabDock_V20_Oberteil.obj",
+      "case": "SlabDock V20 Konzept C (Oberdeck mit 2,6mm Formschluss-Rinne hinten)",
+      "outer_dims_mm": [
+        218.0,
+        137.0,
+        7.0
+      ],
+      "min_wall_mm": 2.0,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 122.81,
+      "triangles": 584,
+      "vertices": 288,
+      "stl_triangles": 584,
+      "bbox_size_mm": [
+        218.0,
+        137.0,
+        7.0
+      ],
+      "file_size_kb": 28.6
+    },
+    {
+      "filename": "Slab_Max_V20_Unterteil.stl",
+      "obj_filename": "Slab_Max_V20_Unterteil.obj",
+      "case": "Slab Max V20 Konzept C (Unterteil, 2,45mm Formschluss-Lippe, 0.000mm PCB-Sync)",
+      "outer_dims_mm": [
+        206.0,
+        125.0,
+        28.45
+      ],
+      "min_wall_mm": 2.8,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 116.26,
+      "triangles": 8810,
+      "vertices": 4229,
+      "stl_triangles": 8810,
+      "bbox_size_mm": [
+        206.0,
+        125.0,
+        28.45
+      ],
+      "file_size_kb": 430.3
+    },
+    {
+      "filename": "Slab_Max_V20_Oberteil.stl",
+      "obj_filename": "Slab_Max_V20_Oberteil.obj",
+      "case": "Slab Max V20 Konzept C (Deckel mit 2,6mm 45°-Rückschulter zum Weiterstapeln)",
+      "outer_dims_mm": [
+        206.0,
+        125.0,
+        28.0
+      ],
+      "min_wall_mm": 2.4,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 152.29,
+      "triangles": 6848,
+      "vertices": 3256,
+      "stl_triangles": 6848,
+      "bbox_size_mm": [
+        206.0,
+        125.0,
+        28.0
+      ],
+      "file_size_kb": 334.5
+    },
+    {
+      "filename": "GPU_Dock_Single_V20_Unterteil.stl",
+      "obj_filename": "GPU_Dock_Single_V20_Unterteil.obj",
+      "case": "GPU_Dock_Single_V20 Konzept C (Unterteil, verdeckte M3, 0.000mm SXM2-Sync)",
+      "outer_dims_mm": [
+        236.0,
+        172.0,
+        32.0
+      ],
+      "min_wall_mm": 3.0,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 182.04,
+      "triangles": 4108,
+      "vertices": 2006,
+      "stl_triangles": 4108,
+      "bbox_size_mm": [
+        236.0,
+        172.0,
+        32.0
+      ],
+      "file_size_kb": 200.7
+    },
+    {
+      "filename": "GPU_Dock_Single_V20_Oberteil.stl",
+      "obj_filename": "GPU_Dock_Single_V20_Oberteil.obj",
+      "case": "GPU_Dock_Single_V20 Konzept C (Deckel mit 45°-Mulde & 2,6mm Formschluss-Rinne)",
+      "outer_dims_mm": [
+        236.0,
+        172.0,
+        29.2
+      ],
+      "min_wall_mm": 2.0,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 228.91,
+      "triangles": 1916,
+      "vertices": 926,
+      "stl_triangles": 1916,
+      "bbox_size_mm": [
+        236.0,
+        172.0,
+        29.2
+      ],
+      "file_size_kb": 93.6
+    },
+    {
+      "filename": "GPU_Dock_Dual_V20_Unterteil.stl",
+      "obj_filename": "GPU_Dock_Dual_V20_Unterteil.obj",
+      "case": "GPU_Dock_Dual_V20 Konzept C (Unterteil, verdeckte M3, 0.000mm SXM2-Sync)",
+      "outer_dims_mm": [
+        246.0,
+        218.0,
+        40.0
+      ],
+      "min_wall_mm": 3.0,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 248.2,
+      "triangles": 5520,
+      "vertices": 2704,
+      "stl_triangles": 5520,
+      "bbox_size_mm": [
+        246.0,
+        218.0,
+        40.0
+      ],
+      "file_size_kb": 269.6
+    },
+    {
+      "filename": "GPU_Dock_Dual_V20_Oberteil.stl",
+      "obj_filename": "GPU_Dock_Dual_V20_Oberteil.obj",
+      "case": "GPU_Dock_Dual_V20 Konzept C (Deckel mit 45°-Mulde & 2,6mm Formschluss-Rinne)",
+      "outer_dims_mm": [
+        246.0,
+        218.0,
+        33.2
+      ],
+      "min_wall_mm": 2.0,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 316.15,
+      "triangles": 2184,
+      "vertices": 1052,
+      "stl_triangles": 2184,
+      "bbox_size_mm": [
+        246.0,
+        218.0,
+        33.2
+      ],
+      "file_size_kb": 106.7
+    }
+  ]
+}

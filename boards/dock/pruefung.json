@@ -1,0 +1,39 @@
+{
+ "datum": "2026-11-22",
+ "start": "20:54:42",
+ "board": "SlabDock",
+ "revision": "V2 (4L)",
+ "lagen": 4,
+ "masse_mm": [
+  210,
+  165
+ ],
+ "stackup": "4L JLC04161H-7628 (F.Cu / In1.Cu GND / In2.Cu A-Netze+GND / B.Cu B-Netze+GND), 1,6 mm, schwarzer Lötstopp, weißer Siebdruck, ENIG",
+ "kostenhinweis_4l": "4-Lagen-Platine (210x165 mm, Standard-Vias 0,45/0,20 mm, kein HDI/Via-in-Pad-Aufpreis): über der 100x100-mm-Promo-Größe, bei JLCPCB typisch ca. 35–55 EUR für 5 Stück (ENIG + schwarze Maske zzgl. Versand).",
+ "log": {
+  "start": "20:54:40",
+  "warn": [],
+  "S1_Fuss_Strom": "geladen: 3 Footprints",
+  "S2_Fuss_Steuer": "geladen: 2 Footprints",
+  "S3_Fuss_Daten": "J1: 44, Fahne: 30 Pads",
+  "S4_Fuss_Bild": "J1: 36, Fahne: 30 Pads",
+  "s1_ring": "Pads: 9 + PRES-Paar",
+  "s2_ring": "Pads: 9"
+ },
+ "drc_rc": 0,
+ "drc": {
+  "violations": 0,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "types": {},
+  "beispiele": []
+ },
+ "gerber": 0,
+ "drill": 0,
+ "pos": 0,
+ "ipc356": 0,
+ "render_top": 0,
+ "render_bottom": 0,
+ "render_flat": 0,
+ "ende": "20:55:02"
+}

@@ -1,0 +1,11 @@
+{
+ "datei": "EPYC_Lane_Backplane.kicad_pcb",
+ "teile": 664,
+ "verstoesse": 0,
+ "offen_ohne_zone": {},
+ "inseln_mit_zone": {
+  "GND": 47
+ },
+ "arten": {},
+ "beispiele": []
+}

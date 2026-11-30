@@ -1,0 +1,8 @@
+#VRML V2.0 utf8
+# Slab-Platzhaltermodell (vereinfacht, nicht massgenau)
+Shape { appearance Appearance { material Material { diffuseColor 0.720 0.730 0.750 specularColor 0.2 0.2 0.2 shininess 0.3 } }
+ geometry IndexedFaceSet { solid FALSE coord Coordinate { point [ -3.1496 -4.1339 -0.3150, 3.1496 -4.1339 -0.3150, -3.1496 4.1339 -0.3150, 3.1496 4.1339 -0.3150, -3.1496 -4.1339 4.3701, 3.1496 -4.1339 4.3701, -3.1496 4.1339 4.3701, 3.1496 4.1339 4.3701 ] }
+  coordIndex [ 0,1,3,2,-1, 4,6,7,5,-1, 0,4,5,1,-1, 2,3,7,6,-1, 0,2,6,4,-1, 1,5,7,3,-1, ] } }
+Shape { appearance Appearance { material Material { diffuseColor 0.050 0.050 0.060 specularColor 0.2 0.2 0.2 shininess 0.3 } }
+ geometry IndexedFaceSet { solid FALSE coord Coordinate { point [ -2.3622 3.7402 0.7874, 2.3622 3.7402 0.7874, -2.3622 4.1535 0.7874, 2.3622 4.1535 0.7874, -2.3622 3.7402 3.5433, 2.3622 3.7402 3.5433, -2.3622 4.1535 3.5433, 2.3622 4.1535 3.5433 ] }
+  coordIndex [ 0,1,3,2,-1, 4,6,7,5,-1, 0,4,5,1,-1, 2,3,7,6,-1, 0,2,6,4,-1, 1,5,7,3,-1, ] } }

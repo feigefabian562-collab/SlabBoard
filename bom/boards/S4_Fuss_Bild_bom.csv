@@ -1,0 +1,3 @@
+refs,value,footprint,qty,mpn,unit_price_eur,source,note
+J2,"Fahne 30 Finger 0,5 mm für F32Q-1A7x1-11030",Slab:Fahne_30,1,PCB-Pad,0.00,mechanisch,FC-V16: PCB-Kontaktfahne (0 EUR)
+J1,"Kontaktflächen bild (ENIG/Hartgold, ohne Lack)",Slab:Fuss_bild,1,PCB-Pad,0.00,mechanisch,FC-V16: Kontaktflaeche auf PCB (0 EUR)

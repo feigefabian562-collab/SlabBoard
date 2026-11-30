@@ -1,0 +1,3 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"J1","Kontaktflächen steuer (ENIG/Hartgold, ohne Lack)","Fuss_steuer",0.000000,0.000000,0.000000,bottom
+"J2","Litzen SDA SCL ID WAKE# PWRBTN# ALERT# VBUS5 GND","Litzen_8",0.000000,1.000000,0.000000,top

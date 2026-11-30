@@ -1,0 +1,12 @@
+{
+  "datum": "2026-11-28",
+  "name": "SlabLink_V17",
+  "erc_errors": 348,
+  "erc_warnings": 363,
+  "drc_viol": 20,
+  "drc_unc": 0,
+  "drc_parity": 182,
+  "drclite_viol": 10,
+  "drclite_open": {},
+  "drclite_zones": {}
+}

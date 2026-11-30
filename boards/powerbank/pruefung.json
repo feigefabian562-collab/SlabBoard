@@ -1,0 +1,24 @@
+{
+ "start": "20:54:30",
+ "warnungen": [],
+ "boards": {
+  "SlabBatt_3S": {
+   "drc_rc": 0,
+   "drc": {
+    "violations": 0,
+    "unconnected": 0,
+    "schematic_parity": 0,
+    "types": {},
+    "beispiele": []
+   },
+   "gerber": 0,
+   "drill": 0,
+   "pos": 0,
+   "ipc356": 0,
+   "render_top": 0,
+   "render_bottom": 0,
+   "render_flat": 0
+  }
+ },
+ "ende": "20:54:47"
+}

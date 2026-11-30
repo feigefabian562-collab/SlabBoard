@@ -1,0 +1,28 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"J2","Amphenol F32Q-1A7x1-11014 (FPC 14-pol., 0,5 mm)","Amphenol_F32Q_14",-9.900000,-9.600000,180.000000,bottom
+"P1","Mill-Max 0906 Federstift","MillMax_0906_SMT",-23.100000,1.300000,0.000000,top
+"P2","Mill-Max 0906 Federstift","MillMax_0906_SMT",-20.900000,1.300000,0.000000,top
+"P3","Mill-Max 0906 Federstift","MillMax_0906_SMT",-18.700000,1.300000,0.000000,top
+"P4","Mill-Max 0906 Federstift","MillMax_0906_SMT",-16.500000,1.300000,0.000000,top
+"P5","Mill-Max 0906 Federstift","MillMax_0906_SMT",-14.300000,1.300000,0.000000,top
+"P6","Mill-Max 0906 Federstift","MillMax_0906_SMT",-12.100000,1.300000,0.000000,top
+"P7","Mill-Max 0906 Federstift","MillMax_0906_SMT",-9.900000,1.300000,0.000000,top
+"P8","Mill-Max 0906 Federstift","MillMax_0906_SMT",-7.700000,1.300000,0.000000,top
+"P9","Mill-Max 0906 Federstift","MillMax_0906_SMT",-5.500000,1.300000,0.000000,top
+"P10","Mill-Max 0906 Federstift","MillMax_0906_SMT",-3.300000,1.300000,0.000000,top
+"P11","Mill-Max 0906 Federstift","MillMax_0906_SMT",-1.100000,1.300000,0.000000,top
+"P12","Mill-Max 0906 Federstift","MillMax_0906_SMT",1.100000,1.300000,0.000000,top
+"P13","Mill-Max 0906 Federstift","MillMax_0906_SMT",3.300000,1.300000,0.000000,top
+"P23","Mill-Max 0906 Federstift","MillMax_0906_SMT",-23.100000,-1.300000,0.000000,top
+"P24","Mill-Max 0906 Federstift","MillMax_0906_SMT",-20.900000,-1.300000,0.000000,top
+"P25","Mill-Max 0906 Federstift","MillMax_0906_SMT",-18.700000,-1.300000,0.000000,top
+"P26","Mill-Max 0906 Federstift","MillMax_0906_SMT",-16.500000,-1.300000,0.000000,top
+"P27","Mill-Max 0906 Federstift","MillMax_0906_SMT",-14.300000,-1.300000,0.000000,top
+"P28","Mill-Max 0906 Federstift","MillMax_0906_SMT",-12.100000,-1.300000,0.000000,top
+"P29","Mill-Max 0906 Federstift","MillMax_0906_SMT",-9.900000,-1.300000,0.000000,top
+"P30","Mill-Max 0906 Federstift","MillMax_0906_SMT",-7.700000,-1.300000,0.000000,top
+"P31","Mill-Max 0906 Federstift","MillMax_0906_SMT",-5.500000,-1.300000,0.000000,top
+"P32","Mill-Max 0906 Federstift","MillMax_0906_SMT",-3.300000,-1.300000,0.000000,top
+"P33","Mill-Max 0906 Federstift","MillMax_0906_SMT",-1.100000,-1.300000,0.000000,top
+"P34","Mill-Max 0906 Federstift","MillMax_0906_SMT",1.100000,-1.300000,0.000000,top
+"P35","Mill-Max 0906 Federstift","MillMax_0906_SMT",3.300000,-1.300000,0.000000,top

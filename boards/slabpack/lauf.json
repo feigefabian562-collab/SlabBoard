@@ -1,0 +1,46 @@
+{
+ "normal": {
+  "drc": [
+   0,
+   "0 Verst\u00f6\u00dfe gefunden\nUnverbundene Elemente (0) gefunden\nDRC-Bericht wurde gespeichert in .\\boards\\slabpack\\fab_normal\\drc.json\n"
+  ],
+  "gerber": [
+   0,
+   "abBoard\\boards\\slabpack\\fab_normal\\slabpack_normal-B_Paste.gbp'.\nPlotted to '.\\boards\\slabpack\\fab_normal\\slabpack_normal-F_Silkscreen.gto'.\nPlotted to '.\\boards\\slabpack\\fab_normal\\slabpack_normal-B_Silkscreen.gbo'.\nPlotted to '.\\boards\\slabpack\\fab_normal\\slabpack_normal-F_Mask.gts'.\nPlotted to '.\\boards\\slabpack\\fab_normal\\slabpack_normal-B_Mask.gbs'.\nPlotted to '.\\boards\\slabpack\\fab_normal\\slabpack_normal-Edge_Cuts.gm1'.\n"
+  ],
+  "drill": [
+   0,
+   "Datei \".\\boards\\slabpack\\fab_normal\\slabpack_normal-PTH.drl\" wurde erstellt\nDatei \".\\boards\\slabpack\\fab_normal\\slabpack_normal-NPTH.drl\" wurde erstellt\nFertig.\n"
+  ],
+  "render_top": [
+   0,
+   "ische Lage 117 erstellen\nTechnische Lage 119 erstellen\nTechnische Lage 121 erstellen\nTechnische Lage 123 erstellen\nTechnische Lage 125 erstellen\nTechnische Lage 127 erstellen\nPolygone auf Kupferlagen vereinfachen\nKupferbeschichtung berechnen\nLochkonturen vereinfachen\nBounding Volume Hierarchie (BVH) f\u00fcr L\u00f6cher und Vias erstellen\nLade Raytracing: Platine\nLade Raytracing: Lagen\nLade 3D-Modelle ...\nNeu geladen in 0,057 s\nRendere: 18 %\nRendere: 34 %\nRendere: 48 %\nRendere: 68 %\nRendere: 87 %\nRendere: 100 %\nRendering: Nachbearbeitungs-Shader\nGerendert in 2,476 s\n3D-Rendergrafik erfolgreich erstellt\n"
+  ],
+  "render_bottom": [
+   0,
+   "ische Lage 117 erstellen\nTechnische Lage 119 erstellen\nTechnische Lage 121 erstellen\nTechnische Lage 123 erstellen\nTechnische Lage 125 erstellen\nTechnische Lage 127 erstellen\nPolygone auf Kupferlagen vereinfachen\nKupferbeschichtung berechnen\nLochkonturen vereinfachen\nBounding Volume Hierarchie (BVH) f\u00fcr L\u00f6cher und Vias erstellen\nLade Raytracing: Platine\nLade Raytracing: Lagen\nLade 3D-Modelle ...\nNeu geladen in 0,062 s\nRendere: 17 %\nRendere: 34 %\nRendere: 51 %\nRendere: 71 %\nRendere: 88 %\nRendere: 100 %\nRendering: Nachbearbeitungs-Shader\nGerendert in 2,400 s\n3D-Rendergrafik erfolgreich erstellt\n"
+  ]
+ },
+ "slim": {
+  "drc": [
+   0,
+   "0 Verst\u00f6\u00dfe gefunden\nUnverbundene Elemente (0) gefunden\nDRC-Bericht wurde gespeichert in .\\boards\\slabpack\\fab_slim\\drc.json\n"
+  ],
+  "gerber": [
+   0,
+   ".\\boards\\slabpack\\fab_slim\\slabpack_slim-B_Paste.gbp'.\nPlotted to '.\\boards\\slabpack\\fab_slim\\slabpack_slim-F_Silkscreen.gto'.\nPlotted to '.\\boards\\slabpack\\fab_slim\\slabpack_slim-B_Silkscreen.gbo'.\nPlotted to '.\\boards\\slabpack\\fab_slim\\slabpack_slim-F_Mask.gts'.\nPlotted to '.\\boards\\slabpack\\fab_slim\\slabpack_slim-B_Mask.gbs'.\nPlotted to '.\\boards\\slabpack\\fab_slim\\slabpack_slim-Edge_Cuts.gm1'.\n"
+  ],
+  "drill": [
+   0,
+   "Datei \".\\boards\\slabpack\\fab_slim\\slabpack_slim-PTH.drl\" wurde erstellt\nDatei \".\\boards\\slabpack\\fab_slim\\slabpack_slim-NPTH.drl\" wurde erstellt\nFertig.\n"
+  ],
+  "render_top": [
+   0,
+   "rstellen\nTechnische Lage 117 erstellen\nTechnische Lage 119 erstellen\nTechnische Lage 121 erstellen\nTechnische Lage 123 erstellen\nTechnische Lage 125 erstellen\nTechnische Lage 127 erstellen\nPolygone auf Kupferlagen vereinfachen\nKupferbeschichtung berechnen\nLochkonturen vereinfachen\nBounding Volume Hierarchie (BVH) f\u00fcr L\u00f6cher und Vias erstellen\nLade Raytracing: Platine\nLade Raytracing: Lagen\nLade 3D-Modelle ...\nNeu geladen in 0,056 s\nRendere: 21 %\nRendere: 38 %\nRendere: 60 %\nRendere: 83 %\nRendere: 100 %\nRendering: Nachbearbeitungs-Shader\nGerendert in 2,152 s\n3D-Rendergrafik erfolgreich erstellt\n"
+  ],
+  "render_bottom": [
+   0,
+   "rstellen\nTechnische Lage 117 erstellen\nTechnische Lage 119 erstellen\nTechnische Lage 121 erstellen\nTechnische Lage 123 erstellen\nTechnische Lage 125 erstellen\nTechnische Lage 127 erstellen\nPolygone auf Kupferlagen vereinfachen\nKupferbeschichtung berechnen\nLochkonturen vereinfachen\nBounding Volume Hierarchie (BVH) f\u00fcr L\u00f6cher und Vias erstellen\nLade Raytracing: Platine\nLade Raytracing: Lagen\nLade 3D-Modelle ...\nNeu geladen in 0,056 s\nRendere: 21 %\nRendere: 38 %\nRendere: 61 %\nRendere: 83 %\nRendere: 100 %\nRendering: Nachbearbeitungs-Shader\nGerendert in 2,137 s\n3D-Rendergrafik erfolgreich erstellt\n"
+  ]
+ }
+}

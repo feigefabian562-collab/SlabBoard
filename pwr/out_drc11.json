@@ -1,0 +1,330 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-08T19:55:50",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "SlabPWR.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Leiterbahn [+5V] auf F.Cu, Länge 4,9500 mm",
+                    "pos": {
+                        "x": 139.3,
+                        "y": 108.0
+                    },
+                    "uuid": "2edb9013-8bcf-4cc3-ab9b-7fc7196afdc8"
+                },
+                {
+                    "description": "Leiterbahn [+5V] auf F.Cu, Länge 2,7951 mm",
+                    "pos": {
+                        "x": 143.0,
+                        "y": 112.5
+                    },
+                    "uuid": "c35b8f2e-66fb-4e72-ae2d-a6bbb32e6e70"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [+3V3] von U2 auf F.Cu",
+                    "pos": {
+                        "x": 155.15,
+                        "y": 126.0
+                    },
+                    "uuid": "217e047d-a7c8-4222-a9e4-6336c916163e"
+                },
+                {
+                    "description": "Leiterbahn [+3V3] auf F.Cu, Länge 6,2801 mm",
+                    "pos": {
+                        "x": 145.05,
+                        "y": 131.0
+                    },
+                    "uuid": "03798d7d-d075-4ac6-a603-081c8879e7ac"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [SW5V] auf B.Cu, Länge 12,7475 mm",
+                    "pos": {
+                        "x": 124.0,
+                        "y": 119.5
+                    },
+                    "uuid": "5a3a283e-9c6c-45de-b61d-8e97cfadac9b"
+                },
+                {
+                    "description": "Leiterbahn [+5V] auf B.Cu, Länge 31,9230 mm",
+                    "pos": {
+                        "x": 111.2,
+                        "y": 109.7
+                    },
+                    "uuid": "b2b12e61-b3bf-4945-8977-1cd507904d13"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [+3V3] auf B.Cu, Länge 41,5963 mm",
+                    "pos": {
+                        "x": 106.5,
+                        "y": 114.5
+                    },
+                    "uuid": "1a6b71d5-e01f-4ec4-bc8b-e76cf918091e"
+                },
+                {
+                    "description": "Leiterbahn [+5V] auf B.Cu, Länge 8,5604 mm",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 116.5
+                    },
+                    "uuid": "42f7c74d-7c34-4212-8d94-a0b9c50f1e0b"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze VSYS und SW5V)",
+            "items": [
+                {
+                    "description": "Leiterbahn [VSYS] auf F.Cu, Länge 21,8000 mm",
+                    "pos": {
+                        "x": 117.55,
+                        "y": 125.0
+                    },
+                    "uuid": "a3bbd8df-e851-4980-a186-0cbccb3731a2"
+                },
+                {
+                    "description": "Via [SW5V] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 117.5,
+                        "y": 108.0
+                    },
+                    "uuid": "ed5bd93d-8719-4bb4-9769-d8f9b96121cb"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze SW5V und VSYS)",
+            "items": [
+                {
+                    "description": "Leiterbahn [SW5V] auf F.Cu, Länge 2,5500 mm",
+                    "pos": {
+                        "x": 114.35,
+                        "y": 106.3
+                    },
+                    "uuid": "7eac223c-4897-49b0-8742-09d7e9542459"
+                },
+                {
+                    "description": "Leiterbahn [VSYS] auf F.Cu, Länge 21,8000 mm",
+                    "pos": {
+                        "x": 117.55,
+                        "y": 125.0
+                    },
+                    "uuid": "a3bbd8df-e851-4980-a186-0cbccb3731a2"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze +3V3 und +5V)",
+            "items": [
+                {
+                    "description": "Leiterbahn [+3V3] auf F.Cu, Länge 6,2801 mm",
+                    "pos": {
+                        "x": 145.05,
+                        "y": 131.0
+                    },
+                    "uuid": "03798d7d-d075-4ac6-a603-081c8879e7ac"
+                },
+                {
+                    "description": "Pad 3 [+5V] von U2 auf F.Cu",
+                    "pos": {
+                        "x": 148.85,
+                        "y": 128.3
+                    },
+                    "uuid": "99ea558e-5d1f-4a07-8b89-ceeab1340782"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Freiraum-Verstoß ( Freiraum 0,2000 mm; tatsächlich 0,1504 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von C6 auf F.Cu",
+                    "pos": {
+                        "x": 146.95,
+                        "y": 131.0
+                    },
+                    "uuid": "90bf5417-8b9c-481e-a57c-f4463923dbf6"
+                },
+                {
+                    "description": "Leiterbahn [+5V] auf F.Cu, Länge 3,3110 mm",
+                    "pos": {
+                        "x": 148.85,
+                        "y": 128.3
+                    },
+                    "uuid": "a4414034-4be0-4d42-8cbf-64c81718767a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze SW5V und VSYS)",
+            "items": [
+                {
+                    "description": "Leiterbahn [SW5V] auf F.Cu, Länge 1,8028 mm",
+                    "pos": {
+                        "x": 116.9,
+                        "y": 106.3
+                    },
+                    "uuid": "050dc4b3-db9c-4675-9704-c91ca62992a5"
+                },
+                {
+                    "description": "Leiterbahn [VSYS] auf F.Cu, Länge 21,8000 mm",
+                    "pos": {
+                        "x": 117.55,
+                        "y": 125.0
+                    },
+                    "uuid": "a3bbd8df-e851-4980-a186-0cbccb3731a2"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Freiraum-Verstoß ( Freiraum 0,2000 mm; tatsächlich 0,0177 mm)",
+            "items": [
+                {
+                    "description": "Leiterbahn [+5V] auf B.Cu, Länge 8,5604 mm",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 116.5
+                    },
+                    "uuid": "42f7c74d-7c34-4212-8d94-a0b9c50f1e0b"
+                },
+                {
+                    "description": "Via [+3V3] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.5,
+                        "y": 114.5
+                    },
+                    "uuid": "cd08279f-bbb6-4b7c-91cf-87a7578d00b8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze +5V und GND)",
+            "items": [
+                {
+                    "description": "Leiterbahn [+5V] auf B.Cu, Länge 31,9230 mm",
+                    "pos": {
+                        "x": 111.2,
+                        "y": 109.7
+                    },
+                    "uuid": "b2b12e61-b3bf-4945-8977-1cd507904d13"
+                },
+                {
+                    "description": "Via [GND] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 127.5,
+                        "y": 111.5
+                    },
+                    "uuid": "c6789cf6-1c58-4e9d-8ebd-04a2e98548f6"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen",
+            "items": [
+                {
+                    "description": "Leiterbahn [+3V3] auf F.Cu, Länge 6,2801 mm",
+                    "pos": {
+                        "x": 145.05,
+                        "y": 131.0
+                    },
+                    "uuid": "03798d7d-d075-4ac6-a603-081c8879e7ac"
+                },
+                {
+                    "description": "Pad 3 [+5V] von U2 auf F.Cu",
+                    "pos": {
+                        "x": 148.85,
+                        "y": 128.3
+                    },
+                    "uuid": "99ea558e-5d1f-4a07-8b89-ceeab1340782"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Leiterbahn [+5V] auf F.Cu, Länge 2,7951 mm",
+                    "pos": {
+                        "x": 143.0,
+                        "y": 112.5
+                    },
+                    "uuid": "c35b8f2e-66fb-4e72-ae2d-a6bbb32e6e70"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        }
+    ]
+}

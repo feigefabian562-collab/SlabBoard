@@ -1,0 +1,4 @@
+refs,value,footprint,qty,mpn,unit_price_eur,source,note
+R1,4k7,,1,offen,,offen,"automatisch aus der Platine erzeugt (V15) [U]"
+J2,Kabel P+ NTC P-,,1,offen,,offen,"automatisch aus der Platine erzeugt (V15) [U]"
+J1,SlabPack-Kontakt 6x,,1,PCB-Pad,0.00,mechanisch,FC-V16: Kontaktflaeche auf PCB (0 EUR)

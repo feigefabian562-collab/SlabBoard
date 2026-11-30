@@ -1,0 +1,395 @@
+{
+  "project": "SlabBoard V19 – Premium Stealth-Gehaeuse (0 Schrauben oben + mittige Achteck-Connector-Insel & Retractable Shield)",
+  "date": "2026-11-23",
+  "units": "mm",
+  "sxm2_spec": {
+    "source": "bbenchoff/SXM2toPCIe (caliper-verified working PCB) + Amphenol GS-20-033 (fc-gpu #65)",
+    "mod_w": 140.0,
+    "mod_d": 78.0,
+    "conn_dx": 32.945,
+    "conn_w_x": 17.34,
+    "conn_l_y": 56.8,
+    "hs_inner_dx": 32.945,
+    "hs_inner_dy": 34.48,
+    "hs_outer_dx": 65.5,
+    "hs_outer_dy": 34.03,
+    "align_left": [
+      -61.93,
+      5.97
+    ],
+    "align_right": [
+      63.66,
+      5.97
+    ],
+    "single_pcb_m3": [
+      [
+        -76.0,
+        46.0
+      ],
+      [
+        76.0,
+        46.0
+      ],
+      [
+        -76.0,
+        -46.0
+      ],
+      [
+        76.0,
+        -46.0
+      ]
+    ],
+    "single_mod_xy": [
+      -3.5,
+      -9.0
+    ],
+    "dual_pcb_m3": [
+      [
+        -91.5,
+        81.5
+      ],
+      [
+        91.5,
+        81.5
+      ],
+      [
+        -91.5,
+        -81.5
+      ],
+      [
+        91.5,
+        -81.5
+      ],
+      [
+        -91.5,
+        0.0
+      ],
+      [
+        91.5,
+        -68.0
+      ]
+    ],
+    "dual_mod_xys": [
+      [
+        -18.0,
+        43.0
+      ],
+      [
+        -18.0,
+        -43.0
+      ]
+    ],
+    "max_pcb_m3": [
+      [
+        -88.0,
+        49.0
+      ],
+      [
+        88.0,
+        49.0
+      ],
+      [
+        -88.0,
+        -49.0
+      ],
+      [
+        88.0,
+        -49.0
+      ]
+    ],
+    "max_mod_xy": [
+      -18.0,
+      -8.5
+    ]
+  },
+  "parts": [
+    {
+      "filename": "Slab_V19_Bodenplatte.stl",
+      "obj_filename": "Slab_V19_Bodenplatte.obj",
+      "case": "Slab V19 (Bodenplatte, verdeckte M3-Unterseiten-Senkungen, mittiger SlabLink)",
+      "outer_dims_mm": [
+        206.0,
+        125.0,
+        4.0
+      ],
+      "min_wall_mm": 2.2,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 54.3,
+      "triangles": 2392,
+      "vertices": 1168,
+      "stl_triangles": 2392,
+      "bbox_size_mm": [
+        206.0,
+        125.0,
+        4.0
+      ],
+      "file_size_kb": 116.9
+    },
+    {
+      "filename": "Slab_V19_Deckel.stl",
+      "obj_filename": "Slab_V19_Deckel.obj",
+      "case": "Slab V19 (Schraubenfreier Deckel, Doppel-45°-Fase, mittige Achteck-Connector-Insel)",
+      "outer_dims_mm": [
+        206.0,
+        125.0,
+        18.0
+      ],
+      "min_wall_mm": 3.05,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 96.9,
+      "triangles": 3398,
+      "vertices": 1625,
+      "stl_triangles": 3398,
+      "bbox_size_mm": [
+        206.0,
+        125.0,
+        18.0
+      ],
+      "file_size_kb": 166.0
+    },
+    {
+      "filename": "Slab_Mini_V19_Bodenplatte.stl",
+      "obj_filename": "Slab_Mini_V19_Bodenplatte.obj",
+      "case": "Slab Mini V19 ASRock (Bodenplatte, verdeckte M3)",
+      "outer_dims_mm": [
+        128.0,
+        125.0,
+        4.0
+      ],
+      "min_wall_mm": 2.2,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 34.13,
+      "triangles": 2158,
+      "vertices": 1059,
+      "stl_triangles": 2158,
+      "bbox_size_mm": [
+        128.0,
+        125.0,
+        4.0
+      ],
+      "file_size_kb": 105.5
+    },
+    {
+      "filename": "Slab_Mini_V19_Deckel.stl",
+      "obj_filename": "Slab_Mini_V19_Deckel.obj",
+      "case": "Slab Mini V19 ASRock (Schraubenfreier Deckel, Mikro-Luft-Kaestchen)",
+      "outer_dims_mm": [
+        128.0,
+        125.0,
+        28.0
+      ],
+      "min_wall_mm": 2.5,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 71.46,
+      "triangles": 3760,
+      "vertices": 1794,
+      "stl_triangles": 3760,
+      "bbox_size_mm": [
+        128.0,
+        125.0,
+        28.0
+      ],
+      "file_size_kb": 183.7
+    },
+    {
+      "filename": "SlabDock_V19_Unterteil.stl",
+      "obj_filename": "SlabDock_V19_Unterteil.obj",
+      "case": "SlabDock V19 Tisch-Dock (Unterteil, verdeckte M3)",
+      "outer_dims_mm": [
+        218.0,
+        137.0,
+        9.5
+      ],
+      "min_wall_mm": 3.0,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 81.64,
+      "triangles": 3658,
+      "vertices": 1771,
+      "stl_triangles": 3658,
+      "bbox_size_mm": [
+        218.0,
+        137.0,
+        9.5
+      ],
+      "file_size_kb": 178.7
+    },
+    {
+      "filename": "SlabDock_V19_Oberteil.stl",
+      "obj_filename": "SlabDock_V19_Oberteil.obj",
+      "case": "SlabDock V19 Tisch-Dock (Schraubenfreies Oberdeck + mittige Achteck-Insel)",
+      "outer_dims_mm": [
+        218.0,
+        137.0,
+        6.5
+      ],
+      "min_wall_mm": 3.4,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 87.97,
+      "triangles": 628,
+      "vertices": 314,
+      "stl_triangles": 628,
+      "bbox_size_mm": [
+        218.0,
+        137.0,
+        6.5
+      ],
+      "file_size_kb": 30.7
+    },
+    {
+      "filename": "Slab_Max_V19_Unterteil.stl",
+      "obj_filename": "Slab_Max_V19_Unterteil.obj",
+      "case": "Slab Max V19 GPU-Modul (Unterteil, 0.00-mm Sync SlabMax_V100_SXM2)",
+      "outer_dims_mm": [
+        206.0,
+        125.0,
+        26.0
+      ],
+      "min_wall_mm": 2.8,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 105.09,
+      "triangles": 8762,
+      "vertices": 4205,
+      "stl_triangles": 8762,
+      "bbox_size_mm": [
+        206.0,
+        125.0,
+        26.0
+      ],
+      "file_size_kb": 427.9
+    },
+    {
+      "filename": "Slab_Max_V19_Oberteil.stl",
+      "obj_filename": "Slab_Max_V19_Oberteil.obj",
+      "case": "Slab Max V19 GPU-Modul (Schraubenfreier Deckel, mittige Achteck-Insel)",
+      "outer_dims_mm": [
+        206.0,
+        125.0,
+        28.0
+      ],
+      "min_wall_mm": 3.2,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 118.6,
+      "triangles": 6944,
+      "vertices": 3304,
+      "stl_triangles": 6944,
+      "bbox_size_mm": [
+        206.0,
+        125.0,
+        28.0
+      ],
+      "file_size_kb": 339.1
+    },
+    {
+      "filename": "GPU_Dock_Single_V19_Unterteil.stl",
+      "obj_filename": "GPU_Dock_Single_V19_Unterteil.obj",
+      "case": "GPU_Dock_Single_V19 (Unterteil, verdeckte M3, Front/Heck/Seiten Mikro-Luft-Kaestchen)",
+      "outer_dims_mm": [
+        236.0,
+        172.0,
+        32.0
+      ],
+      "min_wall_mm": 3.0,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 181.98,
+      "triangles": 4108,
+      "vertices": 2006,
+      "stl_triangles": 4108,
+      "bbox_size_mm": [
+        236.0,
+        172.0,
+        32.0
+      ],
+      "file_size_kb": 200.7
+    },
+    {
+      "filename": "GPU_Dock_Single_V19_Oberteil.stl",
+      "obj_filename": "GPU_Dock_Single_V19_Oberteil.obj",
+      "case": "GPU_Dock_Single_V19 (Schraubenfreier Deckel, 45°-Docking-Mulde, CNC-Spine-Insel)",
+      "outer_dims_mm": [
+        236.0,
+        172.0,
+        29.2
+      ],
+      "min_wall_mm": 4.2,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 178.48,
+      "triangles": 1984,
+      "vertices": 960,
+      "stl_triangles": 1984,
+      "bbox_size_mm": [
+        236.0,
+        172.0,
+        29.2
+      ],
+      "file_size_kb": 97.0
+    },
+    {
+      "filename": "GPU_Dock_Dual_V19_Unterteil.stl",
+      "obj_filename": "GPU_Dock_Dual_V19_Unterteil.obj",
+      "case": "GPU_Dock_Dual_V19 (Unterteil, verdeckte M3, Front/Heck/Seiten Mikro-Luft-Kaestchen)",
+      "outer_dims_mm": [
+        246.0,
+        218.0,
+        40.0
+      ],
+      "min_wall_mm": 3.0,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 248.13,
+      "triangles": 5520,
+      "vertices": 2704,
+      "stl_triangles": 5520,
+      "bbox_size_mm": [
+        246.0,
+        218.0,
+        40.0
+      ],
+      "file_size_kb": 269.6
+    },
+    {
+      "filename": "GPU_Dock_Dual_V19_Oberteil.stl",
+      "obj_filename": "GPU_Dock_Dual_V19_Oberteil.obj",
+      "case": "GPU_Dock_Dual_V19 (Schraubenfreier Deckel, 45°-Docking-Mulde, CNC-Spine-Insel)",
+      "outer_dims_mm": [
+        246.0,
+        218.0,
+        33.2
+      ],
+      "min_wall_mm": 4.2,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 245.36,
+      "triangles": 2256,
+      "vertices": 1088,
+      "stl_triangles": 2256,
+      "bbox_size_mm": [
+        246.0,
+        218.0,
+        33.2
+      ],
+      "file_size_kb": 110.2
+    }
+  ]
+}

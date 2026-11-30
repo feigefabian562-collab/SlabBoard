@@ -1,0 +1,11 @@
+refs,value,footprint,qty,mpn,unit_price_eur,source,note
+U1,LM2596S-5.0 Buck 3 A,TO-263-5_TabPin3,1,LM2596S-5.0/NOPB,1.20,https://www.lcsc.com,FC-V17: 40V Eingang fest 5V (Rev 1 Labor; V17-Upgrade: 2x TPS565201DDCR)
+L1,33 uH 3 A,L_Bourns-SRN1060,1,SRN1060-330M,0.90,https://www.mouser.de,"3,2 A Saettigung"
+J1,Pico-Lock 10-pol,Molex_Pico-Lock_205338-0010_1x10-1MP_P2.00mm_Horizontal,1,205338-0010,0.60,https://www.mouser.de,3 A je Pol
+C1,100 uF 35 V,CP_Elec_8x10,1,EEE-FK1V101P,0.45,https://www.mouser.de,Panasonic
+C2,220 uF 16 V,CP_Elec_6.3x7.7,1,EEE-FK1C221P,0.35,https://www.mouser.de,Panasonic
+U2,AMS1117-3.3 LDO 1 A,SOT-223-3_TabPin2,1,AMS1117-3.3,0.30,https://www.lcsc.com,LCSC Basic C6186 (1A LDO ohne 2x M.2)
+D1,SS34 Schottky,D_SMA,1,SS34,0.15,https://www.lcsc.com,40 V 3 A LCSC Basic C8678
+C5 C6,10 uF 0805,C_0805_2012Metric,2,CL21A106KAYNNNE,0.05,https://www.lcsc.com,LCSC Basic C15850
+C3 C4,100 nF 0805,C_0805_2012Metric,2,CL21B104KBCNNNC,0.02,https://www.lcsc.com,LCSC Basic C1710
+H1 H2 H3 H4,Bohrung M2,MountingHole_2.2mm_M2,4,gebohrt,0.00,mechanisch,FC-V17: Bohrung auf PCB (0 EUR)

@@ -1,0 +1,9 @@
+Ref,Qty,Value,Footprint,MPN,Hersteller,Bezug
+J1,1,SEAF-20-05.0-S-04-2-A-K-TR,Slab_Samtec:SEAF-20-05.0-S-04-2-A-K-TR,SEAF-20-05.0-S-04-2-A-K-TR,Samtec,DigiKey/Mouser
+J2,1,SEAM-20-02.0-S-04-2-K-TR,Slab_Samtec:SEAM-20-02.0-S-04-2-K-TR,SEAM-20-02.0-S-04-2-K-TR,Samtec,DigiKey/Mouser
+J3,1,UMPS-04-05.5-G-V-S-W-TR,Connector_Samtec_MicroPower:Samtec_UMPS-04-XX.X-X-V-S-W_1x04-1MP_P2.0mm_Socket_WeldTab,UMPS-04-05.5-G-V-S-W-TR,Samtec,DigiKey/Mouser
+J4,0 (DNP),UMPT-04-DNP-OPEN,Connector_Samtec_MicroPower:Samtec_UMPT-04-XX.X-X-V-S-W_1x04-1MP_P2.0mm_Terminal_WeldTab,DNP (+48V nach unten offen),Samtec,nicht bestuecken
+J5,1,XT30PW-M_48V_IN,Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal,XT30PW-M,AMASS,Mouser/TME/LCSC
+D1,1,SMBJ58A,Diode_SMD:D_SMB,SMBJ58A,Littelfuse,Mouser/LCSC
+C1,1,1uF_100V_X7R,Capacitor_SMD:C_0805_2012Metric,CL21B105KCFNNNE,Samsung,Mouser/LCSC
+C2,1,100nF_16V_X7R,Capacitor_SMD:C_0603_1608Metric,CL10B104KO8NNNC,Samsung,Mouser/LCSC

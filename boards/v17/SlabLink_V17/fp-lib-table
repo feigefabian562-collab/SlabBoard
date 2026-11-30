@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Slab_Samtec")(type "KiCad")(uri "${KIPRJMOD}/Slab_Samtec.pretty")(options "")(descr ""))
+)

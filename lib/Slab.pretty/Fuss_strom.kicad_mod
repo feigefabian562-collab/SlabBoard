@@ -1,0 +1,118 @@
+(footprint "Slab:Fuss_strom"
+		(uuid "45f26cc6-045f-499a-84e0-f56a801a978b")
+		(property "Reference" "J1"
+			(at 0 -1.8 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "05711643-1f9f-468c-973d-7e8f401c1883")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "Kontaktflächen strom (ENIG/Hartgold, ohne Lack)"
+			(at 0 1.8 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9f53deac-f5e2-4552-b335-bb55e8224552")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "900630c3-23e4-4c10-aa83-c02a8d5523a2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "460460a8-31a1-488a-9aac-c8f34404c61a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(pad "1" smd circle
+			(at 0 0)
+			(size 2 2)
+			(layers "B.Cu" "B.Mask")
+			(net "GND")
+			(uuid "61a03cb7-0aad-4656-8f7d-5519b2313eff")
+		)
+		(pad "2" smd circle
+			(at 3.6 0)
+			(size 1.6 1.6)
+			(layers "B.Cu" "B.Mask")
+			(net "+48V")
+			(uuid "66006d36-e6c0-4b3e-b2b9-f0912a445a15")
+		)
+		(pad "3" smd circle
+			(at 2.5456 -2.5456)
+			(size 1.6 1.6)
+			(layers "B.Cu" "B.Mask")
+			(net "GND")
+			(uuid "d70b303b-14a9-46e0-999d-9760261682f0")
+		)
+		(pad "4" smd circle
+			(at 0 -3.6)
+			(size 1.6 1.6)
+			(layers "B.Cu" "B.Mask")
+			(net "+48V")
+			(uuid "b4d2a452-d1c5-47f1-a0e2-04f607256c9d")
+		)
+		(pad "5" smd circle
+			(at -2.5456 -2.5456)
+			(size 1.6 1.6)
+			(layers "B.Cu" "B.Mask")
+			(net "GND")
+			(uuid "9c534cd6-65f5-4214-8106-b382203896a3")
+		)
+		(pad "6" smd circle
+			(at -3.6 0)
+			(size 1.6 1.6)
+			(layers "B.Cu" "B.Mask")
+			(net "+48V")
+			(uuid "fcf208fd-d2f5-405c-9484-31d9149368f7")
+		)
+		(pad "7" smd circle
+			(at -2.5456 2.5456)
+			(size 1.6 1.6)
+			(layers "B.Cu" "B.Mask")
+			(net "GND")
+			(uuid "83c80be5-b6c7-417f-84b4-d55651ab9d6c")
+		)
+		(pad "8" smd circle
+			(at 0 3.6)
+			(size 1.6 1.6)
+			(layers "B.Cu" "B.Mask")
+			(net "+48V")
+			(uuid "26a356cf-9b07-40b0-b782-e14eb4726bcb")
+		)
+		(pad "9" smd circle
+			(at 2.5456 2.5456)
+			(size 1.6 1.6)
+			(layers "B.Cu" "B.Mask")
+			(net "GND")
+			(uuid "0e300afa-56a6-4510-ba56-662051cdfad8")
+		)
+		(embedded_fonts no)
+	)

@@ -1,0 +1,8 @@
+* Slab V11 Fail-Safe: 8 x 10 F als 4S2P (5 F), ESR 75 mOhm je Zelle (150 mOhm gesamt), 2,5 V je Zelle,
+* Rueckspeisung ueber Boost (LTC3350) mit 90 %, konstante Last 10 W, Ende bei 3,0 V Boost-Eingang
+C1 cap 0 5 ic=10.0
+R1 cap n1 0.15
+B1 n1 0 I = 10/0.9/max(V(n1),2.5) 
+.tran 5m 40 uic
+.meas tran t_halte WHEN V(n1)=3.05 FALL=1
+.end

@@ -1,0 +1,4 @@
+C:\Program Files\Blender Foundation\Blender 4.4\blender.exe -b --factory-startup -P .\blender\slab_v12_film.py -- .\blender\Slab_V7.glb .\blender\v12 stills 120,300,470,560,780,1000,1120,1360,1590,1700,1760,1900,2000,2200,2500 50 16
+C:\Program Files\Blender Foundation\Blender 4.4\blender.exe -b --factory-startup -P .\blender\slab_v12_film.py -- .\blender\Slab_V7.glb .\blender\v12 stills 140,250,450,495,540,600,700,800,900,1000,1080,1200,1300,1460,1600,1690,1790,1940,2050,2180,2300,2540 50 16
+C:\Program Files\Blender Foundation\Blender 4.4\blender.exe -b --factory-startup -P .\blender\slab_v12_film.py -- .\blender\Slab_V7.glb .\blender\v12 stills 140,450,800,1000,1080,1300,1600,1940,2540 100 48
+C:\Program Files\Blender Foundation\Blender 4.4\blender.exe -b --factory-startup -P .\blender\slab_v12_film.py -- .\blender\Slab_V7.glb .\blender\v12 anim - 100 48 save neu

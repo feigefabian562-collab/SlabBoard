@@ -1,0 +1,25 @@
+* Slab vom Dock abheben: Dock-Schiene (12,6 V nach dem 48-V-Wandler) faellt in 20 us weg,
+* der SlabPack (3S, 11,1 V, 60 mOhm) uebernimmt ueber eine Ideal-Diode (Body-Diode sofort, FET nach ca. 2 us).
+* Last 60 W konstant, 470 uF auf VSYS. Gemessen: tiefste VSYS-Spannung. Grenze der Wandler im Slab: 9,0 V.
+Vdock d0 0 PWL(0 12.6 1m 12.6 1.02m 0)
+Rd d0 d1 5m
+S2 d1 vsys c2 0 SWON
+B2 r2 0 V = (V(d1) > V(vsys) + 0.005) ? 1 : 0
+R2 r2 c2 1k
+C2 c2 0 1n
+Vpack p0 0 11.1
+Rp p0 p1 60m
+Dbody p1 vsys DBODY
+S1 p1 vsys c1 0 SWON
+B1 r1 0 V = (V(p1) > V(vsys) + 0.03) ? 1 : 0
+R1 r1 c1 1k
+C1 c1 0 2n
+Cbulk vsys 0 470u IC=12.6
+Bload vsys 0 I = 60/max(V(vsys), 5)
+.model SWON SW(Ron=0.008 Roff=1e7 Vt=0.5 Vh=0.05)
+.model DBODY D(IS=1e-9 N=1.6 RS=0.01)
+.tran 0.2u 4m 0 0.2u uic
+.meas tran vsys_min MIN V(vsys) FROM=1m TO=4m
+.meas tran vsys_ende FIND V(vsys) AT=3.9m
+.meas tran rueckstrom_dock MAX I(Vdock) FROM=1.05m TO=4m
+.end

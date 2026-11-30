@@ -1,0 +1,41 @@
+{
+ "failsafe_v14_2S25F_1W5.cir": {
+  "t_halte_s": [
+   65.56
+  ],
+  "fehler": []
+ },
+ "failsafe_v14_2S25F_25W.cir": {
+  "t_halte_s": [
+   3.05
+  ],
+  "fehler": []
+ },
+ "Referenz_v12_4S10F_Eaton_s": {
+  "1_5W": 72.7,
+  "25W": 2.8
+ },
+ "Handrechnung_Elko_48V_100uF": {
+  "E_48_36V_J": 0.0504,
+  "t_1_5W_s": 0.03,
+  "t_3W_s": 0.015
+ },
+ "Handrechnung_Elko_48V_470uF": {
+  "E_48_36V_J": 0.2369,
+  "t_1_5W_s": 0.142
+ },
+ "Handrechnung_VSYS_12V_470uF": {
+  "E_12_9V_J": 0.0148,
+  "t_1_5W_s": 0.009
+ },
+ "Handrechnung_LIC_1S_40F": {
+  "E_4_0_3_0V_J": 140.0,
+  "t_1_5W_s": 84.0,
+  "Hinweis_25W": "ESR 0,4 Ohm begrenzt auf S3-Lasten"
+ },
+ "Handrechnung_LiPo_1S_120mAh": {
+  "E_J": 1598.0,
+  "t_1_5W_min": 16.0,
+  "t_25W_s": 57.5
+ }
+}

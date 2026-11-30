@@ -1,0 +1,154 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-08T20:03:07",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "SlabPWR.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [+3V3] von U2 auf F.Cu",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 126.0
+                    },
+                    "uuid": "639b3458-a00c-47b0-a76c-7062453c89f3"
+                },
+                {
+                    "description": "Pad 2 [+3V3] von U2 auf F.Cu",
+                    "pos": {
+                        "x": 150.85,
+                        "y": 126.0
+                    },
+                    "uuid": "9933107a-e62f-430b-92ad-aaf7539b72f2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Leiterbahn [VSYS] auf F.Cu, Länge 23,0000 mm",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 126.0
+                    },
+                    "uuid": "872fd0da-2b02-47d1-84c5-c473959d4755"
+                },
+                {
+                    "description": "Pad 1 [VSYS] von C3 auf F.Cu",
+                    "pos": {
+                        "x": 111.55,
+                        "y": 101.3
+                    },
+                    "uuid": "994cfd41-0742-44d9-8505-0cb0d1b14c63"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze VSYS und SW5V)",
+            "items": [
+                {
+                    "description": "Pad 1 [VSYS] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 118.35,
+                        "y": 104.6
+                    },
+                    "uuid": "5192b55c-c1e2-4862-9362-5a6c80012d5e"
+                },
+                {
+                    "description": "Leiterbahn [SW5V] auf F.Cu, Länge 4,7000 mm",
+                    "pos": {
+                        "x": 120.5,
+                        "y": 106.3
+                    },
+                    "uuid": "fbdb74e6-8369-4a44-924c-e9aeb818cc5a"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Leiterbahn [SW5V] auf F.Cu, Länge 5,9000 mm",
+                    "pos": {
+                        "x": 134.0,
+                        "y": 119.5
+                    },
+                    "uuid": "26ba9833-ba80-442a-a827-1a0545b63f2f"
+                },
+                {
+                    "description": "Leiterbahn [GND] auf F.Cu, Länge 3,2016 mm",
+                    "pos": {
+                        "x": 132.0,
+                        "y": 117.0
+                    },
+                    "uuid": "5b6b3e45-6675-41d2-a640-9937140c64c8"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen",
+            "items": [
+                {
+                    "description": "Leiterbahn [SW5V] auf F.Cu, Länge 4,7000 mm",
+                    "pos": {
+                        "x": 120.5,
+                        "y": 106.3
+                    },
+                    "uuid": "fbdb74e6-8369-4a44-924c-e9aeb818cc5a"
+                },
+                {
+                    "description": "Pad 1 [VSYS] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 118.35,
+                        "y": 104.6
+                    },
+                    "uuid": "5192b55c-c1e2-4862-9362-5a6c80012d5e"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        }
+    ]
+}

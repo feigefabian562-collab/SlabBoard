@@ -1,0 +1,90 @@
+refs,value,footprint,qty,mpn,unit_price_eur,source,note
+C1 C2 C3 C74 C75 C76,22uF 25V,C_1206_3216Metric,6,22uF 25V,1.00,DigiKey/Mouser/LCSC,V22 Verified
+C10,100nF (VDD5),C_0603_1608Metric,1,100nF (VDD5),1.00,DigiKey/Mouser/LCSC,V22 Verified
+C100 C101 C102 C103 C104 C105 C106 C107 C110 C111 C112 C113 C114 C115 C116 C117 C30 C31 C60 C61,220nF 0201,C_0201_0603Metric,20,220nF 0201,1.00,DigiKey/Mouser/LCSC,V22 Verified
+C300 C301 C302 C303 C304 C305 C306 C307,220n 0201 X7R (PCIe TX),C_0201_0603Metric,8,220n 0201 X7R (PCIe TX),1.00,DigiKey/Mouser/LCSC,V22 Verified
+C40 C41 C42 C43,220nF 0201 USB4-TX Dock,C_0201_0603Metric,4,220nF 0201 USB4-TX Dock,1.00,DigiKey/Mouser/LCSC,V22 Verified
+C50 C51 C52 C53,220nF 0201 USB4-TX hinten,C_0201_0603Metric,4,220nF 0201 USB4-TX hinten,1.00,DigiKey/Mouser/LCSC,V22 Verified
+C7,100nF (REGIN),C_0603_1608Metric,1,100nF (REGIN),1.00,DigiKey/Mouser/LCSC,V22 Verified
+C70 C71 C72,10uF 50V,C_1206_3216Metric,3,10uF 50V,1.00,DigiKey/Mouser/LCSC,V22 Verified
+C9,100nF (VCC33),C_0603_1608Metric,1,100nF (VCC33),1.00,DigiKey/Mouser/LCSC,V22 Verified
+D1,SMBJ58A,D_SMB,1,SMBJ58A,1.00,DigiKey/Mouser/LCSC,V22 Verified
+H1 H2,MountingHole_2.7mm_M2.5_Pad_Via,MountingHole_2.7mm_M2.5_Pad_Via,2,MountingHole_2.7mm_M2.5_Pad_Via,1.00,DigiKey/Mouser/LCSC,V22 Verified
+H3 H4 H5 H6,MountingHole_4.3mm_M4,MountingHole_4.3mm_M4,4,MountingHole_4.3mm_M4,1.00,DigiKey/Mouser/LCSC,V22 Verified
+H7 H8,M.2-Halter: M2-Bolzen 2;5 mm Aussen/Innen unten; Mutter oben (Sockel H4.2),MountingHole_2.2mm_M2,2,M.2-Halter: M2-Bolzen 2;5 mm Aus,1.00,DigiKey/Mouser/LCSC,V22 Verified
+H9,Wuerth WA-SMSI M2 1;5 mm SMD (Sockel H3.2),Mounting_Wuerth_WA-SMSI-M2_H1.5mm_9774015243,1,Wuerth WA-SMSI M2 1;5 mm SMD (So,1.00,DigiKey/Mouser/LCSC,V22 Verified
+J1,DDR5 SO-DIMM Kanal A (4;0 mm),Slab_DDR5_SODIMM_262_Amphenol_10157422_B,1,DDR5 SO-DIMM Kanal A (4;0 mm),1.00,DigiKey/Mouser/LCSC,V22 Verified
+J10,USB-A 10G vorn (USBC2),USB_A_Receptacle_XKB_U231-091N-4BLRA00-S,1,USB-A 10G vorn (USBC2),1.00,DigiKey/Mouser/LCSC,V22 Verified
+J11,Kopfhoerer,Jack_3.5mm_CUI_SJ-3524-SMT_Horizontal,1,Kopfhoerer,1.00,DigiKey/Mouser/LCSC,V22 Verified
+J12,USB-A hinten 1 (Hub),USB_A_Receptacle_XKB_U231-091N-4BLRA00-S,1,USB-A hinten 1 (Hub),1.00,DigiKey/Mouser/LCSC,V22 Verified
+J13,USB-A hinten 2 (Hub),USB_A_Receptacle_XKB_U231-091N-4BLRA00-S,1,USB-A hinten 2 (Hub),1.00,DigiKey/Mouser/LCSC,V22 Verified
+J14,USB-A hinten 3 (Hub),USB_A_Receptacle_XKB_U231-091N-4BLRA00-S,1,USB-A hinten 3 (Hub),1.00,DigiKey/Mouser/LCSC,V22 Verified
+J15,HDMI,HDMI_A_Molex_208658-1001_Horizontal,1,HDMI,1.00,DigiKey/Mouser/LCSC,V22 Verified
+J16,RJ45_2p5GbE_MagJack,Slab_RJ45_10G_PH,1,RJ45_2p5GbE_MagJack,1.00,DigiKey/Mouser/LCSC,V22 Verified
+J17,Luefter 3x NF-A4x10 PWM (SMD),JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,1,Luefter 3x NF-A4x10 PWM (SMD),1.00,DigiKey/Mouser/LCSC,V22 Verified
+J18,RTC-Akku,JST_SH_BM02B-SRSS-TB_1x02-1MP_P1.00mm_Vertical,1,RTC-Akku,1.00,DigiKey/Mouser/LCSC,V22 Verified
+J2,DDR5 SO-DIMM Kanal B (8;0 mm),Slab_DDR5_SODIMM_262_Amphenol_10157422_B,1,DDR5 SO-DIMM Kanal B (8;0 mm),1.00,DigiKey/Mouser/LCSC,V22 Verified
+J22,Display-Dock 25-pol (Pogo + 4 Magnete; Gehaeuse),JAE_FF0825SA1_2Rows-25Pins_P0.40mm_Horizontal,1,Display-Dock 25-pol (Pogo + 4 Ma,1.00,DigiKey/Mouser/LCSC,V22 Verified
+J23,Power-Eingang 2x5 (vom PWR-Board),PinHeader_2x05_P2.54mm_Vertical,1,Power-Eingang 2x5 (vom PWR-Board,1.00,DigiKey/Mouser/LCSC,V22 Verified
+J25A,Litze VIN48_DOCK,SolderWirePad_1x01_SMD_2x4mm,1,Litze VIN48_DOCK,1.00,DigiKey/Mouser/LCSC,V22 Verified
+J25B J26B,Litze GND,SolderWirePad_1x01_SMD_2x4mm,2,Litze GND,1.00,DigiKey/Mouser/LCSC,V22 Verified
+J26A,Litze VOUT48_OBEN,SolderWirePad_1x01_SMD_2x4mm,1,Litze VOUT48_OBEN,1.00,DigiKey/Mouser/LCSC,V22 Verified
+J28,SlabLink oben 25-pol. (Platzhalter I-PEX); USB4 #0 zur Deckelleiste,JAE_FF0825SA1_2Rows-25Pins_P0.40mm_Horizontal,1,SlabLink oben 25-pol. (Platzhalt,1.00,DigiKey/Mouser/LCSC,V22 Verified
+J3,OCuLink 4i: PCIe 4.0 x4 von Grafik-Lanes 0-3; Belegung Molex 2021431000 (A=Empfang; B=Senden),Slab_OCuLink_4i_Amphenol_G14A421211112HR,1,OCuLink 4i: PCIe 4.0 x4 von Graf,1.00,DigiKey/Mouser/LCSC,V22 Verified
+J4,M.2 2280 SSD 1 (PCIe 16-19),TE_M.2_M_2x38-1MP_P0.5mm,1,M.2 2280 SSD 1 (PCIe 16-19),1.00,DigiKey/Mouser/LCSC,V22 Verified
+J5,M.2 2280 SSD 2 (PCIe 24-27),TE_M.2_M_2x38-1MP_P0.5mm,1,M.2 2280 SSD 2 (PCIe 24-27),1.00,DigiKey/Mouser/LCSC,V22 Verified
+J6,M.2 2230 WLAN (PCIe 20; USB 2.0 Port 4),TE_M.2_E_2x38-1MP_P0.5mm,1,M.2 2230 WLAN (PCIe 20; USB 2.0 ,1.00,DigiKey/Mouser/LCSC,V22 Verified
+J7,USB-C vorn 10 Gbit/s (VL822 Port 4 ueber HD3SS3220); 5 V/3 A,USB_C_Receptacle_Amphenol_12401610E4-2A,1,USB-C vorn 10 Gbit/s (VL822 Port,1.00,DigiKey/Mouser/LCSC,V22 Verified
+J9,USB-C Strom 140W,USB_C_Receptacle_Amphenol_12401610E4-2A,1,USB-C Strom 140W,1.00,DigiKey/Mouser/LCSC,V22 Verified
+L1,160nH XAL7030-161 Phase 1,L_Coilcraft_XAL7030-161,1,160nH XAL7030-161 Phase 1,1.00,DigiKey/Mouser/LCSC,V22 Verified
+L2,160nH XAL7030-161 Phase 2,L_Coilcraft_XAL7030-161,1,160nH XAL7030-161 Phase 2,1.00,DigiKey/Mouser/LCSC,V22 Verified
+L3,160nH XAL7030-161 Phase 3,L_Coilcraft_XAL7030-161,1,160nH XAL7030-161 Phase 3,1.00,DigiKey/Mouser/LCSC,V22 Verified
+L30,6;8 uH XAL7070 Buck 12 V,L_Coilcraft_XAL7070-XXX,1,6;8 uH XAL7070 Buck 12 V,1.00,DigiKey/Mouser/LCSC,V22 Verified
+L4,160nH XAL7030-161 Phase 4,L_Coilcraft_XAL7030-161,1,160nH XAL7030-161 Phase 4,1.00,DigiKey/Mouser/LCSC,V22 Verified
+L5,160nH XAL7030-161 Phase 5,L_Coilcraft_XAL7030-161,1,160nH XAL7030-161 Phase 5,1.00,DigiKey/Mouser/LCSC,V22 Verified
+L6,160nH XAL7030-161 Phase 6,L_Coilcraft_XAL7030-161,1,160nH XAL7030-161 Phase 6,1.00,DigiKey/Mouser/LCSC,V22 Verified
+M1,SSD-Karte 1,Slab_M2_2280_Card,1,SSD-Karte 1,1.00,DigiKey/Mouser/LCSC,V22 Verified
+M2,SSD-Karte 2,Slab_M2_2280_Card,1,SSD-Karte 2,1.00,DigiKey/Mouser/LCSC,V22 Verified
+M3,WLAN-Karte,Slab_M2_2230_Card,1,WLAN-Karte,1.00,DigiKey/Mouser/LCSC,V22 Verified
+Q1 Q2 Q3 Q4 Q5 Q6,TDA21570AUMA1,Slab_PowerStage_5x6_PH,6,TDA21570AUMA1,1.00,DigiKey/Mouser/LCSC,V22 Verified
+Q16,J9-VBUS-Schalter fuer AP33772S; N-MOS 40V,Vishay_PowerPAK_1212-8_Single,1,J9-VBUS-Schalter fuer AP33772S; ,1.00,DigiKey/Mouser/LCSC,V22 Verified
+Q30,N-MOS 80 V Buck oben,Vishay_PowerPAK_1212-8_Single,1,N-MOS 80 V Buck oben,1.00,DigiKey/Mouser/LCSC,V22 Verified
+Q31,N-MOS 80 V Buck unten,Vishay_PowerPAK_1212-8_Single,1,N-MOS 80 V Buck unten,1.00,DigiKey/Mouser/LCSC,V22 Verified
+Q32,N-MOS 80 V Ideal-Diode Dock,Vishay_PowerPAK_1212-8_Single,1,N-MOS 80 V Ideal-Diode Dock,1.00,DigiKey/Mouser/LCSC,V22 Verified
+Q33,N-MOS 40 V Ideal-Diode USB-C,Vishay_PowerPAK_1212-8_Single,1,N-MOS 40 V Ideal-Diode USB-C,1.00,DigiKey/Mouser/LCSC,V22 Verified
+R1,5mR Eingangsstrom,R_2512_6332Metric,1,5mR Eingangsstrom,1.00,DigiKey/Mouser/LCSC,V22 Verified
+R10,200k (DIR-Pull-up),R_0603_1608Metric,1,200k (DIR-Pull-up),1.00,DigiKey/Mouser/LCSC,V22 Verified
+R11,900k (VBUS_DET),R_0603_1608Metric,1,900k (VBUS_DET),1.00,DigiKey/Mouser/LCSC,V22 Verified
+R300 R301,10k Pull-up,R_0603_1608Metric,2,10k Pull-up,1.00,DigiKey/Mouser/LCSC,V22 Verified
+R4,33k2 1% (ILIM 3 A),R_0603_1608Metric,1,33k2 1% (ILIM 3 A),1.00,DigiKey/Mouser/LCSC,V22 Verified
+R5,100k (FAULT-Pull-up),R_0603_1608Metric,1,100k (FAULT-Pull-up),1.00,DigiKey/Mouser/LCSC,V22 Verified
+R8,10k (SCL-Pull-up),R_0603_1608Metric,1,10k (SCL-Pull-up),1.00,DigiKey/Mouser/LCSC,V22 Verified
+R9,10k (SDA-Pull-up),R_0603_1608Metric,1,10k (SDA-Pull-up),1.00,DigiKey/Mouser/LCSC,V22 Verified
+SW1,Einschalter,SW_SPST_EVQP7A,1,Einschalter,1.00,DigiKey/Mouser/LCSC,V22 Verified
+TP1,VDDCR,TestPoint_Pad_D1.5mm,1,VDDCR,1.00,DigiKey/Mouser/LCSC,V22 Verified
+TP2,VDDCR_SOC,TestPoint_Pad_D1.5mm,1,VDDCR_SOC,1.00,DigiKey/Mouser/LCSC,V22 Verified
+TP3,VDDIO_MEM_S3,TestPoint_Pad_D1.5mm,1,VDDIO_MEM_S3,1.00,DigiKey/Mouser/LCSC,V22 Verified
+TP4,VDD_MISC,TestPoint_Pad_D1.5mm,1,VDD_MISC,1.00,DigiKey/Mouser/LCSC,V22 Verified
+TP5,+3V3,TestPoint_Pad_D1.5mm,1,+3V3,1.00,DigiKey/Mouser/LCSC,V22 Verified
+TP6,+5V,TestPoint_Pad_D1.5mm,1,+5V,1.00,DigiKey/Mouser/LCSC,V22 Verified
+TP7,VBUS_IN,TestPoint_Pad_D1.5mm,1,VBUS_IN,1.00,DigiKey/Mouser/LCSC,V22 Verified
+TP8,GND,TestPoint_Pad_D1.5mm,1,GND,1.00,DigiKey/Mouser/LCSC,V22 Verified
+TP9,VSYS,TestPoint_Pad_D1.5mm,1,VSYS,1.00,DigiKey/Mouser/LCSC,V22 Verified
+U1,AM5 LGA1718 - Ryzen 7 PRO 8700GE,AM5_LGA1718,1,AM5 LGA1718 - Ryzen 7 PRO 8700GE,1.00,DigiKey/Mouser/LCSC,V22 Verified
+U12,RTL8125BG-CG,Slab_IC_9x9_PH,1,RTL8125BG-CG,1.00,DigiKey/Mouser/LCSC,V22 Verified
+U13,TPS65994AD USB4-PD (Dock J22 + hinten),VQFN-48-1EP_6x6mm_P0.4mm_EP4.1x4.1mm,1,TPS65994AD USB4-PD (Dock J22 + h,1.00,DigiKey/Mouser/LCSC,V22 Verified
+U2,XDPE19283B0000XUMA1,VQFN-40-1EP_5x5mm_P0.4mm_EP3.5x3.5mm,1,XDPE19283B0000XUMA1,1.00,DigiKey/Mouser/LCSC,V22 Verified
+U22,TPS2556 5-V-Schalter vorn; Strombegrenzung 3 A (15 W),Texas_DRB0008A,1,TPS2556 5-V-Schalter vorn; Strom,1.00,DigiKey/Mouser/LCSC,V22 Verified
+U24,HD3SS3220 USB-C vorn: CC-Logik; VCONN; 10-Gbit/s-Weiche (Pinbelegung mit Schaltplan),Texas_RNH0030A_WQFN-30-1EP_2.5x4.5mm_P0.4mm_EP1.2x3.2mm,1,HD3SS3220 USB-C vorn: CC-Logik; ,1.00,DigiKey/Mouser/LCSC,V22 Verified
+U3,USB5744-I/2G,QFN-76-1EP_9x9mm_P0.4mm_EP5.81x6.31mm,1,USB5744-I/2G,1.00,DigiKey/Mouser/LCSC,V22 Verified
+U30,LM5148 Buck-Regler 15-60 V auf 12 V (Gehäuse im Schaltplan prüfen),Texas_RGP0020H_VQFN-20-1EP_4x4mm_P0.5mm_EP2.4x2.4mm,1,LM5148 Buck-Regler 15-60 V auf 1,1.00,DigiKey/Mouser/LCSC,V22 Verified
+U31,LM74700 Ideal-Diode 48 V Dock (Platzhalter-Pinbelegung),SOT-23-6,1,LM74700 Ideal-Diode 48 V Dock (P,1.00,DigiKey/Mouser/LCSC,V22 Verified
+U32,LM74700 Ideal-Diode USB-C J9 (Platzhalter-Pinbelegung),SOT-23-6,1,LM74700 Ideal-Diode USB-C J9 (Pl,1.00,DigiKey/Mouser/LCSC,V22 Verified
+U33,TPS1663 eFuse 60 V/6 A; 48 V nach oben (Gehäuse prüfen),QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm,1,TPS1663 eFuse 60 V/6 A; 48 V nac,1.00,DigiKey/Mouser/LCSC,V22 Verified
+U4,TDP2004 HDMI-Redriver,Texas_RNQ0040A_WQFN-40-1EP_6x4mm_P0.4mm_EP4.7x2.7mm,1,TDP2004 HDMI-Redriver,1.00,DigiKey/Mouser/LCSC,V22 Verified
+U5,W25Q256JWEIQ,WSON-8-1EP_8x6mm_P1.27mm_EP3.4x4.3mm,1,W25Q256JWEIQ,2.50,DigiKey/Mouser/LCSC,V25 Rev-B Verified (Winbond 256Mbit 1.8V WSON-8 8x6mm)
+U6,RP2040_EC,Slab_IC_10x10_PH,1,RP2040_EC,1.00,DigiKey/Mouser/LCSC,V22 Verified
+U7,ALC256-CG,QFN-48-1EP_6x6mm_P0.4mm_EP4.6x4.6mm,1,ALC256-CG,1.00,DigiKey/Mouser/LCSC,V22 Verified
+U8,AP33772S PD-Senke mit I2C (W-QFN4040-24; EP pruefen),QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm,1,AP33772S PD-Senke mit I2C (W-QFN,1.00,DigiKey/Mouser/LCSC,V22 Verified
+Y1,48MHz,Crystal_SMD_3225-4Pin_3.2x2.5mm,1,48MHz,1.00,DigiKey/Mouser/LCSC,V22 Verified
+Y2,32;768kHz,Crystal_SMD_2012-2Pin_2.0x1.2mm,1,32;768kHz,1.00,DigiKey/Mouser/LCSC,V22 Verified

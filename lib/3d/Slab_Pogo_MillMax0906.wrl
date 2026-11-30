@@ -1,0 +1,6 @@
+#VRML V2.0 utf8
+# Mill-Max 0906 Federstift (vereinfacht) fuer Slab V13
+Transform { translation 0 0 0.0886 rotation 1 0 0 1.5708 children [ Shape { appearance Appearance { material Material { diffuseColor 0.78 0.60 0.22 specularColor 0.9 0.8 0.5 shininess 0.6 } } geometry Cylinder { radius 0.3602 height 0.1772 } } ] }
+Transform { translation 0 0 0.8760 rotation 1 0 0 1.5708 children [ Shape { appearance Appearance { material Material { diffuseColor 0.78 0.60 0.22 specularColor 0.9 0.8 0.5 shininess 0.6 } } geometry Cylinder { radius 0.2756 height 1.3976 } } ] }
+Transform { translation 0 0 1.7421 rotation 1 0 0 1.5708 children [ Shape { appearance Appearance { material Material { diffuseColor 0.78 0.60 0.22 specularColor 0.9 0.8 0.5 shininess 0.6 } } geometry Cylinder { radius 0.2106 height 0.3346 } } ] }
+Transform { translation 0 0 1.9094 children [ Shape { appearance Appearance { material Material { diffuseColor 0.78 0.60 0.22 specularColor 0.9 0.8 0.5 shininess 0.6 } } geometry Sphere { radius 0.2106 } } ] }

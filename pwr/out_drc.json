@@ -1,0 +1,905 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-08T19:50:32",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "SlabPWR.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Leiterbahn [+5V] auf F.Cu, Länge 4,8550 mm",
+                    "pos": {
+                        "x": 105.495,
+                        "y": 109.7
+                    },
+                    "uuid": "2de5d855-35db-4fc0-814e-184f457e0199"
+                },
+                {
+                    "description": "Leiterbahn [+5V] auf F.Cu, Länge 11,3385 mm",
+                    "pos": {
+                        "x": 137.3,
+                        "y": 108.0
+                    },
+                    "uuid": "47d632d5-c855-4d5a-9231-271e8e3563ca"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze GND und VSYS)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] von C3 auf F.Cu",
+                    "pos": {
+                        "x": 111.95,
+                        "y": 104.0
+                    },
+                    "uuid": "40f1b47c-b6cc-4a90-9b19-3afd898ae208"
+                },
+                {
+                    "description": "Pad 1 [VSYS] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 110.35,
+                        "y": 104.6
+                    },
+                    "uuid": "5dee4921-dff2-4f0a-8ce8-bf99c0919969"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Freiraum-Verstoß ( Freiraum 0,2000 mm; tatsächlich 0,0428 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [VSYS] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 110.35,
+                        "y": 104.6
+                    },
+                    "uuid": "5dee4921-dff2-4f0a-8ce8-bf99c0919969"
+                },
+                {
+                    "description": "Pad MP [<no net>] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 106.635,
+                        "y": 105.605
+                    },
+                    "uuid": "bc67d4cd-0356-4534-afd2-bb780cb1e028"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Freiraum-Verstoß ( Freiraum 0,2000 mm; tatsächlich 0,0000 mm)",
+            "items": [
+                {
+                    "description": "Pad MP [<no net>] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 106.635,
+                        "y": 105.605
+                    },
+                    "uuid": "bc67d4cd-0356-4534-afd2-bb780cb1e028"
+                },
+                {
+                    "description": "Pad 2 [SW5V] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 110.35,
+                        "y": 106.3
+                    },
+                    "uuid": "bd6eee2c-f4df-48b0-bc88-14119f862dc8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 117.5
+                    },
+                    "uuid": "0a07a081-d516-4cdc-adb8-59d1bb522f1e"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 108.0
+                    },
+                    "uuid": "6e022d58-ffac-4c56-884d-d0950858cfbd"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 117.5
+                    },
+                    "uuid": "0a07a081-d516-4cdc-adb8-59d1bb522f1e"
+                },
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 109.0,
+                        "y": 127.0
+                    },
+                    "uuid": "c25ea517-44ac-466f-bd7b-5fe8ac4eb00c"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 108.0
+                    },
+                    "uuid": "6e022d58-ffac-4c56-884d-d0950858cfbd"
+                },
+                {
+                    "description": "Footprint C3",
+                    "pos": {
+                        "x": 111.0,
+                        "y": 104.0
+                    },
+                    "uuid": "b383a56b-4cde-4972-8454-37f555be3fc3"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Platinenkanten-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zum Rand Freiraum 0,5000 mm; tatsächlich 0,1400 mm)",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 135.0
+                    },
+                    "uuid": "5c0d743c-a7f0-4107-9bf3-b9e5bea47767"
+                },
+                {
+                    "description": "Leiterbahn [VSYS] auf F.Cu, Länge 5,1344 mm",
+                    "pos": {
+                        "x": 100.64,
+                        "y": 126.5
+                    },
+                    "uuid": "2578c33a-0d63-42e2-a86e-d7f7e1988a12"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Platinenkanten-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zum Rand Freiraum 0,5000 mm; tatsächlich 0,1400 mm)",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 135.0
+                    },
+                    "uuid": "5c0d743c-a7f0-4107-9bf3-b9e5bea47767"
+                },
+                {
+                    "description": "Leiterbahn [VSYS] auf F.Cu, Länge 2,0000 mm",
+                    "pos": {
+                        "x": 100.64,
+                        "y": 124.5
+                    },
+                    "uuid": "95b3d7c7-b974-47ae-a73a-80c4cdc84e64"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Platinenkanten-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zum Rand Freiraum 0,5000 mm; tatsächlich 0,1400 mm)",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 135.0
+                    },
+                    "uuid": "5c0d743c-a7f0-4107-9bf3-b9e5bea47767"
+                },
+                {
+                    "description": "Leiterbahn [+5V] auf F.Cu, Länge 4,8550 mm",
+                    "pos": {
+                        "x": 100.64,
+                        "y": 118.5
+                    },
+                    "uuid": "7a8a4d52-44fc-46ed-926a-233fae8dd2b5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Platinenkanten-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zum Rand Freiraum 0,5000 mm; tatsächlich 0,1400 mm)",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 135.0
+                    },
+                    "uuid": "5c0d743c-a7f0-4107-9bf3-b9e5bea47767"
+                },
+                {
+                    "description": "Leiterbahn [+5V] auf F.Cu, Länge 2,0000 mm",
+                    "pos": {
+                        "x": 100.64,
+                        "y": 116.5
+                    },
+                    "uuid": "f4284f7b-0650-465e-8e6a-475761ccc27d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Platinenkanten-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zum Rand Freiraum 0,5000 mm; tatsächlich 0,1400 mm)",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 135.0
+                    },
+                    "uuid": "5c0d743c-a7f0-4107-9bf3-b9e5bea47767"
+                },
+                {
+                    "description": "Leiterbahn [+3V3] auf F.Cu, Länge 2,0000 mm",
+                    "pos": {
+                        "x": 100.64,
+                        "y": 112.5
+                    },
+                    "uuid": "43c6bd1e-4b3b-420a-bc96-44e487d06772"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Platinenkanten-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zum Rand Freiraum 0,5000 mm; tatsächlich 0,1400 mm)",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 135.0
+                    },
+                    "uuid": "5c0d743c-a7f0-4107-9bf3-b9e5bea47767"
+                },
+                {
+                    "description": "Leiterbahn [+3V3] auf F.Cu, Länge 1,5000 mm",
+                    "pos": {
+                        "x": 100.64,
+                        "y": 114.5
+                    },
+                    "uuid": "d6f4b160-d555-438e-a316-92700458835c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Platinenkanten-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zum Rand Freiraum 0,5000 mm; tatsächlich 0,0000 mm)",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 135.0
+                    },
+                    "uuid": "5c0d743c-a7f0-4107-9bf3-b9e5bea47767"
+                },
+                {
+                    "description": "Pad 1 [VSYS] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 100.64,
+                        "y": 126.5
+                    },
+                    "uuid": "62b2141a-0916-4669-9150-4569fb46f8c4"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Platinenkanten-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zum Rand Freiraum 0,5000 mm; tatsächlich 0,0000 mm)",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 135.0
+                    },
+                    "uuid": "5c0d743c-a7f0-4107-9bf3-b9e5bea47767"
+                },
+                {
+                    "description": "Pad 2 [VSYS] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 100.64,
+                        "y": 124.5
+                    },
+                    "uuid": "e197b017-32ef-43de-b1d2-3c7f68154d52"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Platinenkanten-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zum Rand Freiraum 0,5000 mm; tatsächlich 0,0000 mm)",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 135.0
+                    },
+                    "uuid": "5c0d743c-a7f0-4107-9bf3-b9e5bea47767"
+                },
+                {
+                    "description": "Pad 3 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 100.64,
+                        "y": 122.5
+                    },
+                    "uuid": "3cd28c93-8196-43ff-8f5f-f08f83b79209"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Platinenkanten-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zum Rand Freiraum 0,5000 mm; tatsächlich 0,0000 mm)",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 135.0
+                    },
+                    "uuid": "5c0d743c-a7f0-4107-9bf3-b9e5bea47767"
+                },
+                {
+                    "description": "Pad 4 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 100.64,
+                        "y": 120.5
+                    },
+                    "uuid": "ed5aa2ae-2cda-4c82-9cb6-4d2801a5ec23"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Platinenkanten-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zum Rand Freiraum 0,5000 mm; tatsächlich 0,0000 mm)",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 135.0
+                    },
+                    "uuid": "5c0d743c-a7f0-4107-9bf3-b9e5bea47767"
+                },
+                {
+                    "description": "Pad 5 [+5V] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 100.64,
+                        "y": 118.5
+                    },
+                    "uuid": "a0b3946f-bfdd-4c6d-8484-2753efcf7afd"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Platinenkanten-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zum Rand Freiraum 0,5000 mm; tatsächlich 0,0000 mm)",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 135.0
+                    },
+                    "uuid": "5c0d743c-a7f0-4107-9bf3-b9e5bea47767"
+                },
+                {
+                    "description": "Pad 6 [+5V] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 100.64,
+                        "y": 116.5
+                    },
+                    "uuid": "e15a839e-dedd-4c91-bed5-72ffdb06d7f0"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Platinenkanten-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zum Rand Freiraum 0,5000 mm; tatsächlich 0,0000 mm)",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 135.0
+                    },
+                    "uuid": "5c0d743c-a7f0-4107-9bf3-b9e5bea47767"
+                },
+                {
+                    "description": "Pad 7 [+3V3] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 100.64,
+                        "y": 114.5
+                    },
+                    "uuid": "549977c2-fcc9-4be9-8da8-df2050a19365"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Platinenkanten-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zum Rand Freiraum 0,5000 mm; tatsächlich 0,0000 mm)",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 135.0
+                    },
+                    "uuid": "5c0d743c-a7f0-4107-9bf3-b9e5bea47767"
+                },
+                {
+                    "description": "Pad 8 [+3V3] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 100.64,
+                        "y": 112.5
+                    },
+                    "uuid": "e8e18e6e-7e39-4b0c-93fb-65a840a45d19"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Platinenkanten-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zum Rand Freiraum 0,5000 mm; tatsächlich 0,0000 mm)",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 135.0
+                    },
+                    "uuid": "5c0d743c-a7f0-4107-9bf3-b9e5bea47767"
+                },
+                {
+                    "description": "Pad 9 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 100.64,
+                        "y": 110.5
+                    },
+                    "uuid": "9c1e13e8-6584-4860-b44b-e67022f4bd54"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Platinenkanten-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zum Rand Freiraum 0,5000 mm; tatsächlich 0,0000 mm)",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 135.0
+                    },
+                    "uuid": "5c0d743c-a7f0-4107-9bf3-b9e5bea47767"
+                },
+                {
+                    "description": "Pad 10 [GND] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 100.64,
+                        "y": 108.5
+                    },
+                    "uuid": "a504b70f-e2bc-41b3-a90a-9de5ce2f4841"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen",
+            "items": [
+                {
+                    "description": "Pad MP [<no net>] von J1 auf F.Cu",
+                    "pos": {
+                        "x": 106.635,
+                        "y": 105.605
+                    },
+                    "uuid": "bc67d4cd-0356-4534-afd2-bb780cb1e028"
+                },
+                {
+                    "description": "Pad 2 [SW5V] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 110.35,
+                        "y": 106.3
+                    },
+                    "uuid": "bd6eee2c-f4df-48b0-bc88-14119f862dc8"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen",
+            "items": [
+                {
+                    "description": "Pad 1 [VSYS] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 110.35,
+                        "y": 104.6
+                    },
+                    "uuid": "5dee4921-dff2-4f0a-8ce8-bf99c0919969"
+                },
+                {
+                    "description": "Pad 2 [GND] von C3 auf F.Cu",
+                    "pos": {
+                        "x": 111.95,
+                        "y": 104.0
+                    },
+                    "uuid": "40f1b47c-b6cc-4a90-9b19-3afd898ae208"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone [GND] auf B.Cu, Priorität 0",
+                    "pos": {
+                        "x": 100.5,
+                        "y": 100.5
+                    },
+                    "uuid": "37cb825f-7a2a-4517-b5bc-1d0fd749f594"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 135.0
+                    },
+                    "uuid": "5c0d743c-a7f0-4107-9bf3-b9e5bea47767"
+                },
+                {
+                    "description": "Abschnitt von J1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 100.455,
+                        "y": 127.31
+                    },
+                    "uuid": "9fe1ab7c-7088-43f8-9c02-4d506f461c74"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon von U1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 110.35,
+                        "y": 103.79
+                    },
+                    "uuid": "36998c47-b83f-465e-a2d4-ee684c134492"
+                },
+                {
+                    "description": "Abschnitt von C3 auf F.Silkscreen",
+                    "pos": {
+                        "x": 110.738748,
+                        "y": 103.265
+                    },
+                    "uuid": "c2b88e30-947f-4b63-8d92-1214bf0545a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Abschnitt von J1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 104.925,
+                        "y": 129.585
+                    },
+                    "uuid": "92b9da1f-1ada-45d7-ab83-ed6bc96ef4fc"
+                },
+                {
+                    "description": "Referenzfeld von H3",
+                    "pos": {
+                        "x": 102.5,
+                        "y": 129.35
+                    },
+                    "uuid": "a531a384-3ccc-4948-a879-1b5cbfde1e5f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Abschnitt von J1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 104.925,
+                        "y": 129.585
+                    },
+                    "uuid": "92b9da1f-1ada-45d7-ab83-ed6bc96ef4fc"
+                },
+                {
+                    "description": "Abschnitt von C1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 104.74,
+                        "y": 130.195563
+                    },
+                    "uuid": "ee6e20d8-c6ea-4960-851e-b021d452303b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Abschnitt von C1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 105.804437,
+                        "y": 122.74
+                    },
+                    "uuid": "29df1033-29fe-494f-ada1-c12a1c8e5723"
+                },
+                {
+                    "description": "Abschnitt von J1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 106.275,
+                        "y": 127.59
+                    },
+                    "uuid": "73a59af5-e9b0-4c70-921a-88a0961496e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Abschnitt von J1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 106.275,
+                        "y": 107.41
+                    },
+                    "uuid": "825bd2de-8af9-4ce6-88fc-a7f7c5f101ad"
+                },
+                {
+                    "description": "Pad 3 [GND] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 110.35,
+                        "y": 108.0
+                    },
+                    "uuid": "55420a70-6893-474a-a5ef-94fb25ec537f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Abschnitt von J1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 108.275,
+                        "y": 107.41
+                    },
+                    "uuid": "0006b182-13d9-4895-88d6-566e15c39ff7"
+                },
+                {
+                    "description": "Pad 2 [SW5V] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 110.35,
+                        "y": 106.3
+                    },
+                    "uuid": "bd6eee2c-f4df-48b0-bc88-14119f862dc8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Abschnitt von J1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 108.275,
+                        "y": 107.41
+                    },
+                    "uuid": "0006b182-13d9-4895-88d6-566e15c39ff7"
+                },
+                {
+                    "description": "Pad 3 [GND] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 110.35,
+                        "y": 108.0
+                    },
+                    "uuid": "55420a70-6893-474a-a5ef-94fb25ec537f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Polygon von U1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 110.35,
+                        "y": 103.79
+                    },
+                    "uuid": "36998c47-b83f-465e-a2d4-ee684c134492"
+                },
+                {
+                    "description": "Pad 1 [VSYS] von C3 auf F.Cu",
+                    "pos": {
+                        "x": 110.05,
+                        "y": 104.0
+                    },
+                    "uuid": "33f5e353-c9de-408e-b800-30525f882312"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Abschnitt von C3 auf F.Silkscreen",
+                    "pos": {
+                        "x": 110.738748,
+                        "y": 104.735
+                    },
+                    "uuid": "2cd69cd7-5f40-48f3-abee-84f7fff1e399"
+                },
+                {
+                    "description": "Pad 1 [VSYS] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 110.35,
+                        "y": 104.6
+                    },
+                    "uuid": "5dee4921-dff2-4f0a-8ce8-bf99c0919969"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Abschnitt von J1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 106.275,
+                        "y": 127.59
+                    },
+                    "uuid": "73a59af5-e9b0-4c70-921a-88a0961496e0"
+                },
+                {
+                    "description": "Pad 1 [VSYS] von C1 auf F.Cu",
+                    "pos": {
+                        "x": 105.75,
+                        "y": 127.0
+                    },
+                    "uuid": "ca3c26f8-814a-43de-b161-816b1b05cbb1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Abschnitt von J1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 108.275,
+                        "y": 127.59
+                    },
+                    "uuid": "6ad94d55-29af-4864-9a02-15df7aa38e99"
+                },
+                {
+                    "description": "Pad 1 [VSYS] von C1 auf F.Cu",
+                    "pos": {
+                        "x": 105.75,
+                        "y": 127.0
+                    },
+                    "uuid": "ca3c26f8-814a-43de-b161-816b1b05cbb1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

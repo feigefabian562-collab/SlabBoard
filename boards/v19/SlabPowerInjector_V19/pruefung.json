@@ -1,0 +1,12 @@
+{
+  "datum": "2026-11-28",
+  "name": "SlabPowerInjector_V19",
+  "erc_errors": 348,
+  "erc_warnings": 368,
+  "drc_viol": 23,
+  "drc_unc": 0,
+  "drc_parity": 184,
+  "drclite_viol": 10,
+  "drclite_open": {},
+  "drclite_zones": {}
+}

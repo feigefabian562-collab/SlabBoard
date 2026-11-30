@@ -1,0 +1,239 @@
+{
+ "drc_top_refs_SlabBoard.kicad_pcb": [
+  [
+   "U34",
+   50
+  ],
+  [
+   "U35",
+   50
+  ],
+  [
+   "U33",
+   46
+  ],
+  [
+   "J24",
+   38
+  ],
+  [
+   "J28",
+   28
+  ],
+  [
+   "U30",
+   27
+  ],
+  [
+   "Q31",
+   14
+  ],
+  [
+   "U32",
+   11
+  ],
+  [
+   "U31",
+   10
+  ],
+  [
+   "Q33",
+   10
+  ],
+  [
+   "Q32",
+   10
+  ],
+  [
+   "Q30",
+   10
+  ],
+  [
+   "L30",
+   4
+  ]
+ ],
+ "drc_SlabBoard.kicad_pcb": {
+  "rc": 0,
+  "violations": 313,
+  "unconnected": 425,
+  "types": {
+   "error/clearance": 157,
+   "error/solder_mask_bridge": 155,
+   "warning/isolated_copper": 1
+  }
+ },
+ "drc_top_refs_pcb\\SlabBoard_v9a.kicad_pcb": [
+  [
+   "U1",
+   244
+  ],
+  [
+   "J9",
+   4
+  ],
+  [
+   "J7",
+   4
+  ],
+  [
+   "U22",
+   4
+  ],
+  [
+   "R12",
+   2
+  ],
+  [
+   "Y28",
+   2
+  ],
+  [
+   "Y9",
+   2
+  ],
+  [
+   "R10",
+   2
+  ],
+  [
+   "C100",
+   1
+  ],
+  [
+   "C117",
+   1
+  ],
+  [
+   "J22",
+   1
+  ],
+  [
+   "R27",
+   1
+  ],
+  [
+   "L22",
+   1
+  ],
+  [
+   "L31",
+   1
+  ],
+  [
+   "U23",
+   1
+  ],
+  [
+   "R29",
+   1
+  ],
+  [
+   "Y26",
+   1
+  ],
+  [
+   "U25",
+   1
+  ],
+  [
+   "Y24",
+   1
+  ],
+  [
+   "U15",
+   1
+  ],
+  [
+   "Y11",
+   1
+  ],
+  [
+   "U12",
+   1
+  ],
+  [
+   "U30",
+   1
+  ],
+  [
+   "U27",
+   1
+  ],
+  [
+   "Y22",
+   1
+  ]
+ ],
+ "drc_pcb\\SlabBoard_v9a.kicad_pcb": {
+  "rc": 0,
+  "violations": 1114,
+  "unconnected": 416,
+  "types": {
+   "error/clearance": 499,
+   "error/hole_clearance": 199,
+   "error/drill_out_of_range": 199,
+   "error/via_diameter": 199,
+   "error/track_width": 10,
+   "error/copper_edge_clearance": 4,
+   "warning/lib_footprint_issues": 3,
+   "warning/isolated_copper": 1
+  }
+ },
+ "render_help": "ok",
+ "render": [
+  [
+   1,
+   "Unknown argument: -35,0,20\nUsage: render [--help] [--output OUTPUT_FILE] [--define-var KEY=VALUE] [--width WIDTH] [--height HEIGHT] [--side SIDE] [--background BG] [--quality QUALITY] [--preset PRESET] [--floor] [--perspective] [--zoom ZOOM] [--pan VECTOR] [--pivot PIVOT] [--rotate ANGLES] [--light-top COLOR] [--light-bottom COLOR] [--light-side COLOR] [--light-camera COLOR] [--light-side-elevation ANGLE] INPUT_FILE\n\nRenders the PCB in 3D view to PNG or JPEG image\n\nPositional arguments:\n  INPUT_FILE              Input file \n\nOptional arguments:\n  -h, --help              Shows help message and exits \n  -o, --output            Output file [nargs=0..1] [default: \"\"]\n  -D, --define-var        Overrides or adds project variables, can be used multiple times to declare multiple variables.\n                          Use in the format of '--define-var key=value' or '-D key=value' [nargs=0..1] [default: {}]\n  -w, --width             Image width [nargs=0..1] [default: 1600]\n  -h, --height            Image height [nargs=0..1] [default: 900]\n  --side                  Render from side. Options: top, bottom, left, right, front, back [nargs=0..1] [default: \"top\"]\n  --background            Image background. Options: default, transparent, opaque. Default: transparent for PNG, opaque for JPEG [nargs=0..1] [default: \"\"]\n  --quality               Render quality. Options: basic, high, user [nargs=0..1] [default: \"basic\"]\n  --preset                Color preset. Options: follow_pcb_editor, follow_plot_settings, legacy_preset_flag, ... [nargs=0..1] [default: \"follow_plot_settings\"]\n  --floor                 Enables floor, shadows and post-processing, even if disabled in quality preset \n  --perspective           Use perspective projection instead of orthogonal \n  --zoom                  Camera zoom [nargs=0..1] [default: 1]\n  --pan                   Pan camera, format 'X,Y,Z' e.g.: '3,0,0' [nargs=0..1] [default: \"\"]\n  --pivot                 Set pivot point relative to the board center in centimeters, format 'X,Y,Z' e.g.: '-10,2,0' [nargs=0..1] [default: \"\"]\n  --rotate                Rotate board, format 'X,Y,Z' e.g.: '-45,0,45' for isometric view [nargs=0..1] [default: \"\"]\n  --light-top             Top light intensity, format 'R,G,B' or a single number, range: 0-1 [nargs=0..1] [default: \"\"]\n  --light-bottom          Bottom light intensity, format 'R,G,B' or a single number, range: 0-1 [nargs=0..1] [default: \"\"]\n  --light-side            Side lights intensity, format 'R,G,B' or a single number, range: 0-1 [nargs=0..1] [default: \"\"]\n  --light-camera          Camera light intensity, format 'R,G,B' or a single number, range: 0-1 [nargs=0..1] [default: \"\"]\n  --light-side-elevation  Side lights elevation angle in degrees, range: 0-90 [nargs=0..1] [default: 60]\n"
+  ],
+  [
+   0,
+   "Lade ...\nPlatinenumriss erstellen\n\nLagen erstellen\nLeiterbahnen und Durchkontaktierungen erstellen\nZonen erstellen\nTechnische Lagen erstellen\nTechnische Lage 11 erstellen\nTechnische Lage 9 erstellen\nTechnische Lage 15 erstellen\nTechnische Lage 13 erstellen\nTechnische Lage 7 erstellen\nTechnische Lage 5 erstellen\nTechnische Lage 3 erstellen\nTechnische Lage 1 erstellen\nTechnische Lage 17 erstellen\nTechnische Lage 19 erstellen\nTechnische Lage 21 erstellen\nTechnische Lage 23 erstellen\nTechnische Lage 39 erstellen\nTechnische Lage 41 erstellen\nTechnische Lage 43 erstellen\nTechnische Lage 45 erstellen\nTechnische Lage 47 erstellen\nTechnische Lage 49 erstellen\nTechnische Lage 51 erstellen\nTechnische Lage 53 erstellen\nTechnische Lage 55 erstellen\nTechnische Lage 57 erstellen\nTechnische Lage 59 erstellen\nTechnische Lage 61 erstellen\nTechnische Lage 63 erstellen\nTechnische Lage 65 erstellen\nTechnische Lage 67 erstellen\nTechnische Lage 69 erstellen\nTechnische Lage 71 erstellen\nTechnische Lage 73 erstellen\nTechnische Lage 75 erstellen\nTechnische Lage 77 erstellen\nTechnische Lage 79 erstellen\nTechnische Lage 81 erstellen\nTechnische Lage 83 erstellen\nTechnische Lage 85 erstellen\nTechnische Lage 87 erstellen\nTechnische Lage 89 erstellen\nTechnische Lage 91 erstellen\nTechnische Lage 93 erstellen\nTechnische Lage 95 erstellen\nTechnische Lage 97 erstellen\nTechnische Lage 99 erstellen\nTechnische Lage 101 erstellen\nTechnische Lage 103 erstellen\nTechnische Lage 105 erstellen\nTechnische Lage 107 erstellen\nTechnische Lage 109 erstellen\nTechnische Lage 111 erstellen\nTechnische Lage 113 erstellen\nTechnische Lage 115 erstellen\nTechnische Lage 117 erstellen\nTechnische Lage 119 erstellen\nTechnische Lage 121 erstellen\nTechnische Lage 123 erstellen\nTechnische Lage 125 erstellen\nTechnische Lage 127 erstellen\nPolygone auf Kupferlagen vereinfachen\nKupferbeschichtung berechnen\nLochkonturen vereinfachen\nBounding Volume Hierarchie (BVH) für Löcher und Vias erstellen\nLade Raytracing: Platine\nLade Raytracing: Lagen\nLade 3D-Modelle ...\nNeu geladen in 0,083 s\nRendere: 19 %\nRendere: 36 %\nRendere: 50 %\nRendere: 72 %\nRendere: 89 %\nRendere: 100 %\nRendering: Nachbearbeitungs-Shader\nGerendert in 2,421 s\n3D-Rendergrafik erfolgreich erstellt\n"
+  ],
+  [
+   1,
+   "Unknown argument: -35,0,20\nUsage: render [--help] [--output OUTPUT_FILE] [--define-var KEY=VALUE] [--width WIDTH] [--height HEIGHT] [--side SIDE] [--background BG] [--quality QUALITY] [--preset PRESET] [--floor] [--perspective] [--zoom ZOOM] [--pan VECTOR] [--pivot PIVOT] [--rotate ANGLES] [--light-top COLOR] [--light-bottom COLOR] [--light-side COLOR] [--light-camera COLOR] [--light-side-elevation ANGLE] INPUT_FILE\n\nRenders the PCB in 3D view to PNG or JPEG image\n\nPositional arguments:\n  INPUT_FILE              Input file \n\nOptional arguments:\n  -h, --help              Shows help message and exits \n  -o, --output            Output file [nargs=0..1] [default: \"\"]\n  -D, --define-var        Overrides or adds project variables, can be used multiple times to declare multiple variables.\n                          Use in the format of '--define-var key=value' or '-D key=value' [nargs=0..1] [default: {}]\n  -w, --width             Image width [nargs=0..1] [default: 1600]\n  -h, --height            Image height [nargs=0..1] [default: 900]\n  --side                  Render from side. Options: top, bottom, left, right, front, back [nargs=0..1] [default: \"top\"]\n  --background            Image background. Options: default, transparent, opaque. Default: transparent for PNG, opaque for JPEG [nargs=0..1] [default: \"\"]\n  --quality               Render quality. Options: basic, high, user [nargs=0..1] [default: \"basic\"]\n  --preset                Color preset. Options: follow_pcb_editor, follow_plot_settings, legacy_preset_flag, ... [nargs=0..1] [default: \"follow_plot_settings\"]\n  --floor                 Enables floor, shadows and post-processing, even if disabled in quality preset \n  --perspective           Use perspective projection instead of orthogonal \n  --zoom                  Camera zoom [nargs=0..1] [default: 1]\n  --pan                   Pan camera, format 'X,Y,Z' e.g.: '3,0,0' [nargs=0..1] [default: \"\"]\n  --pivot                 Set pivot point relative to the board center in centimeters, format 'X,Y,Z' e.g.: '-10,2,0' [nargs=0..1] [default: \"\"]\n  --rotate                Rotate board, format 'X,Y,Z' e.g.: '-45,0,45' for isometric view [nargs=0..1] [default: \"\"]\n  --light-top             Top light intensity, format 'R,G,B' or a single number, range: 0-1 [nargs=0..1] [default: \"\"]\n  --light-bottom          Bottom light intensity, format 'R,G,B' or a single number, range: 0-1 [nargs=0..1] [default: \"\"]\n  --light-side            Side lights intensity, format 'R,G,B' or a single number, range: 0-1 [nargs=0..1] [default: \"\"]\n  --light-camera          Camera light intensity, format 'R,G,B' or a single number, range: 0-1 [nargs=0..1] [default: \"\"]\n  --light-side-elevation  Side lights elevation angle in degrees, range: 0-90 [nargs=0..1] [default: 60]\n"
+  ],
+  [
+   0,
+   "Lade ...\nPlatinenumriss erstellen\n\nLagen erstellen\nLeiterbahnen und Durchkontaktierungen erstellen\nZonen erstellen\nTechnische Lagen erstellen\nTechnische Lage 11 erstellen\nTechnische Lage 9 erstellen\nTechnische Lage 15 erstellen\nTechnische Lage 13 erstellen\nTechnische Lage 7 erstellen\nTechnische Lage 5 erstellen\nTechnische Lage 3 erstellen\nTechnische Lage 1 erstellen\nTechnische Lage 17 erstellen\nTechnische Lage 19 erstellen\nTechnische Lage 21 erstellen\nTechnische Lage 23 erstellen\nTechnische Lage 39 erstellen\nTechnische Lage 41 erstellen\nTechnische Lage 43 erstellen\nTechnische Lage 45 erstellen\nTechnische Lage 47 erstellen\nTechnische Lage 49 erstellen\nTechnische Lage 51 erstellen\nTechnische Lage 53 erstellen\nTechnische Lage 55 erstellen\nTechnische Lage 57 erstellen\nTechnische Lage 59 erstellen\nTechnische Lage 61 erstellen\nTechnische Lage 63 erstellen\nTechnische Lage 65 erstellen\nTechnische Lage 67 erstellen\nTechnische Lage 69 erstellen\nTechnische Lage 71 erstellen\nTechnische Lage 73 erstellen\nTechnische Lage 75 erstellen\nTechnische Lage 77 erstellen\nTechnische Lage 79 erstellen\nTechnische Lage 81 erstellen\nTechnische Lage 83 erstellen\nTechnische Lage 85 erstellen\nTechnische Lage 87 erstellen\nTechnische Lage 89 erstellen\nTechnische Lage 91 erstellen\nTechnische Lage 93 erstellen\nTechnische Lage 95 erstellen\nTechnische Lage 97 erstellen\nTechnische Lage 99 erstellen\nTechnische Lage 101 erstellen\nTechnische Lage 103 erstellen\nTechnische Lage 105 erstellen\nTechnische Lage 107 erstellen\nTechnische Lage 109 erstellen\nTechnische Lage 111 erstellen\nTechnische Lage 113 erstellen\nTechnische Lage 115 erstellen\nTechnische Lage 117 erstellen\nTechnische Lage 119 erstellen\nTechnische Lage 121 erstellen\nTechnische Lage 123 erstellen\nTechnische Lage 125 erstellen\nTechnische Lage 127 erstellen\nPolygone auf Kupferlagen vereinfachen\nKupferbeschichtung berechnen\nLochkonturen vereinfachen\nBounding Volume Hierarchie (BVH) für Löcher und Vias erstellen\nLade Raytracing: Platine\nLade Raytracing: Lagen\nLade 3D-Modelle ...\nNeu geladen in 0,057 s\nRendere: 22 %\nRendere: 39 %\nRendere: 57 %\nRendere: 77 %\nRendere: 99 %\nRendere: 100 %\nRendering: Nachbearbeitungs-Shader\nGerendert in 2,205 s\n3D-Rendergrafik erfolgreich erstellt\n"
+  ]
+ ],
+ "ngspice_dll": [
+  "<HOME>\\AppData\\Local\\Programs\\KiCad\\9.0\\bin\\ngspice.dll"
+ ],
+ "spice": {
+  "abheben.cir": {
+   "meas": [
+    "stdout vsys_min            =  1.071938e+01 at=  4.000000e-03",
+    "stdout vsys_ende           =  1.071938e+01",
+    "stdout rueckstrom_dock     =  1.199287e-06 at=  1.050100e-03"
+   ],
+   "fehler": []
+  },
+  "failsafe_10W.cir": {
+   "meas": [
+    "stdout t_halte             =   1.87727e+01"
+   ],
+   "fehler": []
+  },
+  "failsafe_15W.cir": {
+   "meas": [
+    "stdout t_halte             =   1.19737e+01"
+   ],
+   "fehler": []
+  },
+  "failsafe_25W.cir": {
+   "meas": [
+    "stdout t_halte             =   6.53854e+00"
+   ],
+   "fehler": []
+  },
+  "failsafe_v10_10W.cir": {
+   "meas": [
+    "stdout t_halte             =   2.28373e+00"
+   ],
+   "fehler": []
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "failsafe_v12_10W.cir": {
+  "meas": [
+   "stdout t_halte             =   9.46345e+00"
+  ],
+  "fehler": []
+ },
+ "failsafe_v12_15W.cir": {
+  "meas": [
+   "stdout t_halte             =   5.76268e+00"
+  ],
+  "fehler": []
+ },
+ "failsafe_v12_1W5.cir": {
+  "meas": [
+   "stdout t_halte             =   7.24749e+01"
+  ],
+  "fehler": []
+ },
+ "failsafe_v12_25W.cir": {
+  "meas": [
+   "stdout t_halte             =   2.80984e+00"
+  ],
+  "fehler": []
+ }
+}

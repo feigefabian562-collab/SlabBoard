@@ -1,0 +1,295 @@
+{
+  "project": "SlabBoard V18 – Kantige Gehaeuse mit Luft-Kaestchen (PCBWay/JLCPCB)",
+  "date": "2026-11-23",
+  "units": "mm",
+  "parts": [
+    {
+      "filename": "Slab_V18_Bodenplatte.stl",
+      "obj_filename": "Slab_V18_Bodenplatte.obj",
+      "case": "Slab V18 (Bodenplatte)",
+      "outer_dims_mm": [
+        206.0,
+        125.0,
+        4.0
+      ],
+      "min_wall_mm": 2.2,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 55.78,
+      "triangles": 2090,
+      "vertices": 1025,
+      "stl_triangles": 2090,
+      "bbox_size_mm": [
+        206.0,
+        125.0,
+        4.0
+      ],
+      "file_size_kb": 102.1
+    },
+    {
+      "filename": "Slab_V18_Deckel.stl",
+      "obj_filename": "Slab_V18_Deckel.obj",
+      "case": "Slab V18 (Deckel mit rechtem Luft-Kaestchen, stealth schwarz)",
+      "outer_dims_mm": [
+        206.0,
+        125.0,
+        18.0
+      ],
+      "min_wall_mm": 2.0,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 78.88,
+      "triangles": 3382,
+      "vertices": 1619,
+      "stl_triangles": 3382,
+      "bbox_size_mm": [
+        206.0,
+        125.0,
+        18.0
+      ],
+      "file_size_kb": 165.2
+    },
+    {
+      "filename": "Slab_Mini_V18_Bodenplatte.stl",
+      "obj_filename": "Slab_Mini_V18_Bodenplatte.obj",
+      "case": "Slab Mini V18 ASRock 4X4 (Bodenplatte)",
+      "outer_dims_mm": [
+        128.0,
+        125.0,
+        4.0
+      ],
+      "min_wall_mm": 2.2,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 34.32,
+      "triangles": 1756,
+      "vertices": 866,
+      "stl_triangles": 1756,
+      "bbox_size_mm": [
+        128.0,
+        125.0,
+        4.0
+      ],
+      "file_size_kb": 85.8
+    },
+    {
+      "filename": "Slab_Mini_V18_Deckel.stl",
+      "obj_filename": "Slab_Mini_V18_Deckel.obj",
+      "case": "Slab Mini V18 ASRock 4X4 (Deckel mit Top- & Seiten-Luft-Kaestchen)",
+      "outer_dims_mm": [
+        128.0,
+        125.0,
+        28.0
+      ],
+      "min_wall_mm": 2.4,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 70.36,
+      "triangles": 3714,
+      "vertices": 1775,
+      "stl_triangles": 3714,
+      "bbox_size_mm": [
+        128.0,
+        125.0,
+        28.0
+      ],
+      "file_size_kb": 181.4
+    },
+    {
+      "filename": "SlabDock_V18_Unterteil.stl",
+      "obj_filename": "SlabDock_V18_Unterteil.obj",
+      "case": "SlabDock V18 Tisch-Dock (Unterteil)",
+      "outer_dims_mm": [
+        218.0,
+        137.0,
+        10.5
+      ],
+      "min_wall_mm": 3.0,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 92.37,
+      "triangles": 3054,
+      "vertices": 1481,
+      "stl_triangles": 3054,
+      "bbox_size_mm": [
+        218.0,
+        137.0,
+        10.5
+      ],
+      "file_size_kb": 149.2
+    },
+    {
+      "filename": "SlabDock_V18_Oberteil.stl",
+      "obj_filename": "SlabDock_V18_Oberteil.obj",
+      "case": "SlabDock V18 Tisch-Dock (Oberteil mit Slab-Zentrierfalz)",
+      "outer_dims_mm": [
+        218.0,
+        137.0,
+        5.5
+      ],
+      "min_wall_mm": 2.5,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 67.88,
+      "triangles": 844,
+      "vertices": 416,
+      "stl_triangles": 844,
+      "bbox_size_mm": [
+        218.0,
+        137.0,
+        5.5
+      ],
+      "file_size_kb": 41.3
+    },
+    {
+      "filename": "Slab_Max_V18_Unterteil.stl",
+      "obj_filename": "Slab_Max_V18_Unterteil.obj",
+      "case": "Slab Max V18 GPU-Modul (Unterteil, 206x125 mm bündig auf Slab)",
+      "outer_dims_mm": [
+        206.0,
+        125.0,
+        26.0
+      ],
+      "min_wall_mm": 2.8,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 106.56,
+      "triangles": 7274,
+      "vertices": 3501,
+      "stl_triangles": 7274,
+      "bbox_size_mm": [
+        206.0,
+        125.0,
+        26.0
+      ],
+      "file_size_kb": 355.3
+    },
+    {
+      "filename": "Slab_Max_V18_Oberteil.stl",
+      "obj_filename": "Slab_Max_V18_Oberteil.obj",
+      "case": "Slab Max V18 GPU-Modul (Oberteil mit vertikalen Luft-Kaestchen, stealth)",
+      "outer_dims_mm": [
+        206.0,
+        125.0,
+        28.0
+      ],
+      "min_wall_mm": 2.5,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 109.33,
+      "triangles": 5872,
+      "vertices": 2794,
+      "stl_triangles": 5872,
+      "bbox_size_mm": [
+        206.0,
+        125.0,
+        28.0
+      ],
+      "file_size_kb": 286.8
+    },
+    {
+      "filename": "GPU_Dock_Single_V18_Unterteil.stl",
+      "obj_filename": "GPU_Dock_Single_V18_Unterteil.obj",
+      "case": "GPU_Dock_Single_V18 (Unterteil, SlabGPU_V100_SXM2_Single (165x105 mm, 1x V100 SXM2 90°-gedreht))",
+      "outer_dims_mm": [
+        236.0,
+        172.0,
+        32.0
+      ],
+      "min_wall_mm": 3.0,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 184.15,
+      "triangles": 3424,
+      "vertices": 1680,
+      "stl_triangles": 3424,
+      "bbox_size_mm": [
+        236.0,
+        172.0,
+        32.0
+      ],
+      "file_size_kb": 167.3
+    },
+    {
+      "filename": "GPU_Dock_Single_V18_Oberteil.stl",
+      "obj_filename": "GPU_Dock_Single_V18_Oberteil.obj",
+      "case": "GPU_Dock_Single_V18 (Oberteil mit Slab-Aufnahmestufe & verstecktem SlabLink/OCuLink)",
+      "outer_dims_mm": [
+        236.0,
+        172.0,
+        29.2
+      ],
+      "min_wall_mm": 3.0,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 154.72,
+      "triangles": 2092,
+      "vertices": 1014,
+      "stl_triangles": 2092,
+      "bbox_size_mm": [
+        236.0,
+        172.0,
+        29.2
+      ],
+      "file_size_kb": 102.2
+    },
+    {
+      "filename": "GPU_Dock_Dual_V18_Unterteil.stl",
+      "obj_filename": "GPU_Dock_Dual_V18_Unterteil.obj",
+      "case": "GPU_Dock_Dual_V18 (Unterteil, SlabGPU_V100_SXM2_Dual (195x175 mm, 2x V100 SXM2 90°-gedreht))",
+      "outer_dims_mm": [
+        246.0,
+        218.0,
+        40.0
+      ],
+      "min_wall_mm": 3.0,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 249.61,
+      "triangles": 4470,
+      "vertices": 2195,
+      "stl_triangles": 4470,
+      "bbox_size_mm": [
+        246.0,
+        218.0,
+        40.0
+      ],
+      "file_size_kb": 218.3
+    },
+    {
+      "filename": "GPU_Dock_Dual_V18_Oberteil.stl",
+      "obj_filename": "GPU_Dock_Dual_V18_Oberteil.obj",
+      "case": "GPU_Dock_Dual_V18 (Oberteil mit Slab-Aufnahmestufe & verstecktem SlabLink/OCuLink)",
+      "outer_dims_mm": [
+        246.0,
+        218.0,
+        33.2
+      ],
+      "min_wall_mm": 3.0,
+      "is_manifold": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "volume_cm3": 205.54,
+      "triangles": 2354,
+      "vertices": 1137,
+      "stl_triangles": 2354,
+      "bbox_size_mm": [
+        246.0,
+        218.0,
+        33.2
+      ],
+      "file_size_kb": 115.0
+    }
+  ]
+}

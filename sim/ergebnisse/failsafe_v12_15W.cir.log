@@ -1,0 +1,11 @@
+stdout Reset re-loads circuit * slab v12 fail-safe: 4 x 10 f (eaton hvh1025, 10 x 25 mm) als 4s1p = 2,5 f, esr 75 mohm je zelle (300 mohm gesamt), 2,6 v je zelle,
+stdout Circuit: * slab v12 fail-safe: 4 x 10 f (eaton hvh1025, 10 x 25 mm) als 4s1p = 2,5 f, esr 75 mohm je zelle (300 mohm gesamt), 2,6 v je zelle,
+stdout Note: No compatibility mode selected!
+stdout Circuit: * slab v12 fail-safe: 4 x 10 f (eaton hvh1025, 10 x 25 mm) als 4s1p = 2,5 f, esr 75 mohm je zelle (300 mohm gesamt), 2,6 v je zelle,
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout Operating point simulation skipped by 'uic',
+stdout now using transient initial conditions.
+stdout No. of Data Rows : 4011
+stdout Measurements for Transient Analysis
+stdout t_halte             =   5.76268e+00

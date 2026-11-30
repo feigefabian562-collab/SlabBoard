@@ -1,0 +1,79 @@
+value,footprint,qty,refs
++3V3,TestPoint_Pad_D1.5mm,1,TP5
++5V,TestPoint_Pad_D1.5mm,1,TP6
+10uF 50V,C_1206_3216Metric,3,C70 C71 C72
+160nH XAL7030-161 Phase 1,L_Coilcraft_XAL7030-161,1,L1
+160nH XAL7030-161 Phase 2,L_Coilcraft_XAL7030-161,1,L2
+160nH XAL7030-161 Phase 3,L_Coilcraft_XAL7030-161,1,L3
+160nH XAL7030-161 Phase 4,L_Coilcraft_XAL7030-161,1,L4
+160nH XAL7030-161 Phase 5,L_Coilcraft_XAL7030-161,1,L5
+160nH XAL7030-161 Phase 6,L_Coilcraft_XAL7030-161,1,L6
+"2,2uH Lader",L_Coilcraft_XAL7070-XXX,1,L8
+220nF 0201,C_0201_0603Metric,20,C30 C31 C60 C61 C100 C101 C102 C103 C104 C105 C106 C107 C110 C111 C112 C113 C114 C115 C116 C117
+220nF 0201 USB4-TX,C_0201_0603Metric,4,C50 C51 C52 C53
+220nF 0201 USB4-TX (SlabLink oben),C_0201_0603Metric,4,C40 C41 C42 C43
+22uF 25V,C_1206_3216Metric,6,C1 C2 C3 C74 C75 C76
+"32,768kHz",Crystal_SMD_2012-2Pin_2.0x1.2mm,1,Y2
+48MHz,Crystal_SMD_3225-4Pin_3.2x2.5mm,1,Y1
+5mR Akkuanzeige,R_2512_6332Metric,1,R3
+5mR Eingangsstrom,R_2512_6332Metric,1,R1
+5mR Ladestrom,R_2512_6332Metric,1,R2
+AM5 LGA1718 - Ryzen 7 PRO 8700GE,AM5_LGA1718,1,U1
+"AP33772S PD-Senke mit I2C (W-QFN4040-24, EP pruefen)",QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm,1,U8
+"Akku 3S1P 11,1 V ca. 17 Wh (am Deckel)",Slab_Battery_3S_PH,1,BT1
+Akku 6-pol. (Strom pro Pol pruefen),Molex_Pico-Lock_205338-0006_1x06-1MP_P2.00mm_Horizontal,1,J19
+Audio-Codec (offen),QFN-48-1EP_6x6mm_P0.4mm_EP4.6x4.6mm,1,U7
+BATFET 30V,Vishay_PowerPAK_1212-8_Single,1,Q13
+BQ25770G Lader,Texas_REE0036A_WQFN-36-1EP_4x5mm_P0.4mm_EP2.7x3.7mm,1,U10
+BQ34Z100-R2 Akkuanzeige,TSSOP-14_4.4x5mm_P0.65mm,1,U9
+"DDR5 SO-DIMM Kanal A (4,0 mm)",Slab_DDR5_SODIMM_262_Amphenol_10157422_B,1,J1
+"DDR5 SO-DIMM Kanal B (8,0 mm!)",Slab_DDR5_SODIMM_262_Amphenol_10157422_B,1,J2
+"Display-Dock 25-pol (Pogo + 4 Magnete, Gehaeuse)-Mikrokoax 0,4 mm), USB4 #1 zur Kontaktleiste im Deckel",JAE_FF0825SA1_2Rows-25Pins_P0.40mm_Horizontal,1,J22
+Eingang ACFET 40V,Vishay_PowerPAK_1212-8_Single,1,Q11
+Eingang RBFET 40V,Vishay_PowerPAK_1212-8_Single,1,Q12
+Einschalter,SW_SPST_EVQP7A,1,SW1
+GND,TestPoint_Pad_D1.5mm,1,TP8
+"HD3SS3220 USB-C vorn: CC-Logik, VCONN, 10-Gbit/s-Weiche (Pinbelegung mit Schaltplan)",Texas_RNH0030A_WQFN-30-1EP_2.5x4.5mm_P0.4mm_EP1.2x3.2mm,1,U24
+HDMI,HDMI_A_Molex_208658-1001_Horizontal,1,J15
+"J9-VBUS-Schalter fuer AP33772S, N-MOS 40V",Vishay_PowerPAK_1212-8_Single,1,Q16
+Kopfhoerer,Jack_3.5mm_CUI_SJ-3524-SMT_Horizontal,1,J11
+Lader HS1 40V,Vishay_PowerPAK_1212-8_Single,1,Q7
+Lader HS2 30V,Vishay_PowerPAK_1212-8_Single,1,Q9
+Lader LS1 40V,Vishay_PowerPAK_1212-8_Single,1,Q8
+Lader LS2 30V,Vishay_PowerPAK_1212-8_Single,1,Q10
+Luefter 3x NF-A4x10 PWM (SMD),JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,1,J17
+"M.2 2230 WLAN (PCIe 20, USB 2.0 Port 4)",TE_M.2_E_2x38-1MP_P0.5mm,1,J6
+M.2 2280 SSD 1 (PCIe 16-19),TE_M.2_M_2x38-1MP_P0.5mm,1,J4
+M.2 2280 SSD 2 (PCIe 24-27),TE_M.2_M_2x38-1MP_P0.5mm,1,J5
+"M.2-Halter: M2-Bolzen 2,5 mm Aussen/Innen unten, Mutter oben (Sockel H4.2)",MountingHole_2.2mm_M2,2,H7 H8
+MEC1723 EC (Platzhalter),Slab_IC_10x10_PH,1,U6
+MountingHole_2.7mm_M2.5_Pad_Via,MountingHole_2.7mm_M2.5_Pad_Via,2,H1 H2
+MountingHole_4.3mm_M4,MountingHole_4.3mm_M4,4,H3 H4 H5 H6
+OCuLink 4i,Slab_OCuLink_4i_Amphenol_G14A421211112HR,1,J3
+RJ45 10GbE (Platzhalter),Slab_RJ45_10G_PH,1,J16
+RTC-Akku,JST_SH_BM02B-SRSS-TB_1x02-1MP_P1.00mm_Vertical,1,J18
+RTL8127 10GbE (Platzhalter),Slab_IC_9x9_PH,1,U12
+"SPI-Flash 32MB 1,8V",SOIC-8_5.3x5.3mm_P1.27mm,1,U5
+SSD-Karte 1,Slab_M2_2280_Card,1,M1
+SSD-Karte 2,Slab_M2_2280_Card,1,M2
+Service: Akku aus (5 s),SW_SPST_PTS810,1,SW2
+TDA21490,Slab_PowerStage_5x6_PH,6,Q1 Q2 Q3 Q4 Q5 Q6
+TDP2004 HDMI-Redriver,Texas_RNQ0040A_WQFN-40-1EP_6x4mm_P0.4mm_EP4.7x2.7mm,1,U4
+"TPS2556 5-V-Schalter vorn, Strombegrenzung 3 A (15 W)",Texas_DRB0008A,1,U22
+"TPS65994AD USB4-PD, Port 1 SlabLink oben (J22, Quelle 5 V), Port 2 SlabLink unten (J20, Senke bis 100 W) (RSL, EP pruefen)",VQFN-48-1EP_6x6mm_P0.4mm_EP4.1x4.1mm,1,U13
+TVS 30V (SMBJ30A),D_SMB,1,D1
+USB-A 10G vorn (USBC2),USB_A_Receptacle_XKB_U231-091N-4BLRA00-S,1,J10
+USB-A hinten 1 (Hub),USB_A_Receptacle_XKB_U231-091N-4BLRA00-S,1,J12
+USB-A hinten 2 (Hub),USB_A_Receptacle_XKB_U231-091N-4BLRA00-S,1,J13
+USB-A hinten 3 (Hub),USB_A_Receptacle_XKB_U231-091N-4BLRA00-S,1,J14
+USB-C Strom 140W,USB_C_Receptacle_Amphenol_12401610E4-2A,1,J9
+"USB-C vorn 10 Gbit/s (VL822 Port 4 ueber HD3SS3220), 5 V/3 A",USB_C_Receptacle_Amphenol_12401610E4-2A,1,J7
+VBUS_IN,TestPoint_Pad_D1.5mm,1,TP7
+VDDCR,TestPoint_Pad_D1.5mm,1,TP1
+VDDCR_SOC,TestPoint_Pad_D1.5mm,1,TP2
+VDDIO_MEM_S3,TestPoint_Pad_D1.5mm,1,TP3
+VDD_MISC,TestPoint_Pad_D1.5mm,1,TP4
+VL822 USB-Hub (EP pruefen),QFN-76-1EP_9x9mm_P0.4mm_EP5.81x6.31mm,1,U3
+WLAN-Karte,Slab_M2_2230_Card,1,M3
+"Wuerth WA-SMSI M2 1,5 mm SMD (Sockel H3.2)",Mounting_Wuerth_WA-SMSI-M2_H1.5mm_9774015243,1,H9
+XDPE19283E (EP pruefen),VQFN-40-1EP_5x5mm_P0.4mm_EP3.5x3.5mm,1,U2

@@ -1,0 +1,23 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.14,
+        "min_copper_edge_clearance": 0.28,
+        "min_hole_clearance": 0.18,
+        "min_hole_to_hole": 0.22,
+        "min_silk_clearance": 0.0,
+        "min_through_hole_diameter": 0.2,
+        "min_track_width": 0.12,
+        "min_via_annular_width": 0.1,
+        "min_via_diameter": 0.45,
+        "min_text_height": 0.8
+      },
+      "drc_exclusions": []
+    }
+  },
+  "meta": {
+    "filename": "SlabDisplay_2K_Bridge.kicad_pro",
+    "version": 1
+  }
+}
