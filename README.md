@@ -4,6 +4,15 @@ An open-source modular AMD AM5 home PC that can grow into a small local-AI and G
 
 > **Work in progress. Do not order any of these PCBs yet.** Several boards are still going through Rev-B electrical fixes and schematic verification.
 
+## Where to Look First
+
+- [`SlabBoard.kicad_pcb`](SlabBoard.kicad_pcb) — AM5 mainboard PCB layout
+- [`sch/`](sch/) — eight-sheet hierarchical mainboard schematics
+- [`pwr/SlabPWR.kicad_pcb`](pwr/SlabPWR.kicad_pcb) — SlabPWR 48 V power delivery board
+- [`tools/v25_strict_repo_check.py`](tools/v25_strict_repo_check.py) — automated repository and hardware verification
+- [`tools/v24_si_stackup_calc.py`](tools/v24_si_stackup_calc.py) — signal-integrity and stackup calculator
+- [`sim/`](sim/) — SPICE fail-safe and thermal simulations
+
 ## Hardware Preview
 
 ![Slab enclosure render](media/slab_enclosure.png)

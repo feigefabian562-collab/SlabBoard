@@ -1,0 +1,2 @@
+*.g4 linguist-detectable=false
+**/fab/** linguist-generated=true
